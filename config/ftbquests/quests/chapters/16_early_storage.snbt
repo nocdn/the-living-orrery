@@ -1,0 +1,580 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "16_early_storage"
+	group: "16C85671A18E04F3"
+	icon: {
+		id: "toms_storage:crafting_terminal"
+	}
+	id: "4E198AEF0EF3EA8F"
+	images: [ ]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "65234FB7E1EC5E39"
+			rewards: [
+				{
+					id: "172701702B0A2B9A"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "52D0154171BF128B"
+					item: {
+						count: 1
+						id: "functionalstorage:oak_2"
+					}
+					type: "item"
+				}
+				{
+					id: "41B8B879822A170E"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "210B84FDB9A05DD2"
+					item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+					type: "item"
+				}
+				{
+					id: "2FBAD02996C83758"
+					item: { count: 1, id: "functionalstorage:oak_1" }
+					type: "item"
+				}
+				{
+					id: "3A7B0017ABCF75FD"
+					item: { count: 1, id: "functionalstorage:storage_controller" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65234FB7E1EC5E39"]
+			icon: {
+				id: "toms_storage:crafting_terminal"
+			}
+			id: "320FBEFF4A8A55F5"
+			rewards: [
+				{
+					count: 16
+					id: "17A6417EF28DCE6F"
+					item: {
+						count: 1
+						id: "toms_storage:inventory_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "15C0BCDB01C51A3A"
+					item: {
+						count: 1
+						id: "toms_storage:inventory_cable_connector"
+					}
+					type: "item"
+				}
+				{
+					id: "641DA0B844ABBC6D"
+					type: "xp"
+					xp: 85
+				}
+			]
+			shape: "diamond"
+			size: 1.3d
+			tasks: [
+				{
+					id: "73F3E7862D2B2949"
+					item: { count: 1, id: "toms_storage:inventory_connector" }
+					type: "item"
+				}
+				{
+					id: "6A6B532B0F8E8146"
+					item: { count: 1, id: "toms_storage:crafting_terminal" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["320FBEFF4A8A55F5"]
+			icon: {
+				id: "toms_storage:wireless_terminal"
+			}
+			id: "433EE57AFA6FADD1"
+			optional: true
+			rewards: [
+				{
+					id: "6B44591AEDAD0DD8"
+					item: {
+						count: 1
+						id: "trashcans:ultimate_trash_can"
+					}
+					type: "item"
+				}
+				{
+					id: "7CF250DA271D9E5E"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "2A0937B28C65C8A6"
+					item: { count: 1, id: "toms_storage:wireless_terminal" }
+					type: "item"
+				}
+				{
+					id: "4D4BE6CC669C30E4"
+					item: { count: 1, id: "buildinggadgets2:gadget_building" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65234FB7E1EC5E39"]
+			icon: {
+				id: "sophisticatedbackpacks:feeding_upgrade"
+			}
+			id: "1F3ABD4912A713CE"
+			optional: true
+			rewards: [
+				{
+					id: "3C62AD743579ECD7"
+					table_id: 4490111506114668774L
+					type: "random"
+				}
+				{
+					id: "5F022747F0EE6016"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "53BC04B204C564D5"
+				item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["65234FB7E1EC5E39"]
+			icon: {
+				id: "sophisticatedbackpacks:magnet_upgrade"
+			}
+			id: "10F318487DCCE4E3"
+			rewards: [
+				{
+					id: "7070987F32905F97"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "168B64E8B2B3C5C5"
+					type: "xp"
+					xp: 35
+				}
+			]
+			tasks: [
+				{
+					id: "2E8B220C6B7F939C"
+					item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+					type: "item"
+				}
+				{
+					id: "612848D40B6E9046"
+					item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["65234FB7E1EC5E39"]
+			icon: {
+				id: "functionalstorage:storage_controller"
+			}
+			id: "454887FA66EB7274"
+			rewards: [
+				{
+					id: "3A9A61465D6513FE"
+					item: {
+						count: 1
+						id: "functionalstorage:configuration_tool"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3398869349695153"
+					item: {
+						count: 1
+						id: "functionalstorage:void_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "4B3B5EF89AC5711E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5B81D774F848540C"
+					item: { count: 1, id: "functionalstorage:storage_controller" }
+					type: "item"
+				}
+				{
+					id: "788816D6D8F645B2"
+					item: { count: 1, id: "functionalstorage:linking_tool" }
+					type: "item"
+				}
+				{
+					id: "72CD4EF2DAF30AC0"
+					item: { count: 1, id: "functionalstorage:compacting_drawer" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["320FBEFF4A8A55F5"]
+			icon: {
+				id: "toms_storage:crafting_terminal"
+			}
+			id: "56750A19800AA4AB"
+			rewards: [
+				{
+					count: 8
+					id: "782D6E4591077FB4"
+					item: {
+						count: 1
+						id: "toms_storage:inventory_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "3D8079895F81D12F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "2CD0D23156012EC9"
+					item: { count: 1, id: "toms_storage:inventory_connector" }
+					type: "item"
+				}
+				{
+					id: "42C8BD301F5DD302"
+					item: { count: 1, id: "toms_storage:crafting_terminal" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "64E16BACE8DA14BC"
+					item: { count: 1, id: "toms_storage:trim" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["56750A19800AA4AB"]
+			icon: {
+				id: "toms_storage:wireless_terminal"
+			}
+			id: "6F6E91241C72D806"
+			rewards: [
+				{
+					count: 12
+					id: "385BAC05B78D6544"
+					item: {
+						count: 1
+						id: "toms_storage:inventory_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "7F210AB5225D8FF4"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [
+				{
+					id: "72D2FF28683A4886"
+					item: { count: 1, id: "toms_storage:inventory_cable_connector" }
+					type: "item"
+				}
+				{
+					id: "674F5AA852EE4D1D"
+					item: { count: 1, id: "toms_storage:wireless_terminal" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1F3ABD4912A713CE"]
+			icon: {
+				id: "cookingforblockheads:cooking_table"
+			}
+			id: "1208115E8B298CA0"
+			optional: true
+			rewards: [
+				{
+					id: "5943C321FF59D2C4"
+					item: {
+						count: 1
+						id: "cookingforblockheads:white_fridge"
+					}
+					type: "item"
+				}
+				{
+					id: "3CB0266113450ADF"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "21DFCFD851E467DF"
+					item: { count: 1, id: "cookingforblockheads:cooking_table" }
+					type: "item"
+				}
+				{
+					id: "728279143CC7ECD8"
+					item: { count: 1, id: "cookingforblockheads:sink" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["433EE57AFA6FADD1"]
+			icon: {
+				id: "buildinggadgets2:gadget_building"
+			}
+			id: "2E079404B9D3AF09"
+			optional: true
+			rewards: [
+				{
+					id: "3075AD5347B13271"
+					item: {
+						count: 1
+						id: "buildinggadgets2:gadget_exchanging"
+					}
+					type: "item"
+				}
+				{
+					id: "6CA0F6684FCCDC66"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [{
+				id: "2682BB4D49E80EC1"
+				item: { count: 1, id: "buildinggadgets2:gadget_building" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["65234FB7E1EC5E39"]
+			icon: {
+				id: "sophisticatedstorage:iron_chest"
+			}
+			id: "126B71BDCA4D432A"
+			rewards: [
+				{
+					id: "18BF1BBDE459D933"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:stack_upgrade_tier_1"
+					}
+					type: "item"
+				}
+				{
+					id: "7FC9D119A761D0F9"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 2L
+				id: "71874A1C61D978A4"
+				item: { count: 1, id: "sophisticatedstorage:basic_to_iron_tier_upgrade" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["126B71BDCA4D432A"]
+			icon: {
+				id: "sophisticatedstorage:void_upgrade"
+			}
+			id: "1EC4D748B5D1B73F"
+			rewards: [
+				{
+					count: 2
+					id: "504CDBD43E7DAB76"
+					item: {
+						count: 1
+						id: "functionalstorage:void_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "69C2D2023EDE2768"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5F7E47B7F8A6D00D"
+					item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1" }
+					type: "item"
+				}
+				{
+					id: "31B70BA2BD8C85A0"
+					item: { count: 1, id: "sophisticatedstorage:void_upgrade" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["454887FA66EB7274"]
+			icon: {
+				id: "functionalstorage:compacting_drawer"
+			}
+			id: "63478A5DB0C0C3C3"
+			rewards: [
+				{
+					count: 2
+					id: "126F04D88B68D2C9"
+					item: {
+						count: 1
+						id: "functionalstorage:gold_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "533B39BF6A54EEFA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 2L
+				id: "14C6BD170A485C6C"
+				item: { count: 1, id: "functionalstorage:compacting_drawer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["433EE57AFA6FADD1"]
+			icon: {
+				id: "enderstorage:ender_chest"
+			}
+			id: "5AF931481003BEBA"
+			rewards: [
+				{
+					id: "77BEC8B7E291FA2C"
+					item: {
+						count: 1
+						id: "enderstorage:ender_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "5A7DE56FE8F6D60F"
+					type: "xp"
+					xp: 65
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 2L
+					id: "1ABC52C30317643B"
+					item: { count: 1, id: "enderstorage:ender_chest" }
+					type: "item"
+				}
+				{
+					id: "3898A3069C3371EB"
+					item: { count: 1, id: "enderstorage:ender_pouch" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F6E91241C72D806"]
+			icon: {
+				id: "ae2:storage_bus"
+			}
+			id: "57C368DC947D0412"
+			rewards: [
+				{
+					count: 8
+					id: "615AA0F147C02C47"
+					item: {
+						count: 1
+						id: "ae2:fluix_glass_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "3CED0191BEAB887A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "23FC5EB3161F52E7"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -2.0d
+		}
+	]
+}

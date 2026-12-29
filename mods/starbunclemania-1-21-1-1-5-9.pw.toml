@@ -1,0 +1,8 @@
+name = "starbunclemania-1.21.1-1.5.9"
+filename = "starbunclemania-1.21.1-1.5.9.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8964/554/starbunclemania-1.21.1-1.5.9.jar"
+hash-format = "sha512"
+hash = "271648189405894a96da2a292b2a5403f96aa293a694ebee513c1b26f5688dcf7e7300ecf0bf650a7ff8750a4322e543093445760e517547dc8655dbc166b4d2"

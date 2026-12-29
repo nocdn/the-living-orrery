@@ -1,0 +1,486 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "25_otherside"
+	group: "3F0AAB2F9FBAC45F"
+	icon: {
+		id: "deeperdarker:heart_of_the_deep"
+	}
+	id: "147A3A0BB87DC1DF"
+	images: [ ]
+	order_index: 3
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "741F2EA8FCCD33D5"
+			rewards: [
+				{
+					id: "181A889DBCB4BB9E"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5C014235B133831E"
+					item: {
+						count: 1
+						id: "kubejs:astronomers_breakfast"
+					}
+					type: "item"
+				}
+				{
+					id: "1708E64346595C24"
+					type: "xp"
+					xp: 180
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					id: "1CC9C89F88B19DBF"
+					item: { count: 1, id: "deeperdarker:heart_of_the_deep" }
+					type: "item"
+				}
+				{
+					dimension: "deeperdarker:otherside"
+					id: "357512CA31FA3293"
+					type: "dimension"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["741F2EA8FCCD33D5"]
+			icon: {
+				id: "deeperdarker:sculk_bone"
+			}
+			id: "1E1FB3120C9DF001"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7B8D201C26D114D1"
+					item: {
+						count: 1
+						id: "deeperdarker:soul_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "4353D8D5F6E1D125"
+					type: "xp"
+					xp: 140
+				}
+			]
+			tasks: [{
+				biome: "deeperdarker:echoing_forest"
+				id: "6266CC3B79363F3C"
+				type: "biome"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["741F2EA8FCCD33D5"]
+			icon: {
+				id: "deeperdarker:bloom_berries"
+			}
+			id: "287DEAFFF6F9ECF9"
+			optional: true
+			rewards: [
+				{
+					id: "4A4220ED86593B5C"
+					table_id: 4490111506114668774L
+					type: "random"
+				}
+				{
+					id: "2C0A7206EF34E390"
+					type: "xp"
+					xp: 140
+				}
+			]
+			tasks: [
+				{
+					biome: "deeperdarker:blooming_caverns"
+					id: "14DBB1E126BEA627"
+					type: "biome"
+				}
+				{
+					count: 4L
+					id: "70C46F0B00AD75F3"
+					item: { count: 1, id: "deeperdarker:bloom_berries" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["741F2EA8FCCD33D5"]
+			icon: {
+				id: "deeperdarker:resonarium"
+			}
+			id: "5892773C5A42C658"
+			rewards: [
+				{
+					count: 2
+					id: "27E068FF4A5F809E"
+					item: {
+						count: 1
+						id: "deeperdarker:resonarium_plate"
+					}
+					type: "item"
+				}
+				{
+					id: "550D4BC557754D89"
+					type: "xp"
+					xp: 180
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "2CB45C883744343F"
+					structure: "deeperdarker:ancient_temple"
+					type: "structure"
+				}
+				{
+					count: 4L
+					id: "1EB9EA5CD9398749"
+					item: { count: 1, id: "deeperdarker:resonarium" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["741F2EA8FCCD33D5"]
+			icon: {
+				id: "deeperdarker:soul_crystal"
+			}
+			id: "6960CC69E9C62D05"
+			optional: true
+			rewards: [
+				{
+					id: "1E9642BC32315450"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "719FF4682F614842"
+					type: "xp"
+					xp: 320
+				}
+			]
+			shape: "octagon"
+			size: 1.35d
+			tasks: [
+				{
+					entity: "deeperdarker:stalker"
+					id: "6C2617558A6A422E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "3A53B92C7B60BAD3"
+					item: { count: 1, id: "deeperdarker:soul_crystal" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.2d
+		}
+		{
+			dependencies: ["741F2EA8FCCD33D5"]
+			icon: {
+				id: "deeperdarker:reinforced_echo_shard"
+			}
+			id: "6B72F05C7251DBFA"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6568D3E163728E06"
+					item: {
+						count: 1
+						id: "kubejs:orrery_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "342A7A61114D6A07"
+					type: "xp"
+					xp: 220
+				}
+			]
+			shape: "gear"
+			size: 1.35d
+			tasks: [
+				{
+					dimension: "deeperdarker:otherside"
+					id: "6315AE57C695FF22"
+					type: "dimension"
+				}
+				{
+					count: 2L
+					id: "1CB8DAE79F043840"
+					item: { count: 1, id: "deeperdarker:reinforced_echo_shard" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.2d
+		}
+		{
+			dependencies: ["6960CC69E9C62D05"]
+			icon: {
+				id: "deeperdarker:soul_elytra"
+			}
+			id: "548C61406237082C"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "1A2742826421273C"
+					item: {
+						count: 1
+						id: "kubejs:orrery_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "2B288AF49D773C0F"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			size: 1.3d
+			tasks: [
+				{
+					id: "787A89EE29A9B52E"
+					item: { count: 1, id: "deeperdarker:sonorous_staff" }
+					type: "item"
+				}
+				{
+					id: "5E83B4E91D5D7448"
+					item: { count: 1, id: "deeperdarker:soul_elytra" }
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "13EE1C30A7480717"
+			rewards: [
+				{
+					id: "1095D02268484923"
+					item: {
+						count: 1
+						id: "minecraft:iron_hoe"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1E8776DD11B27CFB"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "1E3ADA6816CE13AF"
+					type: "xp"
+					xp: 55
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 16L
+					id: "5F454046EFD10CC8"
+					item: { count: 1, id: "minecraft:white_wool" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "34EF50F78284531B"
+					item: { count: 1, id: "minecraft:echo_shard" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13EE1C30A7480717"]
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "54F0F47D61A18069"
+			rewards: [
+				{
+					id: "148334754585D91D"
+					item: {
+						count: 1
+						id: "waystones:deepslate_waystone"
+					}
+					type: "item"
+				}
+				{
+					id: "56F4DC2F98EC9AC7"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "4C1996D5804C61E9"
+				item: { count: 1, id: "deeperdarker:heart_of_the_deep" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["741F2EA8FCCD33D5"]
+			icon: {
+				id: "deeperdarker:resonarium"
+			}
+			id: "487865B699575237"
+			rewards: [
+				{
+					count: 16
+					id: "49E4BA497033DC83"
+					item: {
+						count: 1
+						id: "deeperdarker:echo_log"
+					}
+					type: "item"
+				}
+				{
+					id: "2309A3A10D2B0BF1"
+					type: "xp"
+					xp: 65
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				count: 4L
+				id: "6EB09A516C762FB8"
+				item: { count: 1, id: "deeperdarker:resonarium" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.2d
+		}
+		{
+			dependencies: ["1E1FB3120C9DF001"]
+			icon: {
+				id: "deeperdarker:blue_sculk_transmitter"
+			}
+			id: "77918813DC0B161A"
+			rewards: [
+				{
+					id: "4CDFF360E03EE4E8"
+					item: {
+						count: 1
+						id: "deeperdarker:reinforced_echo_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "7D0E09128DAB0ACE"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "753A814DFD3BEB60"
+				item: { count: 1, id: "deeperdarker:blue_sculk_transmitter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.2d
+		}
+		{
+			dependencies: ["5892773C5A42C658"]
+			icon: {
+				id: "deeperdarker:soul_crystal"
+			}
+			id: "7344B3E4DBB4C850"
+			rewards: [
+				{
+					count: 4
+					id: "3F86013B965C2D05"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "1ECFFC2987F65BBC"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "1581D4696EC57B35"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["548C61406237082C"]
+			icon: {
+				id: "industrialforegoing:stasis_chamber"
+			}
+			id: "2158C28954E893BB"
+			rewards: [
+				{
+					count: 2
+					id: "13F669B9A894DE94"
+					item: {
+						count: 1
+						id: "industrialforegoing:laser_drill"
+					}
+					type: "item"
+				}
+				{
+					id: "1A4BB9DCDB9FBEC9"
+					type: "xp"
+					xp: 95
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				id: "19D9CE10B3D909DA"
+				item: { count: 1, id: "industrialforegoing:stasis_chamber" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+	]
+}

@@ -1,0 +1,256 @@
+{
+  "values": [
+    "xycraft_machines:pipe_energy",
+    "xycraft_machines:pipe_fluid",
+    "xycraft_machines:extractor",
+    "xycraft_machines:hydro_pump",
+    "xycraft_machines:buffer",
+    "xycraft_machines:planter",
+    "xycraft_machines:soaryn_box",
+    "xycraft_machines:water_block",
+    "xycraft_machines:charger",
+    "xycraft_machines:collector",
+    "xycraft_machines:engineering_table",
+    "xycraft_machines:fabricator",
+    "xycraft_machines:hover_pylon",
+    "xycraft_machines:isolator",
+    "xycraft_machines:fluid_void",
+    "xycraft_machines:void_container",
+    "xycraft_machines:illumination_field",
+    "xycraft_machines:light_field",
+    "xycraft_machines:stake",
+    "xycraft_machines:valve",
+    "xycraft_machines:item_io",
+    "xycraft_machines:ignition_plate",
+    "xycraft_machines:machine_base",
+    {
+      "id": "xycraft_machines:mekanical_evaporator",
+      "required": false
+    },
+    {
+      "id": "xycraft_machines:mekanical_condenser",
+      "required": false
+    },
+    {
+      "id": "mekanism:basic_logistical_transporter",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_logistical_transporter",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_logistical_transporter",
+      "required": false
+    },
+    {
+      "id": "mekanism:ultimate_logistical_transporter",
+      "required": false
+    },
+    {
+      "id": "mekanism:restrictive_transporter",
+      "required": false
+    },
+    {
+      "id": "mekanism:diversion_transporter",
+      "required": false
+    },
+    {
+      "id": "mekanism:basic_mechanical_pipe",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_mechanical_pipe",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_mechanical_pipe",
+      "required": false
+    },
+    {
+      "id": "mekanism:ultimate_mechanical_pipe",
+      "required": false
+    },
+    {
+      "id": "mekanism:basic_universal_cable",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_universal_cable",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_universal_cable",
+      "required": false
+    },
+    {
+      "id": "mekanism:ultimate_universal_cable",
+      "required": false
+    },
+    {
+      "id": "mekanism:basic_thermodynamic_conductor",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_thermodynamic_conductor",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_thermodynamic_conductor",
+      "required": false
+    },
+    {
+      "id": "mekanism:ultimate_thermodynamic_conductor",
+      "required": false
+    },
+    {
+      "id": "mekanism:basic_pressurized_tube",
+      "required": false
+    },
+    {
+      "id": "mekanism:advanced_pressurized_tube",
+      "required": false
+    },
+    {
+      "id": "mekanism:elite_pressurized_tube",
+      "required": false
+    },
+    {
+      "id": "mekanism:ultimate_pressurized_tube",
+      "required": false
+    },
+    {
+      "id": "ae2:controller",
+      "required": false
+    },
+    {
+      "id": "ae2:energy_cell",
+      "required": false
+    },
+    {
+      "id": "ae2:dense_energy_cell",
+      "required": false
+    },
+    {
+      "id": "ae2:cable_bus",
+      "required": false
+    },
+    {
+      "id": "ae2:drive",
+      "required": false
+    },
+    {
+      "id": "ae2:io_port",
+      "required": false
+    },
+    {
+      "id": "ae2:spatial_io_port",
+      "required": false
+    },
+    {
+      "id": "ae2:chest",
+      "required": false
+    },
+    {
+      "id": "ae2:crystal_resonance_generator",
+      "required": false
+    },
+    {
+      "id": "ae2:interface",
+      "required": false
+    },
+    {
+      "id": "ae2:spatial_anchor",
+      "required": false
+    },
+    {
+      "id": "ae2:growth_accelerator",
+      "required": false
+    },
+    {
+      "id": "ae2:condenser",
+      "required": false
+    },
+    {
+      "id": "ae2:spatial_pylon",
+      "required": false
+    },
+    {
+      "id": "ae2:quantum_ring",
+      "required": false
+    },
+    {
+      "id": "ae2:quantum_link",
+      "required": false
+    },
+    {
+      "id": "ae2:energy_acceptor",
+      "required": false
+    },
+    {
+      "id": "ae2:vibration_chamber",
+      "required": false
+    },
+    {
+      "id": "ae2:crafting_accelerator",
+      "required": false
+    },
+    {
+      "id": "ae2:crafting_unit",
+      "required": false
+    },
+    {
+      "id": "ae2:1k_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "ae2:4k_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "ae2:16k_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "ae2:64k_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "ae2:256k_crafting_storage",
+      "required": false
+    },
+    {
+      "id": "ae2:pattern_provider",
+      "required": false
+    },
+    {
+      "id": "ae2:molecular_assembler",
+      "required": false
+    },
+    {
+      "id": "ae2:quartz_fixture",
+      "required": false
+    },
+    {
+      "id": "ae2:light_detector",
+      "required": false
+    },
+    {
+      "id": "ae2:charger",
+      "required": false
+    },
+    {
+      "id": "ae2:wireless_access_point",
+      "required": false
+    },
+    {
+      "id": "ae2:inscriber",
+      "required": false
+    },
+    {
+      "id": "ae2:cell_workbench",
+      "required": false
+    }
+  ],
+  "replace": true
+}

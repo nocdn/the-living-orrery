@@ -1,0 +1,8 @@
+#Common configuration settings
+[common]
+	#Disable overlay previewing tome conversion
+	disable_overlay = false
+	#Whitelisted items
+	items = ["actuallyadditions:booklet", "ae2:guide", "ars_nouveau:worn_notebook", "botania:lexicon", "compactmachines:personal_shrinking_device", "cookingforblockheads:crafting_book", "cookingforblockheads:no_filter_edition", "cookingforblockheads:recipe_book", "ftbquests:book", "guideme:guide", "modonomicon:modonomicon", "occultism:dictionary_of_spirits", "patchouli:guide_book", "rftoolsbase:manual", "solcarrot:food_book"]
+	#Mod aliases
+	aliases = ["xnet=rftoolsbase", "modonomicon=theurgy"]

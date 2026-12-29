@@ -1,0 +1,454 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "22_nether"
+	group: "3F0AAB2F9FBAC45F"
+	icon: {
+		id: "minecraft:crying_obsidian"
+	}
+	id: "2E51E7485114B0C8"
+	images: [ ]
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "7F0DC8054B67659F"
+			rewards: [
+				{
+					count: 4
+					id: "61DA650C56D1CF4F"
+					item: {
+						count: 1
+						id: "naturesaura:bottle_two_the_rebottling"
+					}
+					type: "item"
+				}
+				{
+					id: "6144C064B2AD8E73"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+				{
+					id: "4F61F0A279573C75"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "42F5775A66F5C184"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F0DC8054B67659F"]
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			id: "2D21DB42804F3967"
+			optional: true
+			rewards: [
+				{
+					id: "1CC103422C3BD4AA"
+					table_id: 3595973777067725823L
+					type: "random"
+				}
+				{
+					id: "6B720809277E4AF3"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				biome: "gardens_of_the_dead:soulblight_forest"
+				id: "490D6067BC7CCDDE"
+				type: "biome"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7F0DC8054B67659F"]
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "5BB7939F4EEC6853"
+			rewards: [
+				{
+					count: 8
+					id: "1A7DEBE4860EF8F0"
+					item: {
+						count: 1
+						id: "minecraft:nether_wart"
+					}
+					type: "item"
+				}
+				{
+					id: "1134077155FE1322"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "2854516D63086FE3"
+					structure: "betterfortresses:fortress"
+					type: "structure"
+				}
+				{
+					count: 6L
+					id: "1783B3B91B95FDA6"
+					item: { count: 1, id: "minecraft:blaze_rod" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F0DC8054B67659F"]
+			icon: {
+				id: "geore:budding_ancient_debris"
+			}
+			id: "5326DB3D6D5645F8"
+			optional: true
+			rewards: [
+				{
+					id: "668473069AA6620C"
+					table_id: 6000363051333854818L
+					type: "choice"
+				}
+				{
+					id: "5B6E6193D59AA62A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "55439E8FE6FC3FFF"
+				item: { count: 1, id: "minecraft:ancient_debris" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5BB7939F4EEC6853"]
+			icon: {
+				id: "forbidden_arcanus:enchanted_soul"
+			}
+			id: "4A8871B5C373F825"
+			optional: true
+			rewards: [
+				{
+					count: 3
+					id: "16C27CF6A6E0A07D"
+					item: {
+						count: 1
+						id: "kubejs:orrery_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "3005BB42C1726744"
+					type: "xp"
+					xp: 180
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			tasks: [
+				{
+					dimension: "minecraft:the_nether"
+					id: "5C8DB32F768B5026"
+					type: "dimension"
+				}
+				{
+					count: 4L
+					id: "115D608C8411DB6E"
+					item: { count: 1, id: "forbidden_arcanus:enchanted_soul" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5BB7939F4EEC6853"]
+			icon: {
+				id: "cataclysm:monstrous_horn"
+			}
+			id: "171802DF01CACA49"
+			optional: true
+			rewards: [
+				{
+					id: "2863FE9779BC1F6F"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "218E425D69729C11"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "28648A53E5A0519D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5BB7939F4EEC6853"]
+			icon: {
+				id: "cataclysm:ignitium_ingot"
+			}
+			id: "16E21FABFB7DB001"
+			optional: true
+			rewards: [
+				{
+					id: "309C37F70F62EF17"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "422D09658291CF26"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "5A1ACA09E45302BD"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "minecraft:flint_and_steel"
+			}
+			id: "7135B8613807A38A"
+			rewards: [
+				{
+					id: "2297E66821788F34"
+					item: {
+						count: 1
+						id: "minecraft:potion"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "6AB94308CA5D7E6E"
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
+					type: "item"
+				}
+				{
+					id: "2C71142BE273FE89"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1F1951F7CF13300D"
+					item: { count: 1, id: "minecraft:flint_and_steel" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "681175F79573737F"
+					item: { count: 1, id: "naturesaura:bottle_two_the_rebottling" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F0DC8054B67659F"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "11083726EE6EAE96"
+			rewards: [
+				{
+					id: "791C4CF40629785C"
+					item: {
+						count: 1
+						id: "waystones:blackstone_waystone"
+					}
+					type: "item"
+				}
+				{
+					id: "3CCC860B918B8B98"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "295AE8C1FCC039A8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2D21DB42804F3967"]
+			icon: {
+				id: "gardens_of_the_dead:glowing_soul_spore"
+			}
+			id: "614436C416D495E5"
+			rewards: [
+				{
+					count: 16
+					id: "1AB51D86859A4E3B"
+					item: {
+						count: 1
+						id: "gardens_of_the_dead:soulblight_planks"
+					}
+					type: "item"
+				}
+				{
+					id: "203C2BEB7D3F6F22"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				count: 2L
+				id: "5801277387AC51C5"
+				item: { count: 1, id: "gardens_of_the_dead:glowing_soul_spore" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.2d
+		}
+		{
+			dependencies: ["5BB7939F4EEC6853"]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "26E1958C02401A11"
+			rewards: [
+				{
+					id: "3F886CEBD51FEB29"
+					item: {
+						count: 1
+						id: "hostilenetworks:blank_data_model"
+					}
+					type: "item"
+				}
+				{
+					id: "6FA3B55BBF20024F"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 6L
+					id: "1AC2A9B4B7178EB6"
+					item: { count: 1, id: "minecraft:blaze_rod" }
+					type: "item"
+				}
+				{
+					id: "4DACE8543CC47D6B"
+					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5326DB3D6D5645F8"]
+			icon: {
+				id: "minecraft:netherite_scrap"
+			}
+			id: "6D8CB314536868DE"
+			rewards: [
+				{
+					id: "79A3458C04E20E4D"
+					item: {
+						count: 1
+						id: "minecraft:netherite_upgrade_smithing_template"
+					}
+					type: "item"
+				}
+				{
+					id: "6FD4D8D403CBC969"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 4L
+				id: "41281127BDD2D361"
+				item: { count: 1, id: "minecraft:netherite_scrap" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4A8871B5C373F825"]
+			icon: {
+				id: "cataclysm:monstrous_eye"
+			}
+			id: "524D9C1B6DCC93A8"
+			rewards: [
+				{
+					count: 4
+					id: "15B61D79F2A51109"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "46BF0B48E9C59BC9"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "6487C4669E1E4E26"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -2.8d
+		}
+	]
+}

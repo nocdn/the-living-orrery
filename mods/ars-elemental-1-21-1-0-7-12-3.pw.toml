@@ -1,0 +1,8 @@
+name = "ars_elemental-1.21.1-0.7.12.3"
+filename = "ars_elemental-1.21.1-0.7.12.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10330/360/ars_elemental-1.21.1-0.7.12.3.jar"
+hash-format = "sha512"
+hash = "9614910fc29b9896ef4a3b07828ec7a5662f7a9f0d5d2ba1c9bd8e0464ed9597a3233370c14ee96b137492d43fd215e2c33f35698cb7c84059f54ea75dbae7ec"

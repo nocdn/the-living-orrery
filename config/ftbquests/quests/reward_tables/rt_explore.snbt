@@ -1,0 +1,58 @@
+{
+	id: "31E7771913BDD3FF"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 2
+			id: "56D75B27F2395606"
+			item: {
+				count: 1
+				id: "kubejs:orrery_shard"
+			}
+			weight: 1.2f
+		}
+		{
+			count: 4
+			id: "7B6A69148A6A4540"
+			item: {
+				count: 1
+				id: "waystones:warp_dust"
+			}
+		}
+		{
+			count: 2
+			id: "30D6A63AE989E335"
+			item: {
+				count: 1
+				id: "botania:black_lotus"
+			}
+			weight: 0.9f
+		}
+		{
+			count: 6
+			id: "6D1BBA9B28394CB7"
+			item: {
+				count: 1
+				id: "ars_nouveau:source_gem"
+			}
+		}
+		{
+			count: 6
+			id: "26C6DFAB270FF0B8"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+		}
+		{
+			count: 32
+			id: "322EF36589C7C51D"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 0.8f
+		}
+	]
+}

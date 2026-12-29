@@ -1,0 +1,643 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "14_industrial_foregoing"
+	group: "3A29DAC0B835EF23"
+	icon: {
+		id: "industrialforegoing:dissolution_chamber"
+	}
+	id: "75218BF10AB5D9F2"
+	images: [ ]
+	order_index: 5
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "industrialforegoing:plastic"
+			}
+			id: "2463832AA6411DB5"
+			rewards: [
+				{
+					count: 8
+					id: "2BFBF57DA653EE1A"
+					item: {
+						count: 1
+						id: "industrialforegoing:plastic"
+					}
+					type: "item"
+				}
+				{
+					id: "55FCBCDD45BBA6AF"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6B0BFAA4F70A3DDA"
+					item: { count: 1, id: "industrialforegoing:machine_frame_pity" }
+					type: "item"
+				}
+				{
+					id: "36AF7381AECFF693"
+					item: { count: 1, id: "industrialforegoing:fluid_extractor" }
+					type: "item"
+				}
+				{
+					id: "2A220B9B792BD397"
+					item: { count: 1, id: "industrialforegoing:latex_processing_unit" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "53E7ACA69DD330FE"
+					item: { count: 1, id: "industrialforegoing:plastic" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2463832AA6411DB5"]
+			icon: {
+				id: "industrialforegoing:dissolution_chamber"
+			}
+			id: "7E8B7392AB54D23A"
+			rewards: [
+				{
+					id: "29F21F2C286ECB87"
+					table_id: 6000363051333854818L
+					type: "choice"
+				}
+				{
+					id: "725B21A1E82386F0"
+					type: "xp"
+					xp: 110
+				}
+			]
+			tasks: [
+				{
+					id: "4415E070D511BF40"
+					item: { count: 1, id: "industrialforegoing:dissolution_chamber" }
+					type: "item"
+				}
+				{
+					id: "398113EB28E76A7C"
+					item: { count: 1, id: "industrialforegoing:machine_frame_simple" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "33E5B9F1C0C45FE2"
+					item: { count: 1, id: "kubejs:harmonic_circuit" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E8B7392AB54D23A"]
+			icon: {
+				id: "industrialforegoing:pink_slime_bucket"
+			}
+			id: "69DD0C2132710390"
+			rewards: [
+				{
+					count: 2
+					id: "7494BD5B777391B6"
+					item: {
+						count: 1
+						id: "industrialforegoing:pink_slime_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1CE85D8FAEEDB0A2"
+					type: "xp"
+					xp: 130
+				}
+			]
+			tasks: [
+				{
+					id: "1997F3F4068DB15C"
+					item: { count: 1, id: "industrialforegoing:pink_slime_bucket" }
+					type: "item"
+				}
+				{
+					id: "2B288285C456415B"
+					item: { count: 1, id: "industrialforegoing:machine_frame_advanced" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["69DD0C2132710390"]
+			icon: {
+				id: "industrialforegoing:ether_gas_bucket"
+			}
+			id: "2FE87170E365B3F1"
+			rewards: [
+				{
+					id: "1959AEE480ED56CA"
+					item: {
+						count: 1
+						id: "industrialforegoing:machine_frame_supreme"
+					}
+					type: "item"
+				}
+				{
+					id: "1C5E4F813CD72429"
+					type: "xp"
+					xp: 220
+				}
+			]
+			tasks: [
+				{
+					id: "4E4010448077C118"
+					item: { count: 1, id: "industrialforegoing:stasis_chamber" }
+					type: "item"
+				}
+				{
+					id: "6196BF572C218DDF"
+					item: { count: 1, id: "industrialforegoing:laser_drill" }
+					type: "item"
+				}
+				{
+					id: "259569114A107FF8"
+					item: { count: 1, id: "industrialforegoing:fluid_laser_base" }
+					type: "item"
+				}
+				{
+					id: "235CA18D15CF01BD"
+					item: { count: 1, id: "industrialforegoing:ether_gas_bucket" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2FE87170E365B3F1"]
+			icon: {
+				id: "industrialforegoingsouls:soul_surge"
+			}
+			id: "1214C894FE5DAD0B"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "1A6926A39B4F3284"
+					item: {
+						count: 1
+						id: "industrialforegoingsouls:soul_network_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "2895387DDD0B3620"
+					type: "xp"
+					xp: 180
+				}
+			]
+			tasks: [
+				{
+					id: "634B5871E246632C"
+					item: { count: 1, id: "industrialforegoingsouls:soul_laser_base" }
+					type: "item"
+				}
+				{
+					id: "3CD210E730C0AA84"
+					item: { count: 1, id: "industrialforegoingsouls:soul_surge" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["69DD0C2132710390"]
+			icon: {
+				id: "industrialforegoing:ore_laser_base"
+			}
+			id: "28ED55EF4ADE3441"
+			optional: true
+			rewards: [
+				{
+					id: "3E739343ABFF4FA9"
+					table_id: 6000363051333854818L
+					type: "choice"
+				}
+				{
+					id: "63EB974C0D7C6266"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [{
+				id: "2EE10F670687BA38"
+				item: { count: 1, id: "industrialforegoing:ore_laser_base" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -3.2d
+		}
+		{
+			icon: {
+				id: "industrialforegoing:fluid_extractor"
+			}
+			id: "2A7C6906901B0326"
+			rewards: [
+				{
+					count: 16
+					id: "2E95EA338D5750E3"
+					item: {
+						count: 1
+						id: "minecraft:acacia_log"
+					}
+					type: "item"
+				}
+				{
+					id: "2A53E9135A90C710"
+					type: "xp"
+					xp: 35
+				}
+			]
+			tasks: [
+				{
+					id: "7034EA18D5ED6070"
+					item: { count: 1, id: "industrialforegoing:fluid_extractor" }
+					type: "item"
+				}
+				{
+					id: "226BB07038B6882C"
+					item: { count: 1, id: "industrialforegoing:latex_processing_unit" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2463832AA6411DB5"]
+			icon: {
+				id: "industrialforegoing:machine_frame_simple"
+			}
+			id: "76CF9EE46E531F6E"
+			rewards: [
+				{
+					count: 8
+					id: "2A287DB331BBDAE3"
+					item: {
+						count: 1
+						id: "industrialforegoing:plastic"
+					}
+					type: "item"
+				}
+				{
+					id: "78D433ABA68CE431"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "66665798F8957DF0"
+					item: { count: 1, id: "industrialforegoing:machine_frame_pity" }
+					type: "item"
+				}
+				{
+					id: "351F76A6CB5AD54E"
+					item: { count: 1, id: "industrialforegoing:machine_frame_simple" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7E8B7392AB54D23A"]
+			icon: {
+				id: "industrialforegoing:dissolution_chamber"
+			}
+			id: "6205602C185E66C5"
+			rewards: [
+				{
+					count: 2
+					id: "22AE5E08C818C3D6"
+					item: {
+						count: 1
+						id: "kubejs:harmonic_circuit"
+					}
+					type: "item"
+				}
+				{
+					id: "71AFE4BBB9C640E2"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [{
+				id: "703921D85883996C"
+				item: { count: 1, id: "industrialforegoing:dissolution_chamber" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7E8B7392AB54D23A"]
+			icon: {
+				id: "industrialforegoing:mob_slaughter_factory"
+			}
+			id: "1D29419DCF347FEF"
+			rewards: [
+				{
+					count: 4
+					id: "1A3156AACA368AA8"
+					item: {
+						count: 1
+						id: "industrialforegoing:pink_slime"
+					}
+					type: "item"
+				}
+				{
+					id: "3C8CA575C9A16138"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [
+				{
+					id: "635EF5D948FAF5CE"
+					item: { count: 1, id: "industrialforegoing:mob_slaughter_factory" }
+					type: "item"
+				}
+				{
+					id: "1DCA8EE410121E23"
+					item: { count: 1, id: "industrialforegoing:pink_slime_bucket" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["69DD0C2132710390"]
+			icon: {
+				id: "industrialforegoing:plant_gatherer"
+			}
+			id: "15B41FDC3E4E21CB"
+			optional: true
+			rewards: [{
+				id: "52E626BFFFC27C6A"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [
+				{
+					id: "367A86B2119B7B4D"
+					item: { count: 1, id: "industrialforegoing:plant_sower" }
+					type: "item"
+				}
+				{
+					id: "51432A41E5DDEDE7"
+					item: { count: 1, id: "industrialforegoing:plant_gatherer" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -4.8d
+		}
+		{
+			dependencies: ["2FE87170E365B3F1"]
+			icon: {
+				id: "industrialforegoing:stasis_chamber"
+			}
+			id: "5EC49F9D599E79ED"
+			rewards: [
+				{
+					count: 2
+					id: "555F2C7EB6CC0F57"
+					item: {
+						count: 1
+						id: "industrialforegoing:laser_drill"
+					}
+					type: "item"
+				}
+				{
+					id: "21A4B5469D172B09"
+					type: "xp"
+					xp: 55
+				}
+			]
+			tasks: [
+				{
+					id: "58043F90D00DA7B8"
+					item: { count: 1, id: "industrialforegoing:stasis_chamber" }
+					type: "item"
+				}
+				{
+					id: "4763284D9BAB1E62"
+					item: { count: 1, id: "industrialforegoing:fluid_laser_base" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "408E499CF4FDA579"
+					item: { count: 1, id: "industrialforegoing:laser_drill" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2FE87170E365B3F1"]
+			icon: {
+				id: "industrialforegoing:hydroponic_bed"
+			}
+			id: "40AEF19900C300C8"
+			optional: true
+			rewards: [{
+				id: "10EF152EF229CCF4"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "716246A2D86E125B"
+				item: { count: 1, id: "industrialforegoing:hydroponic_bed" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7E8B7392AB54D23A"]
+			icon: {
+				components: {
+					"titanium:augments": {
+						Speed: 3.0f
+					}
+				}
+				id: "industrialforegoing:speed_addon_tier_2"
+			}
+			id: "46DFCD49135C4B1F"
+			rewards: [
+				{
+					count: 2
+					id: "61A0CBF113107F29"
+					item: {
+						components: {
+							"titanium:augments": {
+								Speed: 3.0f
+							}
+						}
+						count: 1
+						id: "industrialforegoing:speed_addon_tier_2"
+					}
+					type: "item"
+				}
+				{
+					id: "46586ED0A4F3C066"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6758252BE0AA709F"
+					item: { components: { "titanium:augments": { Speed: 3.0f } }, count: 1, id: "industrialforegoing:speed_addon_tier_2" }
+					type: "item"
+				}
+				{
+					id: "76BD6D13722A7F54"
+					item: { components: { "titanium:augments": { Efficiency: 0.8f } }, count: 1, id: "industrialforegoing:efficiency_addon_tier_2" }
+					type: "item"
+				}
+				{
+					id: "71B23513EE7C0413"
+					item: { components: { "titanium:augments": { Processing: 3.0f } }, count: 1, id: "industrialforegoing:processing_addon_tier_2" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["69DD0C2132710390"]
+			icon: {
+				id: "industrialforegoing:enchantment_extractor"
+			}
+			id: "605A537D5027A093"
+			rewards: [
+				{
+					count: 16
+					id: "273B6374E45FC00B"
+					item: {
+						count: 1
+						id: "minecraft:book"
+					}
+					type: "item"
+				}
+				{
+					id: "2155D6BB4F1C3752"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "5D60F89F25D3FC11"
+					item: { count: 1, id: "industrialforegoing:enchantment_extractor" }
+					type: "item"
+				}
+				{
+					id: "40EE12221410DC93"
+					item: { count: 1, id: "industrialforegoing:enchantment_applicator" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1D29419DCF347FEF"]
+			icon: {
+				id: "industrialforegoing:mob_crusher"
+			}
+			id: "28E42B7E8046E625"
+			rewards: [
+				{
+					count: 2
+					id: "101426DE553854C8"
+					item: {
+						count: 1
+						id: "industrialforegoing:mob_imprisonment_tool"
+					}
+					type: "item"
+				}
+				{
+					id: "1156D35B90392C41"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "2C7AB1E090691AC8"
+					item: { count: 1, id: "industrialforegoing:mob_crusher" }
+					type: "item"
+				}
+				{
+					id: "3DB182131F6E4C86"
+					item: { count: 1, id: "industrialforegoing:mob_duplicator" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["69DD0C2132710390"]
+			icon: {
+				id: "industrialforegoing:mycelial_pink"
+			}
+			id: "388D91D99BAB8093"
+			rewards: [
+				{
+					count: 8
+					id: "5F4028EF2D61422F"
+					item: {
+						count: 1
+						id: "botania:pink_mystical_flower"
+					}
+					type: "item"
+				}
+				{
+					id: "16349AFC9CB93DE7"
+					type: "xp"
+					xp: 55
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "552C12A10C2923F2"
+				item: { count: 1, id: "industrialforegoing:mycelial_pink" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+	]
+}

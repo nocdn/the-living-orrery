@@ -1,0 +1,8 @@
+name = "valhelsia_core-neoforge-1.21.1-1.1.6"
+filename = "valhelsia_core-neoforge-1.21.1-1.1.6.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9616/554/valhelsia_core-neoforge-1.21.1-1.1.6.jar"
+hash-format = "sha512"
+hash = "d3fc3b07e706ead158b9dd3be9c854dab7f545f37dd65398dcfe7eefe11d5e885e0d7278c9a731efddbb89943a17838c41a60eb0de6806b18172357a07414f2a"

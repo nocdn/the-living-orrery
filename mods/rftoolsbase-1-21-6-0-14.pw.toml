@@ -1,0 +1,8 @@
+name = "rftoolsbase-1.21-6.0.14"
+filename = "rftoolsbase-1.21-6.0.14.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10108/428/rftoolsbase-1.21-6.0.14.jar"
+hash-format = "sha512"
+hash = "bd2c821bc90bb6241b3b9759ac5dd3cd8f42ec81c36f9947f53246a23b9a660e931a361762e319eeb5471628fc59b706f5d091ee16dedb0e8700405393ec5b65"

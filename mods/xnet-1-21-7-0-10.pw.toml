@@ -1,0 +1,8 @@
+name = "xnet-1.21-7.0.10"
+filename = "xnet-1.21-7.0.10.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10108/460/xnet-1.21-7.0.10.jar"
+hash-format = "sha512"
+hash = "399afdee84f1c9d26cded3370f4dbd0a1ac4e0681c68011d2d5ca8b792890d023f9787797d4cf78f2f70020a22cf96d1a7a9f0e1c84b08f99c046ce4caf9e2fb"

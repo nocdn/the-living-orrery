@@ -1,0 +1,11 @@
+.git/**
+.gitignore
+.packwizignore
+LICENSE
+README.md
+DESIGN.md
+MODLIST.md
+manifest_lock.json
+mmc-pack.json
+orrery_icon.png
+scripts/**

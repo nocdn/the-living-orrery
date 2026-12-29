@@ -1,0 +1,8 @@
+name = "GeOre-1.21.1-6.2.4"
+filename = "GeOre-1.21.1-6.2.4.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9101/819/GeOre-1.21.1-6.2.4.jar"
+hash-format = "sha512"
+hash = "2381d6425952222e1319cb5727948c82c1973d225ff806d4312b3f71d38d415e29219bda288015b4be9e8e42a5c77102a9bef79d936ec043d8d2780392f5d941"

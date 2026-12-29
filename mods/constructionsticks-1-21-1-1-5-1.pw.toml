@@ -1,0 +1,8 @@
+name = "ConstructionSticks-1.21.1-1.5.1"
+filename = "ConstructionSticks-1.21.1-1.5.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10062/952/ConstructionSticks-1.21.1-1.5.1.jar"
+hash-format = "sha512"
+hash = "348cecffc85eab3798794b7c1224f65496cf8ced5b92226cc340b4b096db07e3d48fc6a7f43f66092b9c4e21a0ed125e9a5f0556f19857a7888e244ece716035"

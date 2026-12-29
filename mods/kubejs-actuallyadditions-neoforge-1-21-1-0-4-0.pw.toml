@@ -1,0 +1,13 @@
+name = "KubeJS-ActuallyAdditions-NeoForge-1.21.1-0.4.0"
+filename = "kubejs_actuallyadditions-neoforge-1.21.1-0.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9UjcQ49t/versions/v72M03bi/kubejs_actuallyadditions-neoforge-1.21.1-0.4.0.jar"
+hash-format = "sha512"
+hash = "86c00e2b812fd903dc7808b0e7a6b4db4b3ef7c729b0a7c9a4af72fd56ab8acc85a985204afddd0b087eac5f3f2e73e262684e2825f2b5a98a56cf69c4fa3d70"
+
+[update]
+[update.modrinth]
+mod-id = "9UjcQ49t"
+version = "v72M03bi"

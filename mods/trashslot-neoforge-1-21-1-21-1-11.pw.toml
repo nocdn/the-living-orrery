@@ -1,0 +1,8 @@
+name = "trashslot-neoforge-1.21.1-21.1.11"
+filename = "trashslot-neoforge-1.21.1-21.1.11.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8163/135/trashslot-neoforge-1.21.1-21.1.11.jar"
+hash-format = "sha512"
+hash = "8e56e3bd91536a3393500c32badcfb43912bc2a262e2d98348e38fe25604973c23e3923c041903b0f64252e5ff3a6ef43e333f71b4c31b127de8c51014dbf9cc"

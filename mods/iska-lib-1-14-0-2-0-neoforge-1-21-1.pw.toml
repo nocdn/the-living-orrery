@@ -1,0 +1,8 @@
+name = "iska_lib-1.14.0.2.0-neoforge-1.21.1"
+filename = "iska_lib-1.14.0.2.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9693/49/iska_lib-1.14.0.2.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "988f5ffeafc1e90173edbd4062c5d5ab0e4e08e97c8e06cbebde8ef96a510543d2ff4c43e8568e8328f2abcad35fd82c49ba6eff07c9e63774cc7f11b2fb373c"

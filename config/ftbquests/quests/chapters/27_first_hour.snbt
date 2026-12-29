@@ -1,0 +1,646 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "27_first_hour"
+	group: "39DF5601AB5A7190"
+	icon: {
+		id: "minecraft:campfire"
+	}
+	id: "1C1E2946B0713556"
+	images: [ ]
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "7C2F74F1E28C5A02"
+			rewards: [
+				{
+					count: 16
+					id: "3B6F5D1ADDA96FD6"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "756E2694AEA213A2"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "32FFA16F312A791F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "258D26F7667B2A60"
+					item: { count: 1, id: "minecraft:crafting_table" }
+					type: "item"
+				}
+				{
+					id: "164D19709F290CAE"
+					item: { count: 1, id: "minecraft:furnace" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C2F74F1E28C5A02"]
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "1D1D5BB901C26B5A"
+			rewards: [
+				{
+					count: 4
+					id: "1B4B3D3FB7DCCDD7"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "471481DBCF054313"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "10D0E4910BBBA000"
+				item: { count: 1, id: "minecraft:white_bed" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7C2F74F1E28C5A02"]
+			icon: {
+				id: "botania:white_mystical_flower"
+			}
+			id: "60AB6106E6892D92"
+			rewards: [
+				{
+					count: 4
+					id: "6BB7069595C45CCC"
+					item: {
+						count: 1
+						id: "botania:white_mystical_flower"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "37924FFC4029A72E"
+					item: {
+						count: 1
+						id: "ars_nouveau:sourceberry_bush"
+					}
+					type: "item"
+				}
+				{
+					id: "5387BFBAA34E6269"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 16L
+					id: "375A3F805B154E50"
+					item: { count: 1, id: "minecraft:clay_ball" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "114B6D003C1EE622"
+					item: { count: 1, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C2F74F1E28C5A02"]
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "6CA7CAE6DB6A2B59"
+			rewards: [
+				{
+					id: "1C125BCA29702EDF"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+				{
+					id: "44A7CE681E189732"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "20998C5BF82B5F35"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["60AB6106E6892D92"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "141C26ACF7488954"
+			rewards: [
+				{
+					id: "161D72F6F3163FA6"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					type: "item"
+				}
+				{
+					id: "11F0EA41ACC568B8"
+					item: {
+						count: 1
+						id: "solcarrot:food_book"
+					}
+					type: "item"
+				}
+				{
+					id: "1AFE37B2D2A2A7F7"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1B98C7479A846F2E"
+					item: { count: 1, id: "farmersdelight:flint_knife" }
+					type: "item"
+				}
+				{
+					id: "5934DE9B27045620"
+					item: { count: 1, id: "farmersdelight:cutting_board" }
+					type: "item"
+				}
+				{
+					id: "55FF89C5B6179654"
+					item: { count: 1, id: "farmersdelight:cooking_pot" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["60AB6106E6892D92"]
+			icon: {
+				id: "minecraft:shears"
+			}
+			id: "5D7827EFEAF07DF1"
+			rewards: [
+				{
+					count: 6
+					id: "190CEB022392A560"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "64C25386B7DDFB93"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "551E9C46D0FF9025"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5A2D782AFFD0D5CB"
+					item: { count: 1, id: "minecraft:iron_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "2A5D7240B81DD40F"
+					item: { count: 1, id: "minecraft:shears" }
+					type: "item"
+				}
+				{
+					id: "262910ACE7F17BC1"
+					item: { count: 1, id: "minecraft:water_bucket" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["60AB6106E6892D92"]
+			icon: {
+				id: "minecraft:blast_furnace"
+			}
+			id: "69BD065E3734FB1C"
+			rewards: [
+				{
+					count: 16
+					id: "2A54422A19D433A3"
+					item: {
+						count: 1
+						id: "minecraft:charcoal"
+					}
+					type: "item"
+				}
+				{
+					id: "630A2BAC76C61C8D"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7B5AFBD4300BF911"
+					item: { count: 1, id: "minecraft:blast_furnace" }
+					type: "item"
+				}
+				{
+					id: "7B81A64D28F3C574"
+					item: { count: 1, id: "minecraft:smoker" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6CA7CAE6DB6A2B59"
+				"5D7827EFEAF07DF1"
+			]
+			icon: {
+				id: "functionalstorage:oak_1"
+			}
+			id: "61A42D235B9512C0"
+			rewards: [
+				{
+					count: 2
+					id: "4FA847770AB79FEE"
+					item: {
+						count: 1
+						id: "functionalstorage:copper_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "297548EC9C963F31"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 2L
+					id: "12EA568F89791AF5"
+					item: { count: 1, id: "functionalstorage:oak_1" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7AE858AA67E5A9B3"
+					item: { count: 1, id: "functionalstorage:oak_4" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6CA7CAE6DB6A2B59"]
+			icon: {
+				id: "sophisticatedbackpacks:magnet_upgrade"
+			}
+			id: "14AE286DF0D30E84"
+			rewards: [
+				{
+					id: "2249A67113BDBB94"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "13C6C71B382A67E4"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "1343C639FB22AB13"
+					item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
+					type: "item"
+				}
+				{
+					id: "4142DAC624AD2CE2"
+					item: { count: 1, id: "supplementaries:sack" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"1D1D5BB901C26B5A"
+				"5D7827EFEAF07DF1"
+			]
+			icon: {
+				id: "waystones:waystone"
+			}
+			id: "16347134E84CE728"
+			rewards: [
+				{
+					count: 4
+					id: "1ECE630D8F1F94C5"
+					item: {
+						count: 1
+						id: "waystones:warp_scroll"
+					}
+					type: "item"
+				}
+				{
+					id: "6034610E99F26B52"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "7E79FE114BA6778D"
+				item: { count: 1, id: "waystones:waystone" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5D7827EFEAF07DF1"]
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "6278C9C18A108970"
+			rewards: [
+				{
+					count: 4
+					id: "76F1C4FA45207671"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+				{
+					id: "27492F031BE92998"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 3L
+					id: "6409A3728C4287C8"
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3F7FD69B949D17E0"
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6FA173A29643DE07"
+					item: { count: 1, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6278C9C18A108970"]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "14224088431A46C7"
+			rewards: [
+				{
+					count: 16
+					id: "3D75AFFF9D51E936"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+				{
+					id: "63787B61FD6D1299"
+					type: "xp"
+					xp: 55
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "508B4E4BC4B9DD5D"
+					item: { count: 1, id: "minecraft:enchanting_table" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7EF1836B23AEB8E1"
+					item: { count: 1, id: "minecraft:bookshelf" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["141C26ACF7488954"]
+			icon: {
+				id: "solcarrot:food_book"
+			}
+			id: "222A52C139D89AF0"
+			rewards: [
+				{
+					count: 2
+					id: "3B91A39B0A7A8A28"
+					item: {
+						count: 1
+						id: "farmersdelight:apple_pie"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "18995AE28B39774E"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+				{
+					id: "4D4430A003995CCC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "7C9001D4DE1391BA"
+				item: { count: 1, id: "solcarrot:food_book" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6278C9C18A108970"]
+			icon: {
+				id: "kubejs:orrery_shard"
+			}
+			id: "3B97C459715B2295"
+			rewards: [
+				{
+					id: "37D6B97C71F480ED"
+					table_id: 3595973777067725823L
+					type: "random"
+				}
+				{
+					id: "7BC95D9700A22FD4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "671058B8ADC34598"
+				item: { count: 1, id: "kubejs:orrery_shard" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["61A42D235B9512C0"]
+			icon: {
+				id: "chipped:carpenters_table"
+			}
+			id: "77B6F429EF439607"
+			rewards: [
+				{
+					id: "3BCBB4193DE1C712"
+					item: {
+						count: 1
+						id: "chipped:botanist_workbench"
+					}
+					type: "item"
+				}
+				{
+					id: "694D8DD0AA06DC6D"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "2F45D506B88501EB"
+					item: { count: 1, id: "chipped:carpenters_table" }
+					type: "item"
+				}
+				{
+					id: "508649D111FA46C9"
+					item: { count: 1, id: "chipped:mason_table" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"5D7827EFEAF07DF1"
+				"6278C9C18A108970"
+			]
+			icon: {
+				id: "kubejs:aurelia_clay"
+			}
+			id: "6BD4687C8002E5E2"
+			rewards: [
+				{
+					id: "13EB713913888329"
+					table_id: 6000363051333854818L
+					type: "random"
+				}
+				{
+					id: "5F14C0A5C982D7B0"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "5B1094851E89AFA7"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

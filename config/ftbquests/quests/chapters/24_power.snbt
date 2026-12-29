@@ -1,0 +1,466 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "24_power"
+	group: "16C85671A18E04F3"
+	icon: {
+		id: "justdirethings:generatorfluidt1"
+	}
+	id: "10420179EE49C294"
+	images: [ ]
+	order_index: 4
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1A597C91789FFB5B"
+			rewards: [
+				{
+					count: 4
+					id: "5CC186BA5A1D4D84"
+					item: {
+						count: 1
+						id: "minecraft:coal_block"
+					}
+					type: "item"
+				}
+				{
+					id: "46EDD501773E6B36"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "67DD928C4B6928CE"
+				item: { count: 1, id: "actuallyadditions:coal_generator" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A597C91789FFB5B"]
+			id: "46BE63A76893A46D"
+			rewards: [
+				{
+					count: 8
+					id: "3A5D6C1B587C7984"
+					item: {
+						count: 1
+						id: "justdirethings:coal_t2"
+					}
+					type: "item"
+				}
+				{
+					id: "238331537618EB25"
+					type: "xp"
+					xp: 110
+				}
+			]
+			tasks: [{
+				id: "5587CA2527F56EB8"
+				item: { count: 1, id: "justdirethings:generatorfluidt1" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["46BE63A76893A46D"]
+			id: "6ECE27D39427F48C"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "44748CAF99534005"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "262B7DE3FFF4F21F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [{
+				id: "5A18FB626AF9A797"
+				item: { count: 1, id: "fluxnetworks:flux_point" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["46BE63A76893A46D"]
+			icon: {
+				id: "oritech:reactor_controller"
+			}
+			id: "450289C952487004"
+			rewards: [
+				{
+					id: "76C59DBD8F5A5FF9"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "4ACF4ECDE9E9C70E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "1FA865883A7AC631"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A597C91789FFB5B"]
+			icon: {
+				id: "actuallyadditions:coal_generator"
+			}
+			id: "5A46B2B3C21F99E5"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "33D12567FFF5EDDE"
+					item: {
+						count: 1
+						id: "minecraft:coal_block"
+					}
+					type: "item"
+				}
+				{
+					id: "38F507F1CA4541A2"
+					type: "xp"
+					xp: 35
+				}
+			]
+			tasks: [{
+				id: "3E7BD497657C307D"
+				item: { count: 1, id: "actuallyadditions:coal_generator" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1A597C91789FFB5B"]
+			icon: {
+				id: "enderio:energetic_photovoltaic_module"
+			}
+			id: "21952F462AC70FED"
+			optional: true
+			rewards: [{
+				id: "1B67D8FA31CF8E4F"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "18AE1198EA34915B"
+				item: { count: 1, id: "enderio:energetic_photovoltaic_module" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["46BE63A76893A46D"]
+			icon: {
+				id: "justdirethings:generatort1"
+			}
+			id: "2A4054AD3C78B453"
+			rewards: [{
+				id: "26C707658CEBABA9"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "7E8B3831CF3EAE3D"
+				item: { count: 1, id: "justdirethings:generatort1" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6ECE27D39427F48C"]
+			icon: {
+				id: "fluxnetworks:basic_flux_storage"
+			}
+			id: "57B9A74B479D4DB8"
+			rewards: [{
+				id: "73F35C94C4B64F5D"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "19C79490EF764664"
+				item: { count: 1, id: "fluxnetworks:basic_flux_storage" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6ECE27D39427F48C"]
+			icon: {
+				id: "appflux:induction_card"
+			}
+			id: "7B0DADF955371DD9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5C501F47FE9156C4"
+					item: {
+						count: 1
+						id: "appflux:induction_card"
+					}
+					type: "item"
+				}
+				{
+					id: "1D7FB11900E87807"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "3E7B659B76EEA68A"
+				item: { count: 1, id: "appflux:induction_card" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["450289C952487004"]
+			icon: {
+				id: "oritech:fuel_generator_block"
+			}
+			id: "3443C43A0B139047"
+			optional: true
+			rewards: [{
+				id: "7CD5970B95CFDA4A"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [{
+				id: "6750A86689D47249"
+				item: { count: 1, id: "oritech:fuel_generator_block" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1A597C91789FFB5B"]
+			icon: {
+				id: "actuallyadditions:coal_generator"
+			}
+			id: "1A113D7587433AE9"
+			rewards: [
+				{
+					count: 4
+					id: "10F9FEC251D16BC8"
+					item: {
+						count: 1
+						id: "minecraft:coal_block"
+					}
+					type: "item"
+				}
+				{
+					id: "2AFEFA89961CC9A9"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "243733962BCB0420"
+				item: { count: 1, id: "actuallyadditions:coal_generator" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A597C91789FFB5B"]
+			icon: {
+				id: "actuallyadditions:oil_generator"
+			}
+			id: "50ED0087C991D8EA"
+			rewards: [
+				{
+					count: 16
+					id: "1FDD886917CDE58F"
+					item: {
+						count: 1
+						id: "actuallyadditions:canola"
+					}
+					type: "item"
+				}
+				{
+					id: "1B550C41903506F2"
+					type: "xp"
+					xp: 55
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				id: "676AE99AFEEA6E70"
+				item: { count: 1, id: "actuallyadditions:oil_generator" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["46BE63A76893A46D"]
+			icon: {
+				id: "pneumaticcraft:pneumatic_dynamo"
+			}
+			id: "7004191B4EA6AAFD"
+			rewards: [
+				{
+					count: 8
+					id: "5F4D05E0BD8862A8"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pressure_tube"
+					}
+					type: "item"
+				}
+				{
+					id: "6685720AD764C4B9"
+					type: "xp"
+					xp: 65
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "5E94A4E9699B56E0"
+				item: { count: 1, id: "pneumaticcraft:pneumatic_dynamo" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6ECE27D39427F48C"]
+			icon: {
+				id: "fluxnetworks:flux_plug"
+			}
+			id: "1B8E1605E205B885"
+			rewards: [
+				{
+					id: "70946DE50C5CE72E"
+					item: {
+						count: 1
+						id: "fluxnetworks:basic_flux_storage"
+					}
+					type: "item"
+				}
+				{
+					id: "125D205A8C71A6BE"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 8L
+					id: "6B922766294BB500"
+					item: { count: 1, id: "fluxnetworks:flux_dust" }
+					type: "item"
+				}
+				{
+					id: "746ADE2A566909D7"
+					item: { count: 1, id: "fluxnetworks:flux_plug" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1D66105297176775"
+					item: { count: 1, id: "fluxnetworks:flux_point" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["57B9A74B479D4DB8"]
+			icon: {
+				id: "enderio:vibrant_capacitor_bank"
+			}
+			id: "5AB645D233084CBC"
+			rewards: [
+				{
+					count: 4
+					id: "7F80364CB32E6569"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_core"
+					}
+					type: "item"
+				}
+				{
+					id: "7FA04D0E5B5FA386"
+					type: "xp"
+					xp: 85
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "11161B71D31315F2"
+				item: { count: 1, id: "enderio:vibrant_capacitor_bank" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"450289C952487004"
+				"3443C43A0B139047"
+			]
+			icon: {
+				id: "oritech:reactor_controller"
+			}
+			id: "76802BE387D6146A"
+			rewards: [
+				{
+					id: "175120F760530137"
+					item: {
+						count: 1
+						id: "fluxnetworks:herculean_flux_storage"
+					}
+					type: "item"
+				}
+				{
+					id: "58C45D147DEC2C4C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "5720B50803818962"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

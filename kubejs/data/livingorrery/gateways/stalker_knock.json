@@ -1,0 +1,40 @@
+{
+  "type": "gateways:normal",
+  "size": "small",
+  "color": "#1E6F78",
+  "waves": [
+    {
+      "max_wave_time": 1800,
+      "setup_time": 80,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "entity": "deeperdarker:stalker"
+        }
+      ],
+      "rewards": []
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "deeperdarker:soul_dust",
+        "count": 4
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "kubejs:orrery_shard",
+        "count": 2
+      }
+    }
+  ],
+  "failures": [],
+  "rules": {
+    "spawn_range": 7,
+    "leash_range": 32
+  }
+}

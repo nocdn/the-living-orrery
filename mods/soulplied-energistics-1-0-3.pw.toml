@@ -1,0 +1,8 @@
+name = "soulplied_energistics-1.0.3"
+filename = "soulplied_energistics-1.0.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8333/758/soulplied_energistics-1.0.3.jar"
+hash-format = "sha512"
+hash = "c48c5b0b1e585deb945f58401634df3a816c5143ecfbaf3a86eeba2f4b111fc7c0086c8dccc3e60df23624adb98122248c23a363625c24e13ead00a6818b8cd4"

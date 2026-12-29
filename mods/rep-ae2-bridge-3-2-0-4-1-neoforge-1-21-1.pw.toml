@@ -1,0 +1,8 @@
+name = "rep_ae2_bridge-3.2.0.4.1-neoforge-1.21.1"
+filename = "rep_ae2_bridge-3.2.0.4.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10361/888/rep_ae2_bridge-3.2.0.4.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "e35768fd12ec6f98ae7517742e27bbccb7e96d02a4709b8a46201ccea3b06c42ccc5d44dcc3cee1b4844a07e3dcba16d2a56d495b36322091c45f2e0eead9a7f"

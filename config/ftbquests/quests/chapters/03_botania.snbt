@@ -1,0 +1,742 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "03_botania"
+	group: "53A9169D3ECC8840"
+	icon: {
+		id: "botania:pure_daisy"
+	}
+	id: "39A8019A1CCB92D1"
+	images: [ ]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "botania:lexicon"
+			}
+			id: "1B809D2A7BE87B5C"
+			rewards: [
+				{
+					count: 8
+					id: "6F6AD09BCBDA77C2"
+					item: {
+						count: 1
+						id: "botania:fertilizer"
+					}
+					type: "item"
+				}
+				{
+					id: "7A369C58CED2F85F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "4B388FF5CDD52AD9"
+					item: { count: 1, id: "botania:apothecary_default" }
+					type: "item"
+				}
+				{
+					id: "5EFE932A8681E6DC"
+					item: { count: 1, id: "botania:twig_wand" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B809D2A7BE87B5C"]
+			icon: {
+				id: "botania:pure_daisy"
+			}
+			id: "4A4AFAF6B8B39765"
+			rewards: [
+				{
+					count: 8
+					id: "7D6DDB51E387FB16"
+					item: {
+						count: 1
+						id: "botania:livingwood_log"
+					}
+					type: "item"
+				}
+				{
+					id: "44ADD06527C69DFB"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "1F299CC0C1CCB2BB"
+					item: { count: 1, id: "botania:pure_daisy" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3F82123D89238D45"
+					item: { count: 1, id: "botania:livingrock" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A4AFAF6B8B39765"]
+			icon: {
+				id: "botania:mana_pool"
+			}
+			id: "1EF696FFBBC1A5D9"
+			rewards: [
+				{
+					id: "691DD45BC0D61BF6"
+					item: {
+						count: 1
+						id: "botania:black_lotus"
+					}
+					type: "item"
+				}
+				{
+					id: "3449D7212FBDD1CE"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "49D85B062912B2A9"
+					item: { count: 1, id: "botania:mana_pool" }
+					type: "item"
+				}
+				{
+					id: "17BED50D4F6E44BD"
+					item: { count: 1, id: "botania:mana_spreader" }
+					type: "item"
+				}
+				{
+					id: "17C8518627E5E9B8"
+					item: { count: 1, id: "botania:endoflame" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4AF841E3BCE3EEEC"
+					item: { count: 1, id: "botania:manasteel_ingot" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1EF696FFBBC1A5D9"]
+			icon: {
+				id: "botania:open_crate"
+			}
+			id: "1546DCE1DD1B5C72"
+			rewards: [
+				{
+					count: 32
+					id: "52ECA515003BA474"
+					item: {
+						count: 1
+						id: "minecraft:charcoal"
+					}
+					type: "item"
+				}
+				{
+					id: "4981E7BB3582DEC9"
+					type: "xp"
+					xp: 65
+				}
+			]
+			tasks: [
+				{
+					id: "1B680A836CAAFBEA"
+					item: { count: 1, id: "botania:open_crate" }
+					type: "item"
+				}
+				{
+					id: "29E9790C2EBCE2AF"
+					item: { count: 1, id: "minecraft:oak_pressure_plate" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1546DCE1DD1B5C72"]
+			icon: {
+				id: "botania:gourmaryllis"
+			}
+			id: "1DB43D6C7FDC7F70"
+			optional: true
+			rewards: [
+				{
+					id: "17E6A7ADB1F0FBA7"
+					table_id: 4490111506114668774L
+					type: "random"
+				}
+				{
+					id: "382C9EFF66EE57DC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "5A1FA1B4A8DA4A60"
+				item: { count: 1, id: "botania:gourmaryllis" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1EF696FFBBC1A5D9"]
+			icon: {
+				id: "botania:hopperhock"
+			}
+			id: "1846ADC98940E302"
+			optional: true
+			rewards: [
+				{
+					id: "3E5E5DE626304F93"
+					item: {
+						count: 1
+						id: "botania:alchemy_catalyst"
+					}
+					type: "item"
+				}
+				{
+					id: "62AACE3A1C8D5EBD"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "28C3EF0D802B86D7"
+					item: { count: 1, id: "botania:hopperhock" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "10E9D7F282CC568D"
+					item: { count: 1, id: "botania:spark" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1EF696FFBBC1A5D9"]
+			icon: {
+				id: "botania:runic_altar"
+			}
+			id: "424A62E77683A996"
+			rewards: [
+				{
+					count: 16
+					id: "5191E80C47D44B54"
+					item: {
+						count: 1
+						id: "botania:livingrock"
+					}
+					type: "item"
+				}
+				{
+					id: "15D2B4C67FC833B9"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "213395308DB843B3"
+					item: { count: 1, id: "botania:runic_altar" }
+					type: "item"
+				}
+				{
+					id: "4BD569F7D0D8AF52"
+					item: { count: 1, id: "botania:rune_earth" }
+					type: "item"
+				}
+				{
+					id: "21F0AC2ADA8ACC62"
+					item: { count: 1, id: "botania:rune_spring" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["424A62E77683A996"]
+			icon: {
+				id: "botania:terrasteel_ingot"
+			}
+			id: "3C8909DCD6A480B6"
+			rewards: [
+				{
+					count: 2
+					id: "272F8D77154EACA6"
+					item: {
+						count: 1
+						id: "botania:spark"
+					}
+					type: "item"
+				}
+				{
+					id: "2DDCD47CF0FA5FE3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "4E9D4D9DACAB1EB4"
+					item: { count: 1, id: "botania:terra_plate" }
+					type: "item"
+				}
+				{
+					id: "6C31E02FFCD1584B"
+					item: { count: 1, id: "botania:terrasteel_ingot" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C8909DCD6A480B6"]
+			icon: {
+				id: "botania:elementium_ingot"
+			}
+			id: "14FF1B9CD2FC82F0"
+			rewards: [
+				{
+					count: 4
+					id: "6E087ECC72F217B6"
+					item: {
+						count: 1
+						id: "botania:pixie_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "700EB1F159124418"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					id: "1544EFCF8A0D0B01"
+					item: { count: 1, id: "botania:alfheim_portal" }
+					type: "item"
+				}
+				{
+					id: "14BC6366CD906AB4"
+					item: { count: 1, id: "botania:elementium_ingot" }
+					type: "item"
+				}
+				{
+					id: "1336A077A9AB12B2"
+					item: { count: 1, id: "botania:dragonstone" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14FF1B9CD2FC82F0"]
+			icon: {
+				id: "botania:corporea_index"
+			}
+			id: "13A9E167431895EA"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "4A589CAD5D4A6698"
+					item: {
+						count: 1
+						id: "botania:corporea_spark"
+					}
+					type: "item"
+				}
+				{
+					id: "662FA911EB7BADA2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "5D569CD8434EA043"
+				item: { count: 1, id: "botania:corporea_index" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1846ADC98940E302"]
+			icon: {
+				id: "botania:mana_link_upgrade"
+			}
+			id: "13CC94CFB290E134"
+			optional: true
+			rewards: [
+				{
+					id: "5D30386FB655D23B"
+					item: {
+						count: 1
+						id: "botania:black_lotus"
+					}
+					type: "item"
+				}
+				{
+					id: "6734E5240382DFBB"
+					type: "xp"
+					xp: 90
+				}
+			]
+			tasks: [{
+				id: "5B01C15087560BF5"
+				item: { count: 1, id: "botania:mana_link_upgrade" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C8909DCD6A480B6"]
+			icon: {
+				id: "botania:orechid"
+			}
+			id: "529A95D0A65CE73F"
+			optional: true
+			rewards: [
+				{
+					id: "3D2B116FF1377037"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "1999F3427B3B1FC9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [{
+				id: "251DBE228EB52035"
+				item: { count: 1, id: "botania:orechid" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1EF696FFBBC1A5D9"]
+			icon: {
+				id: "botania:mana_tablet"
+			}
+			id: "3FF1D923B66BB339"
+			rewards: [
+				{
+					count: 2
+					id: "415ED1A41E22077D"
+					item: {
+						count: 1
+						id: "botania:black_lotus"
+					}
+					type: "item"
+				}
+				{
+					id: "1DF687A7C31C2415"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [{
+				id: "440CE5E9F75A98D8"
+				item: { count: 1, id: "botania:mana_tablet" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1846ADC98940E302"]
+			icon: {
+				id: "botania:spark_upgrade_dominant"
+			}
+			id: "7F2E11B26590DBC1"
+			rewards: [
+				{
+					id: "5D97A1AABDF9E4CC"
+					item: {
+						count: 1
+						id: "botania:spark_upgrade_dispersive"
+					}
+					type: "item"
+				}
+				{
+					id: "2C5E4F116B2B46FC"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [
+				{
+					id: "375F6FBD85CAF71B"
+					item: { count: 1, id: "botania:spark_upgrade_recessive" }
+					type: "item"
+				}
+				{
+					id: "1DC339822BF4247D"
+					item: { count: 1, id: "botania:spark_upgrade_dominant" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1EF696FFBBC1A5D9"]
+			icon: {
+				id: "botania:lens_normal"
+			}
+			id: "195B345666625227"
+			optional: true
+			rewards: [{
+				id: "40504176A4A70EB5"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "556229B8FF6E1532"
+				item: { count: 1, id: "botania:lens_normal" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["13A9E167431895EA"]
+			icon: {
+				id: "botania:corporea_index"
+			}
+			id: "3E4D4147463C18CF"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "75DF449D33EDD143"
+					item: {
+						count: 1
+						id: "botania:corporea_spark"
+					}
+					type: "item"
+				}
+				{
+					id: "25C163822205F1E9"
+					type: "xp"
+					xp: 55
+				}
+			]
+			tasks: [
+				{
+					id: "56935E78A25765F3"
+					item: { count: 1, id: "botania:corporea_index" }
+					type: "item"
+				}
+				{
+					id: "3BCC6A498E7950D6"
+					item: { count: 1, id: "botania:brewery" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4A4AFAF6B8B39765"]
+			icon: {
+				id: "botania:livingrock"
+			}
+			id: "2DBBB4AD19F6E906"
+			rewards: [
+				{
+					id: "6E810BB4F5F84375"
+					item: {
+						count: 1
+						id: "botania:pure_daisy"
+					}
+					type: "item"
+				}
+				{
+					id: "32C31913C7C900EA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					count: 32L
+					id: "6679DFC6C0EAF012"
+					item: { count: 1, id: "botania:livingwood_log" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "196029F128094F23"
+					item: { count: 1, id: "botania:livingrock" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1546DCE1DD1B5C72"]
+			icon: {
+				id: "botania:rosa_arcana"
+			}
+			id: "14E63E781EE4B0D3"
+			rewards: [
+				{
+					id: "39707733130BDD19"
+					item: {
+						count: 1
+						id: "botania:elven_spreader"
+					}
+					type: "item"
+				}
+				{
+					id: "1D2D846D2508F901"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "1B36DA1C0D283B7B"
+				item: { count: 1, id: "botania:rosa_arcana" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["195B345666625227"]
+			icon: {
+				id: "botania:lens_mine"
+			}
+			id: "28B0351C22356F40"
+			rewards: [
+				{
+					id: "413134BBA03737F7"
+					item: {
+						count: 1
+						id: "botania:lens_speed"
+					}
+					type: "item"
+				}
+				{
+					id: "778013ACC7019963"
+					type: "xp"
+					xp: 55
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "4B0A60CC580161AE"
+				item: { count: 1, id: "botania:lens_mine" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1846ADC98940E302"]
+			icon: {
+				id: "botania:rannuncarpus"
+			}
+			id: "51FB78F13F8F5297"
+			rewards: [
+				{
+					id: "40F7196F6D52AEB2"
+					item: {
+						count: 1
+						id: "botania:hopperhock"
+					}
+					type: "item"
+				}
+				{
+					id: "1D5F7EF794FCD693"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "349C2422AF60B781"
+					item: { count: 1, id: "botania:rannuncarpus" }
+					type: "item"
+				}
+				{
+					id: "27576A6B89B8D6BF"
+					item: { count: 1, id: "botania:daffomill" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C8909DCD6A480B6"]
+			icon: {
+				id: "botania:enchanter"
+			}
+			id: "150227A179E374BF"
+			rewards: [
+				{
+					count: 2
+					id: "5DD6E2132C6F3A34"
+					item: {
+						count: 1
+						id: "botania:blacker_lotus"
+					}
+					type: "item"
+				}
+				{
+					id: "6B0ABB2F9D6CCBA1"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "octagon"
+			tasks: [{
+				count: 2L
+				id: "7CC1F9FBAD82E467"
+				item: { count: 1, id: "botania:mana_pylon" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+	]
+}

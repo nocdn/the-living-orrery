@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "xycraft_machines:mekanical_condenser"
+    }
+  ],
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "xycraft_machines:mekanical_condenser"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "xycraft_machines:blocks/mekanical_condenser"
+}

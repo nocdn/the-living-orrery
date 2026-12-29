@@ -1,0 +1,45 @@
+{
+  "type": "gateways:normal",
+  "size": "medium",
+  "color": "#38C8F5",
+  "waves": [
+    {
+      "max_wave_time": 1400,
+      "setup_time": 100,
+      "entities": [
+        { "type": "gateways:standard", "count": 5, "entity": "minecraft:husk" },
+        { "type": "gateways:standard", "count": 3, "entity": "minecraft:slime" }
+      ],
+      "rewards": [
+        { "type": "gateways:stack", "stack": { "id": "minecraft:prismarine_shard", "count": 12 } },
+        { "type": "gateways:stack", "stack": { "id": "pneumaticcraft:ingot_iron_compressed", "count": 6 } }
+      ]
+    },
+    {
+      "max_wave_time": 1600,
+      "setup_time": 100,
+      "entities": [
+        { "type": "gateways:standard", "count": 4, "entity": "minecraft:pillager" },
+        { "type": "gateways:standard", "count": 2, "entity": "minecraft:vindicator" },
+        { "type": "gateways:standard", "count": 2, "entity": "minecraft:breeze" }
+      ],
+      "modifiers": [
+        { "type": "gateways:attribute", "attribute": "minecraft:generic.armor", "operation": "add_value", "value": 3.0 }
+      ],
+      "rewards": [
+        { "type": "gateways:stack", "stack": { "id": "actuallyadditions:empowered_palis_crystal", "count": 2 } },
+        { "type": "gateways:stack", "stack": { "id": "pneumaticcraft:lubricant_bucket", "count": 1 } }
+      ]
+    }
+  ],
+  "rewards": [
+    { "type": "gateways:stack", "stack": { "id": "pneumaticcraft:pcb_blueprint", "count": 1 } },
+    { "type": "gateways:stack", "stack": { "id": "kubejs:pressurized_mana_plate", "count": 4 } },
+    { "type": "gateways:stack", "stack": { "id": "kubejs:orrery_shard", "count": 4 } }
+  ],
+  "failures": [],
+  "rules": {
+    "spawn_range": 7,
+    "leash_range": 32
+  }
+}

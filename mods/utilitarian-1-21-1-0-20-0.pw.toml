@@ -1,0 +1,8 @@
+name = "utilitarian-1.21.1-0.20.0"
+filename = "utilitarian-1.21.1-0.20.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9872/885/utilitarian-1.21.1-0.20.0.jar"
+hash-format = "sha512"
+hash = "106785f2828642f28916aa8ed0d1aced45aaf070f8695b81e3bf78ec601e441ccd696c896afb0fb20486d5274e1ca276709343503b9434598adad70c86781cf6"

@@ -1,0 +1,8 @@
+name = "another_config_manager-1.1.0.0.0-neoforge-1.21.1"
+filename = "another_config_manager-1.1.0.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9838/143/another_config_manager-1.1.0.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "b1e8e974dbbc942eeeba5ed54dda5b23bd78db25e0e6abf5546c7f8818f4d1413dc3947cb1fa0de8a2b96e24fcc162cd1ce456ae93b4ac9604ca3c51164e7b82"

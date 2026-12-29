@@ -1,0 +1,715 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "19_antigrind"
+	group: "16C85671A18E04F3"
+	icon: {
+		id: "replication:replicator"
+	}
+	id: "278DC1B5ABA3A781"
+	images: [ ]
+	order_index: 3
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "geore:budding_iron"
+			}
+			id: "505B0E27F3FA6439"
+			rewards: [
+				{
+					id: "42D6F132D0E5AD2C"
+					item: {
+						count: 1
+						id: "geore:budding_coal"
+					}
+					type: "item"
+				}
+				{
+					id: "3219F0DC55EABA11"
+					type: "xp"
+					xp: 85
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "72ACCEB328F9CA4C"
+					item: { count: 1, id: "geore:budding_iron" }
+					type: "item"
+				}
+				{
+					id: "10F0A8DC1134B110"
+					item: { count: 1, id: "geore:budding_black_quartz" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["505B0E27F3FA6439"]
+			icon: {
+				id: "xycraft_machines:extractor"
+			}
+			id: "3268661E40B369C0"
+			optional: true
+			rewards: [
+				{
+					id: "44EB7CAB2A369065"
+					item: {
+						count: 1
+						id: "xycraft_machines:fabricator"
+					}
+					type: "item"
+				}
+				{
+					id: "23A81160CAF72DD7"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				id: "33923E4E647266F3"
+				item: { count: 1, id: "xycraft_machines:extractor" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["505B0E27F3FA6439"]
+			icon: {
+				id: "hostilenetworks:sim_chamber"
+			}
+			id: "1B1A4FF842BF3E19"
+			rewards: [
+				{
+					count: 32
+					id: "2FFA90CCA3F46EF4"
+					item: {
+						count: 1
+						id: "hostilenetworks:prediction_matrix"
+					}
+					type: "item"
+				}
+				{
+					id: "4CC86ADE9F10BBD3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5432A4BBD24C8AD2"
+					item: { count: 1, id: "hostilenetworks:deep_learner" }
+					type: "item"
+				}
+				{
+					id: "6C9C5AA7EFCC5E08"
+					item: { count: 1, id: "hostilenetworks:sim_chamber" }
+					type: "item"
+				}
+				{
+					id: "3D18A531B6BF9721"
+					item: { count: 1, id: "hostilenetworks:loot_fabricator" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1B1A4FF842BF3E19"]
+			icon: {
+				id: "replication:replicator"
+			}
+			id: "7A06087E5127A9E8"
+			rewards: [
+				{
+					count: 16
+					id: "7896EC5487119ACC"
+					item: {
+						count: 1
+						id: "replication:matter_network_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "1305A9AEF451811E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6778CAA2343400F2"
+					item: { count: 1, id: "replication:disintegrator" }
+					type: "item"
+				}
+				{
+					id: "234FB408A630C39F"
+					item: { count: 1, id: "replication:identification_chamber" }
+					type: "item"
+				}
+				{
+					id: "69618D628505158D"
+					item: { count: 1, id: "replication:replicator" }
+					type: "item"
+				}
+				{
+					id: "577BC90E26E816C9"
+					item: { count: 1, id: "replication:matter_tank" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A06087E5127A9E8"]
+			icon: {
+				id: "replication:replicator_motor"
+			}
+			id: "7CA1DD33961FD358"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "22A2A0B7B6E96382"
+					item: {
+						count: 1
+						id: "replication:replica_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "2D65CF3A63B837E3"
+					type: "xp"
+					xp: 160
+				}
+			]
+			tasks: [{
+				id: "6C0145ACFC2E1565"
+				item: { count: 1, id: "replication:replicator_motor" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["505B0E27F3FA6439"]
+			icon: {
+				id: "geore:budding_diamond"
+			}
+			id: "4E874DB6A1065475"
+			optional: true
+			rewards: [
+				{
+					id: "780C65E05952CDD0"
+					item: {
+						count: 1
+						id: "geore:budding_redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "107FA04EE11AABA1"
+					type: "xp"
+					xp: 140
+				}
+			]
+			tasks: [{
+				id: "4C7200C24CAB6D1F"
+				item: { count: 1, id: "geore:budding_diamond" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7CA1DD33961FD358"]
+			icon: {
+				id: "rep_ae2_bridge:rep_ae2_bridge"
+			}
+			id: "7AC6CDE730A0C5D9"
+			optional: true
+			rewards: [
+				{
+					id: "2EC707A1525D3879"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "66D88816E4F0E9EA"
+					type: "xp"
+					xp: 180
+				}
+			]
+			tasks: [{
+				id: "2A4F5E6198FE94E4"
+				item: { count: 1, id: "rep_ae2_bridge:rep_ae2_bridge" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "geore:budding_iron"
+			}
+			id: "12CAE7FFA7920A0A"
+			rewards: [
+				{
+					count: 8
+					id: "79FBF77246835131"
+					item: {
+						count: 1
+						id: "geore:iron_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "4CCF4271607AEABB"
+					type: "xp"
+					xp: 35
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "31330F2B5E44FB8C"
+				item: { count: 1, id: "geore:iron_shard" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3268661E40B369C0"]
+			icon: {
+				id: "xycraft_machines:extractor"
+			}
+			id: "49704321A90DF519"
+			rewards: [
+				{
+					count: 2
+					id: "30E1016DE4A735A3"
+					item: {
+						count: 1
+						id: "xycraft_machines:extractor"
+					}
+					type: "item"
+				}
+				{
+					id: "469A530A1B18348E"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "3E2CD741ABF06CA5"
+				item: { count: 1, id: "xycraft_machines:extractor" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1B1A4FF842BF3E19"]
+			icon: {
+				id: "hostilenetworks:deep_learner"
+			}
+			id: "6E7B11971C7C8C46"
+			rewards: [
+				{
+					count: 32
+					id: "1D62CD8F95968146"
+					item: {
+						count: 1
+						id: "hostilenetworks:prediction_matrix"
+					}
+					type: "item"
+				}
+				{
+					id: "187DAF16DBF142B3"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [
+				{
+					id: "592AB9B039FB4A53"
+					item: { count: 1, id: "hostilenetworks:deep_learner" }
+					type: "item"
+				}
+				{
+					id: "53C62856EE305479"
+					item: { count: 1, id: "hostilenetworks:blank_data_model" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "49034BF7C4E12925"
+					item: { count: 1, id: "hostilenetworks:prediction_matrix" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6E7B11971C7C8C46"]
+			icon: {
+				id: "hostilenetworks:loot_fabricator"
+			}
+			id: "45E7014A64E42867"
+			rewards: [{
+				id: "267FB9778F054E46"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [
+				{
+					id: "6AE0D2140BBEEA69"
+					item: { count: 1, id: "hostilenetworks:sim_chamber" }
+					type: "item"
+				}
+				{
+					id: "6854460FEAE9F2B2"
+					item: { count: 1, id: "hostilenetworks:loot_fabricator" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7A06087E5127A9E8"]
+			icon: {
+				id: "replication:identification_chamber"
+			}
+			id: "24687FD0229AA7A2"
+			rewards: [
+				{
+					count: 16
+					id: "399400E874B740C8"
+					item: {
+						count: 1
+						id: "replication:matter_network_pipe"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "423AA4BB2716DF4F"
+					item: {
+						count: 1
+						id: "replication:memory_chip"
+					}
+					type: "item"
+				}
+				{
+					id: "3F6A79DECAC053C2"
+					type: "xp"
+					xp: 55
+				}
+			]
+			tasks: [
+				{
+					id: "4C2B6052EA30C967"
+					item: { count: 1, id: "replication:disintegrator" }
+					type: "item"
+				}
+				{
+					id: "4CA3A1FA84F75A1C"
+					item: { count: 1, id: "replication:identification_chamber" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2A7D1FA386E09A2A"
+					item: { count: 1, id: "replication:matter_tank" }
+					type: "item"
+				}
+				{
+					id: "44980D317631FBA1"
+					item: { count: 1, id: "replication:replication_terminal" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7AC6CDE730A0C5D9"]
+			icon: {
+				id: "rep_ae2_bridge:matter_foundry"
+			}
+			id: "6C5783FA6D0E7568"
+			optional: true
+			rewards: [{
+				id: "6E51CE14E114F6F9"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				id: "489289DB2202B8BD"
+				item: { count: 1, id: "rep_ae2_bridge:matter_foundry" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "geore:budding_iron"
+			}
+			id: "697143516246638E"
+			rewards: [
+				{
+					count: 8
+					id: "2EF9D1993F3BA4D8"
+					item: {
+						count: 1
+						id: "geore:copper_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "590DE1C8065D90BC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 8L
+				id: "6A57D08181AAB8D6"
+				item: { count: 1, id: "geore:iron_shard" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["697143516246638E"]
+			icon: {
+				id: "georenouveau:iron_geore_golem_charm"
+			}
+			id: "4452002AC4B33052"
+			rewards: [
+				{
+					id: "17CD4BCFF2768614"
+					item: {
+						count: 1
+						id: "georenouveau:gold_geore_golem_charm"
+					}
+					type: "item"
+				}
+				{
+					id: "185772935BF1620F"
+					type: "xp"
+					xp: 65
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				id: "6C24CA005A23542B"
+				item: { count: 1, id: "georenouveau:iron_geore_golem_charm" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "hostilenetworks:deep_learner"
+			}
+			id: "145BC846CFCD6AB8"
+			rewards: [
+				{
+					count: 16
+					id: "2CC8AAC7A27540F8"
+					item: {
+						count: 1
+						id: "hostilenetworks:prediction_matrix"
+					}
+					type: "item"
+				}
+				{
+					id: "185247B836371476"
+					type: "xp"
+					xp: 55
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3B140F4D76E836E5"
+					item: { count: 1, id: "hostilenetworks:deep_learner" }
+					type: "item"
+				}
+				{
+					id: "2EBEFF6235019837"
+					item: { count: 1, id: "hostilenetworks:blank_data_model" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -5.2d
+		}
+		{
+			dependencies: ["145BC846CFCD6AB8"]
+			icon: {
+				id: "hostilenetworks:sim_chamber"
+			}
+			id: "6D54A971DD75C491"
+			rewards: [
+				{
+					count: 32
+					id: "2D470295E0655948"
+					item: {
+						count: 1
+						id: "hostilenetworks:prediction_matrix"
+					}
+					type: "item"
+				}
+				{
+					id: "1582E49AB57D4A42"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "27738F82930339A1"
+					item: { count: 1, id: "hostilenetworks:sim_chamber" }
+					type: "item"
+				}
+				{
+					id: "19D1D235FD8F9F5E"
+					item: { count: 1, id: "hostilenetworks:loot_fabricator" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -5.2d
+		}
+		{
+			icon: {
+				id: "xycraft_machines:extractor"
+			}
+			id: "134193B65FEB818B"
+			rewards: [
+				{
+					id: "40E9AE36BF66ADED"
+					item: {
+						count: 1
+						id: "xycraft_machines:extractor"
+					}
+					type: "item"
+				}
+				{
+					id: "3B2D59CBE5CE7626"
+					type: "xp"
+					xp: 55
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "18E918047F04BB0C"
+				item: { count: 1, id: "xycraft_machines:extractor" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 5.2d
+		}
+		{
+			icon: {
+				id: "replication:identification_chamber"
+			}
+			id: "2371DBCB60BC702B"
+			rewards: [
+				{
+					count: 2
+					id: "3D62CC102DCBAE53"
+					item: {
+						count: 1
+						id: "replication:memory_chip"
+					}
+					type: "item"
+				}
+				{
+					id: "2F0371D6099B452A"
+					type: "xp"
+					xp: 95
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6AFBCA9FB0842BE8"
+					item: { count: 1, id: "replication:identification_chamber" }
+					type: "item"
+				}
+				{
+					id: "10885C252659BAAA"
+					item: { count: 1, id: "replication:disintegrator" }
+					type: "item"
+				}
+				{
+					id: "55688F05772EC383"
+					item: { count: 1, id: "replication:matter_tank" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 5.2d
+		}
+		{
+			dependencies: ["2371DBCB60BC702B"]
+			icon: {
+				id: "replication:replicator"
+			}
+			id: "1B47BC9B1E74917D"
+			rewards: [
+				{
+					count: 4
+					id: "2B0334B993C07D69"
+					item: {
+						count: 1
+						id: "replication:replica_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "4347FA18B7BFC49F"
+					type: "xp"
+					xp: 110
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3C896010909BB680"
+					item: { count: 1, id: "replication:replicator" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "45DD544C351918C0"
+					item: { count: 1, id: "replication:matter_network_pipe" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.2d
+		}
+	]
+}

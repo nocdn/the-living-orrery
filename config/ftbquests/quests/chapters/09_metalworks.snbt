@@ -1,0 +1,649 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "09_metalworks"
+	group: "3A29DAC0B835EF23"
+	icon: {
+		id: "productivemetalworks:black_foundry_controller"
+	}
+	id: "4352E8B73F83F304"
+	images: [ ]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "kubejs:aurelia_heart"
+			}
+			id: "6258C26D3D98AFE4"
+			rewards: [
+				{
+					count: 8
+					id: "5B384D93D347D5D7"
+					item: {
+						count: 1
+						id: "productivemetalworks:black_fire_bricks"
+					}
+					type: "item"
+				}
+				{
+					id: "15FA9A4757AB444E"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				count: 16L
+				id: "7EB1DD5554406BE3"
+				item: { count: 1, id: "productivemetalworks:black_fire_bricks" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6258C26D3D98AFE4"]
+			icon: {
+				id: "productivemetalworks:black_foundry_controller"
+			}
+			id: "12892A0C58CC1785"
+			rewards: [
+				{
+					id: "1399913F34358B41"
+					item: {
+						count: 1
+						id: "minecraft:lava_bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "69E545B55A4080E5"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "10CA75554C0F1223"
+					item: { count: 1, id: "productivemetalworks:black_foundry_controller" }
+					type: "item"
+				}
+				{
+					id: "639B4281128A1340"
+					item: { count: 1, id: "productivemetalworks:black_foundry_drain" }
+					type: "item"
+				}
+				{
+					id: "5A08110F804B470C"
+					item: { count: 1, id: "productivemetalworks:black_foundry_tank" }
+					type: "item"
+				}
+				{
+					id: "3D589CEC3FF13625"
+					item: { count: 1, id: "productivemetalworks:liquid_heating_coil" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12892A0C58CC1785"]
+			icon: {
+				id: "productivemetalworks:casting_table"
+			}
+			id: "5A068DF18E713BDB"
+			rewards: [
+				{
+					id: "3DA4C5E72F9CBF40"
+					item: {
+						count: 1
+						id: "productivemetalworks:ingot_cast"
+					}
+					type: "item"
+				}
+				{
+					id: "293C10D175F882D7"
+					item: {
+						count: 1
+						id: "productivemetalworks:gear_cast"
+					}
+					type: "item"
+				}
+				{
+					id: "2CAE4C400359FEAE"
+					type: "xp"
+					xp: 85
+				}
+			]
+			tasks: [
+				{
+					id: "10DF398E291445B2"
+					item: { count: 1, id: "productivemetalworks:casting_table" }
+					type: "item"
+				}
+				{
+					id: "649B14D569BF8BA1"
+					item: { count: 1, id: "productivemetalworks:casting_basin" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "435B983D595D9F85"
+					item: { count: 1, id: "kubejs:verdant_alloy_ingot" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A068DF18E713BDB"]
+			icon: {
+				id: "productivemetalworks:ingot_cast"
+			}
+			id: "7C92C2AF63DF8158"
+			optional: true
+			rewards: [
+				{
+					id: "10E69A1F32E98F5A"
+					table_id: 6000363051333854818L
+					type: "choice"
+				}
+				{
+					id: "5378E3705A8CAB76"
+					type: "xp"
+					xp: 65
+				}
+			]
+			tasks: [{
+				id: "3BCB4F3936C0D0F4"
+				item: { count: 1, id: "minecraft:hopper" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5A068DF18E713BDB"]
+			icon: {
+				id: "pneumaticcraft:plastic"
+			}
+			id: "547C2BEE1905E0BE"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "48860C2029966DD7"
+					item: {
+						count: 1
+						id: "pneumaticcraft:plastic"
+					}
+					type: "item"
+				}
+				{
+					id: "5F837F7752AA7AFB"
+					type: "xp"
+					xp: 110
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				count: 8L
+				id: "7B03579106338155"
+				item: { count: 1, id: "pneumaticcraft:plastic" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "productivemetalworks:fire_clay"
+			}
+			id: "233AF239B677759E"
+			rewards: [
+				{
+					count: 16
+					id: "48DAF9A17CD59911"
+					item: {
+						count: 1
+						id: "productivemetalworks:black_fire_bricks"
+					}
+					type: "item"
+				}
+				{
+					id: "230F9EE9E75B68E9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "6F6DA81B56E2B08D"
+					item: { count: 1, id: "productivemetalworks:fire_clay" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1ACB8B53899F53B7"
+					item: { count: 1, id: "productivemetalworks:black_fire_bricks" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6258C26D3D98AFE4"]
+			icon: {
+				id: "productivemetalworks:liquid_heating_coil"
+			}
+			id: "54428DF796151C57"
+			rewards: [
+				{
+					id: "375FBB93A9F780D2"
+					item: {
+						count: 1
+						id: "minecraft:lava_bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "56F2FAF3592FE143"
+					type: "xp"
+					xp: 35
+				}
+			]
+			tasks: [
+				{
+					count: 9L
+					id: "7C3F98CAA0B175A2"
+					item: { count: 1, id: "productivemetalworks:liquid_heating_coil" }
+					type: "item"
+				}
+				{
+					id: "7A9DEFAF822A5698"
+					item: { count: 1, id: "productivemetalworks:black_foundry_tank" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["12892A0C58CC1785"]
+			icon: {
+				id: "productivemetalworks:foundry_tap"
+			}
+			id: "768F046C4C59112B"
+			rewards: [
+				{
+					id: "35D94A128423A122"
+					item: {
+						count: 1
+						id: "productivemetalworks:black_foundry_drain"
+					}
+					type: "item"
+				}
+				{
+					id: "22ECB3E64B629F23"
+					type: "xp"
+					xp: 35
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1827AAE22D8FD878"
+					item: { count: 1, id: "productivemetalworks:black_foundry_drain" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "645F394CD7879C8A"
+					item: { count: 1, id: "productivemetalworks:foundry_tap" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["12892A0C58CC1785"]
+			icon: {
+				id: "productivemetalworks:casting_table"
+			}
+			id: "7DEE7863DE86C3BD"
+			rewards: [
+				{
+					count: 4
+					id: "3EB5BE14E412FDD8"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "183E6F14B77B96CE"
+					type: "xp"
+					xp: 35
+				}
+			]
+			tasks: [
+				{
+					id: "7E07C7E7BE1BB28F"
+					item: { count: 1, id: "productivemetalworks:casting_table" }
+					type: "item"
+				}
+				{
+					id: "430A87B488B9AEA5"
+					item: { count: 1, id: "productivemetalworks:casting_basin" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7DEE7863DE86C3BD"]
+			icon: {
+				id: "productivemetalworks:ingot_cast"
+			}
+			id: "2795AEDC270D7978"
+			rewards: [
+				{
+					id: "5C8CCEAFCA98CBA0"
+					item: {
+						count: 1
+						id: "productivemetalworks:nugget_cast"
+					}
+					type: "item"
+				}
+				{
+					id: "1EB7932171C775E0"
+					item: {
+						count: 1
+						id: "productivemetalworks:rod_cast"
+					}
+					type: "item"
+				}
+				{
+					id: "1B24512A4A59C58F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "18BE63A610DEF240"
+					item: { count: 1, id: "productivemetalworks:ingot_cast" }
+					type: "item"
+				}
+				{
+					id: "2A400BED69C25829"
+					item: { count: 1, id: "productivemetalworks:plate_cast" }
+					type: "item"
+				}
+				{
+					id: "433E80B0401FF97C"
+					item: { count: 1, id: "productivemetalworks:gear_cast" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["12892A0C58CC1785"]
+			icon: {
+				id: "productivemetalworks:black_foundry_window"
+			}
+			id: "5B31CBAE03723DDB"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "72633460D7894B2D"
+					item: {
+						count: 1
+						id: "productivemetalworks:black_fire_bricks"
+					}
+					type: "item"
+				}
+				{
+					id: "12033BF4A0030FD7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "60A688105D3FA240"
+				item: { count: 1, id: "productivemetalworks:black_foundry_window" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5A068DF18E713BDB"]
+			icon: {
+				id: "productivemetalworks:molten_brass_bucket"
+			}
+			id: "5309417DBA2EC1F4"
+			optional: true
+			rewards: [{
+				id: "4E1200048DFBCEB2"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "579CD996A5196CF3"
+				item: { count: 1, id: "productivemetalworks:molten_brass_bucket" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7C92C2AF63DF8158"]
+			icon: {
+				id: "productivemetalworks:powered_heating_coil"
+			}
+			id: "20BF35F454D2A067"
+			optional: true
+			rewards: [
+				{
+					count: 3
+					id: "6542D86F9250E39B"
+					item: {
+						count: 1
+						id: "productivemetalworks:powered_heating_coil"
+					}
+					type: "item"
+				}
+				{
+					id: "6C10BD9A870ED899"
+					type: "xp"
+					xp: 55
+				}
+			]
+			tasks: [
+				{
+					id: "6FC062B08FCB81F7"
+					item: { count: 1, id: "productivemetalworks:powered_heating_coil" }
+					type: "item"
+				}
+				{
+					id: "3194EC2F23E095A3"
+					item: { count: 1, id: "productivemetalworks:black_foundry_capacitor" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["547C2BEE1905E0BE"]
+			icon: {
+				id: "productivemetalworks:shiny_meat_ingot"
+			}
+			id: "3E9A56C9C79FC413"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "4CA307FD912AABCC"
+					item: {
+						count: 1
+						id: "productivemetalworks:shiny_meat_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1803DEEE2B623707"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [{
+				id: "5D6079757B5C64AF"
+				item: { count: 1, id: "productivemetalworks:meat_ingot" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["233AF239B677759E"]
+			icon: {
+				id: "productivemetalworks:black_foundry_window"
+			}
+			id: "5ECEAD582A880C14"
+			rewards: [
+				{
+					count: 12
+					id: "674A8C082A2B7407"
+					item: {
+						count: 1
+						id: "productivemetalworks:black_fire_bricks"
+					}
+					type: "item"
+				}
+				{
+					id: "2BBD9BF1C7B13C70"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				count: 4L
+				id: "12AE0D1CD5F4D4F7"
+				item: { count: 1, id: "productivemetalworks:black_foundry_window" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5A068DF18E713BDB"]
+			icon: {
+				id: "kubejs:living_brass_frame"
+			}
+			id: "79842C640D18D527"
+			rewards: [
+				{
+					id: "6DEC808AFE1B28C0"
+					item: {
+						count: 1
+						id: "productivemetalworks:plate_cast"
+					}
+					type: "item"
+				}
+				{
+					id: "25909E9E33D0B745"
+					type: "xp"
+					xp: 55
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 4L
+				id: "4002E64CF8874E61"
+				item: { count: 1, id: "kubejs:living_brass_frame" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7C92C2AF63DF8158"]
+			icon: {
+				id: "minecraft:hopper"
+			}
+			id: "51DE7ED0C4AF5C92"
+			rewards: [
+				{
+					id: "6E20871F8FC20285"
+					item: {
+						count: 1
+						id: "productivemetalworks:black_foundry_drain"
+					}
+					type: "item"
+				}
+				{
+					id: "5B38807271FA9502"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				count: 2L
+				id: "65260CAE4242EDB6"
+				item: { count: 1, id: "minecraft:hopper" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["20BF35F454D2A067"]
+			icon: {
+				id: "productivemetalworks:black_foundry_capacitor"
+			}
+			id: "66877721141CEFD5"
+			rewards: [
+				{
+					count: 2
+					id: "67CD659D484ABAC9"
+					item: {
+						count: 1
+						id: "productivemetalworks:powered_heating_coil"
+					}
+					type: "item"
+				}
+				{
+					id: "31421EDE2FF3E399"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "15CB3F57CBF02CB5"
+				item: { count: 1, id: "productivemetalworks:black_foundry_capacitor" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+	]
+}

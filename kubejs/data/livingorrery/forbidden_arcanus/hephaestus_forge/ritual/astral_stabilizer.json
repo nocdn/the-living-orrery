@@ -1,0 +1,64 @@
+{
+  "essences": {
+    "aureal": 250,
+    "blood": 2000,
+    "experience": 400,
+    "souls": 4
+  },
+  "forge_tier": 2,
+  "inputs": [
+    {
+      "amount": 1,
+      "ingredient": {
+        "type": "neoforge:components",
+        "items": "naturesaura:aura_bottle",
+        "components": {
+          "naturesaura:aura_bottle_data": {
+            "aura_type": "naturesaura:end"
+          }
+        }
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "naturesaura:sky_ingot"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "occultism:iesnium_ingot"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "justdirethings:celestigem"
+      }
+    },
+    {
+      "amount": 2,
+      "ingredient": {
+        "item": "forbidden_arcanus:mundabitur_dust"
+      }
+    },
+    {
+      "amount": 1,
+      "ingredient": {
+        "item": "kubejs:rune_of_convergence"
+      }
+    }
+  ],
+  "magic_circle": "forbidden_arcanus:create_item",
+  "main_ingredient": {
+    "item": "kubejs:harmonic_circuit"
+  },
+  "result": {
+    "type": "forbidden_arcanus:create_item",
+    "result_item": {
+      "count": 4,
+      "id": "kubejs:astral_stabilizer"
+    }
+  }
+}

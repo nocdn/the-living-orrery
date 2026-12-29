@@ -1,0 +1,925 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "01_main_orrery"
+	group: "39DF5601AB5A7190"
+	icon: {
+		id: "kubejs:verdant_ring"
+	}
+	id: "2C810CC3C52337F5"
+	images: [ ]
+	order_index: 2
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "kubejs:aurelia_heart"
+			}
+			id: "1BB14D9E94E2A9B9"
+			rewards: [
+				{
+					id: "10D0A6BF864F948F"
+					table_id: 6000363051333854818L
+					type: "choice"
+				}
+				{
+					id: "159753780ADCF36D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "73390A58DDFDFAB1"
+				item: { count: 1, id: "kubejs:aurelia_heart" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BB14D9E94E2A9B9"]
+			icon: {
+				id: "kubejs:verdant_alloy_ingot"
+			}
+			id: "145CB688F5CE2D5B"
+			rewards: [
+				{
+					count: 12
+					id: "2DE908FE2A9F1057"
+					item: {
+						count: 1
+						id: "toms_storage:inventory_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "5EF221D2196CFE03"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6AB9BA407846EB5B"
+					item: { count: 1, id: "kubejs:verdant_alloy_ingot" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "11BA4B8AABFAE1B3"
+					item: { count: 1, id: "kubejs:living_brass_frame" }
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["145CB688F5CE2D5B"]
+			icon: {
+				id: "kubejs:verdant_ring"
+			}
+			id: "2C05F6F58D352A56"
+			rewards: [
+				{
+					count: 8
+					id: "1862E0E58398D43F"
+					item: {
+						count: 1
+						id: "kubejs:orrery_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "2AC76719976FDF07"
+					item: {
+						count: 1
+						id: "kubejs:calibration_plate"
+					}
+					type: "item"
+				}
+				{
+					id: "4EF5CF31AD6FFEF1"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_jar"
+					}
+					type: "item"
+				}
+				{
+					id: "5E19C5EE48C53F92"
+					item: {
+						count: 1
+						id: "ars_nouveau:dominion_wand"
+					}
+					type: "item"
+				}
+				{
+					id: "1DA5572EB35FF8CF"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "358379C96BED0E52"
+				item: { count: 1, id: "kubejs:verdant_ring" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2C05F6F58D352A56"]
+			icon: {
+				id: "kubejs:calibrated_plate"
+			}
+			id: "6C2E9CB7FED0B034"
+			rewards: [
+				{
+					id: "4BAFAD397DA594CF"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_jar"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "26F0D7585A108B0A"
+					item: {
+						count: 1
+						id: "kubejs:astronomers_breakfast"
+					}
+					type: "item"
+				}
+				{
+					id: "38FBB57B432E71CA"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				id: "4988FE01FB2A5D4B"
+				item: { count: 1, id: "kubejs:calibrated_plate" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["6C2E9CB7FED0B034"]
+			icon: {
+				id: "kubejs:scientific_pebble"
+			}
+			id: "614483190A98CB65"
+			optional: true
+			rewards: [
+				{
+					id: "2D057934299B4B0B"
+					table_id: 3595973777067725823L
+					type: "random"
+				}
+				{
+					id: "569C4281D793C980"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "43D2B874EA70F253"
+				item: { count: 1, id: "kubejs:scientific_pebble" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["2C05F6F58D352A56"]
+			icon: {
+				id: "kubejs:alchemical_catalyst"
+			}
+			id: "2462B7E1347E03FE"
+			rewards: [
+				{
+					id: "24633D54016F9A86"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "351C8060DA988FDE"
+					type: "xp"
+					xp: 125
+				}
+			]
+			tasks: [
+				{
+					id: "2FF1F87924754251"
+					item: { count: 1, id: "kubejs:rune_of_alchemy" }
+					type: "item"
+				}
+				{
+					id: "68F62EBB9BC33CCE"
+					item: { count: 1, id: "kubejs:alchemical_catalyst" }
+					type: "item"
+				}
+				{
+					id: "554665A0339DD86E"
+					item: { count: 1, id: "kubejs:source_bound_ingot" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2462B7E1347E03FE"]
+			icon: {
+				id: "theurgy:mercury_crystal"
+			}
+			id: "66864DBC7F2D1CD5"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "2CB6600E10378AF3"
+					item: {
+						count: 1
+						id: "kubejs:orrery_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "4F6C77DD5B61C1A6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "2D712B89C2C9A437"
+				item: { components: { "custommachinery:machine": "livingorrery:alchemical_resonator" }, count: 1, id: "custommachinery:custom_machine_item" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"2462B7E1347E03FE"
+				"6C2E9CB7FED0B034"
+			]
+			icon: {
+				id: "kubejs:arcane_ring"
+			}
+			id: "62409895810068DB"
+			rewards: [
+				{
+					id: "1279DBE0E9034E26"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "1A45C03B17069A63"
+					type: "xp"
+					xp: 180
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "2F3293D80BBC3A79"
+				item: { count: 1, id: "kubejs:arcane_ring" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62409895810068DB"]
+			icon: {
+				id: "kubejs:harmonic_circuit"
+			}
+			id: "14E953097DC372E0"
+			rewards: [
+				{
+					id: "3CE160A4A7C1E87B"
+					table_id: 4477938587295185282L
+					type: "choice"
+				}
+				{
+					id: "7C6208578352D6DB"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6B474052ED976DFF"
+					item: { count: 1, id: "kubejs:pressurized_mana_plate" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5949A7A56632E48E"
+					item: { count: 1, id: "kubejs:harmonic_circuit" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14E953097DC372E0"]
+			icon: {
+				id: "kubejs:pressure_ring"
+			}
+			id: "77D902965EFA665D"
+			rewards: [
+				{
+					count: 16
+					id: "228B5DA6F3D00916"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "6E6ECC18E0E33649"
+					table_id: 3595973777067725823L
+					type: "random"
+				}
+				{
+					id: "3B4D5592E1BE63F3"
+					type: "xp"
+					xp: 240
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "66A47B47111C383B"
+				item: { count: 1, id: "kubejs:pressure_ring" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["77D902965EFA665D"]
+			icon: {
+				id: "kubejs:astral_stabilizer"
+			}
+			id: "1A226E1F52965BF0"
+			rewards: [
+				{
+					id: "7DCF691C7357F0D7"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "165DBB2B8C81178A"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "6335A1DFBC5D0306"
+					item: { count: 1, id: "ae2:controller" }
+					type: "item"
+				}
+				{
+					id: "162CCC5A6A507232"
+					item: { count: 1, id: "kubejs:rune_of_convergence" }
+					type: "item"
+				}
+				{
+					id: "2651FA33279A3F9F"
+					item: { count: 1, id: "kubejs:astral_stabilizer" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A226E1F52965BF0"]
+			icon: {
+				id: "kubejs:quantum_ring"
+			}
+			id: "197B2A18A69C9C29"
+			rewards: [
+				{
+					count: 2
+					id: "5F08D48242DBA320"
+					item: {
+						count: 1
+						id: "oritech:fluxite_block"
+					}
+					type: "item"
+				}
+				{
+					id: "7616DB112058F75E"
+					type: "xp"
+					xp: 350
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [
+				{
+					id: "4E14AFB904B541BB"
+					item: { count: 1, id: "kubejs:titans_seal" }
+					type: "item"
+				}
+				{
+					id: "7FF738D15388FF97"
+					item: { count: 1, id: "kubejs:quantum_ring" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["197B2A18A69C9C29"]
+			icon: {
+				id: "kubejs:celestial_keystone"
+			}
+			id: "41ADA4A7C760253C"
+			rewards: [
+				{
+					count: 4
+					id: "5EB5EE335B202AC8"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:rune_block"
+					}
+					type: "item"
+				}
+				{
+					id: "44BCEDB4F2BC8EBB"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "1A7DB530B31004FE"
+					item: { count: 1, id: "kubejs:astral_heart" }
+					type: "item"
+				}
+				{
+					id: "37DD512B51EF30B4"
+					item: { count: 1, id: "kubejs:celestial_keystone" }
+					type: "item"
+				}
+				{
+					id: "7DBDF6E8944FECEF"
+					item: { count: 1, id: "kubejs:celestial_ring" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["41ADA4A7C760253C"]
+			icon: {
+				id: "kubejs:seed_of_new_dawn"
+			}
+			id: "41A4C6A27282B1D9"
+			rewards: [
+				{
+					count: 32
+					id: "2A12DB0DD96442B7"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2183327D210804CD"
+					item: {
+						count: 1
+						id: "botania:fabulous_pool"
+					}
+					type: "item"
+				}
+				{
+					id: "12E5CE9B72ECD61D"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "octagon"
+			size: 2.2d
+			tasks: [{
+				id: "41F207324D31B402"
+				item: { count: 1, id: "kubejs:seed_of_new_dawn" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14E953097DC372E0"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "6EF9ACDBA17B886A"
+			optional: true
+			rewards: [
+				{
+					count: 3
+					id: "28C6544495372E27"
+					item: {
+						count: 1
+						id: "kubejs:orrery_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "13903ED234F5447C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "3FF9EDF514C22BDC"
+				item: { components: { "custommachinery:machine": "livingorrery:astral_observatory" }, count: 1, id: "custommachinery:custom_machine_item" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["62409895810068DB"]
+			icon: {
+				id: "kubejs:orrery_shard"
+			}
+			id: "1935A996365E8076"
+			optional: true
+			rewards: [{
+				id: "7154187A40684732"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "65377C9E9519AD5B"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["6EF9ACDBA17B886A"]
+			icon: {
+				id: "oritech:fluxite"
+			}
+			id: "38996FBC3BEAA702"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5AEABD2E81526EBB"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "61CA876C85D0E428"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "10334670F2A84658"
+					item: { count: 1, id: "minecraft:lightning_rod" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2A7D2A29E920CA13"
+					item: { count: 1, id: "oritech:fluxite" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.2d
+		}
+		{
+			icon: {
+				id: "botania:pure_daisy"
+			}
+			id: "71962605F1BD7013"
+			rewards: [
+				{
+					count: 8
+					id: "47AC195B3E7272C3"
+					item: {
+						count: 1
+						id: "botania:livingwood_log"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "11228D4EAD78CE04"
+					item: {
+						count: 1
+						id: "botania:livingrock"
+					}
+					type: "item"
+				}
+				{
+					id: "51C4FC7157F94996"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "2C0006E89FF455F0"
+					item: { count: 1, id: "botania:pure_daisy" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3BDB20B00D1AF452"
+					item: { count: 1, id: "naturesaura:gold_powder" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6C2E9CB7FED0B034"]
+			icon: {
+				id: "kubejs:calibration_plate"
+			}
+			id: "3B5C5B44808EF8B5"
+			rewards: [
+				{
+					count: 4
+					id: "6B0FD048BF19AA78"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "107F7ACC88D59470"
+					type: "xp"
+					xp: 55
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "2E9D904CF91411A6"
+				item: { count: 1, id: "kubejs:calibration_plate" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.2d
+		}
+		{
+			dependencies: ["2462B7E1347E03FE"]
+			icon: {
+				id: "kubejs:source_bound_ingot"
+			}
+			id: "1EA2416D11CF816C"
+			rewards: [
+				{
+					id: "559F78E80BF648C6"
+					table_id: 4477938587295185282L
+					type: "random"
+				}
+				{
+					id: "1539F66A99021C76"
+					type: "xp"
+					xp: 65
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 4L
+					id: "2E05B0FFD86AF4EF"
+					item: { count: 1, id: "kubejs:source_bound_ingot" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "75EF57992B5A02BE"
+					item: { count: 1, id: "kubejs:alchemical_catalyst" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.2d
+		}
+		{
+			dependencies: ["62409895810068DB"]
+			icon: {
+				id: "actuallyadditions:atomic_reconstructor"
+			}
+			id: "1251EA7AE97AA2A4"
+			rewards: [
+				{
+					count: 8
+					id: "43EF662A740EC5A7"
+					item: {
+						count: 1
+						id: "actuallyadditions:black_quartz"
+					}
+					type: "item"
+				}
+				{
+					id: "119C303C6445C00F"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "701FCD3837670CE4"
+					item: { count: 1, id: "actuallyadditions:atomic_reconstructor" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "65D686116F5187FA"
+					item: { count: 1, id: "actuallyadditions:canola_seeds" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.2d
+		}
+		{
+			dependencies: ["14E953097DC372E0"]
+			icon: {
+				id: "kubejs:pressurized_mana_plate"
+			}
+			id: "1B15047744004E25"
+			rewards: [
+				{
+					count: 8
+					id: "6B7B3C6EBCED18A4"
+					item: {
+						count: 1
+						id: "pneumaticcraft:plastic"
+					}
+					type: "item"
+				}
+				{
+					id: "7D3D46E73F846BC0"
+					type: "xp"
+					xp: 85
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 4L
+					id: "4CB968324C1E4A07"
+					item: { count: 1, id: "kubejs:pressurized_mana_plate" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5480E51C6FC611B4"
+					item: { count: 1, id: "kubejs:harmonic_circuit" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.2d
+		}
+		{
+			dependencies: ["77D902965EFA665D"]
+			icon: {
+				id: "actuallyadditions:palis_crystal_block"
+			}
+			id: "1F14ED0F59989625"
+			rewards: [
+				{
+					count: 2
+					id: "5BA7714537058024"
+					item: {
+						count: 1
+						id: "kubejs:orrery_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "588E8FE876F3C122"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "octagon"
+			tasks: [{
+				count: 4L
+				id: "7B95FC266B22A95D"
+				item: { count: 1, id: "actuallyadditions:palis_crystal_block" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.2d
+		}
+		{
+			dependencies: ["1A226E1F52965BF0"]
+			icon: {
+				id: "kubejs:astral_stabilizer"
+			}
+			id: "4FA22B62971446FE"
+			rewards: [
+				{
+					count: 16
+					id: "6FDD44491226A395"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "55B1DE7CDEAC7831"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 4L
+				id: "395D9E39C768C648"
+				item: { count: 1, id: "kubejs:astral_stabilizer" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.2d
+		}
+		{
+			dependencies: ["41ADA4A7C760253C"]
+			icon: {
+				id: "botania:natura_pylon"
+			}
+			id: "1DFABB28A2091475"
+			rewards: [
+				{
+					id: "16A58E3300BE23CA"
+					table_id: 6972129284082936675L
+					type: "random"
+				}
+				{
+					id: "32203C0FB3D88B6C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					count: 4L
+					id: "7A2F9A1997624C49"
+					item: { count: 1, id: "botania:natura_pylon" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2E598B623C108F7C"
+					item: { count: 1, id: "ae2:fluix_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.2d
+		}
+	]
+}

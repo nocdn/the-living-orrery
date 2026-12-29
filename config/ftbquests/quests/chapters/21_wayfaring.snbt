@@ -1,0 +1,463 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "21_wayfaring"
+	group: "3F0AAB2F9FBAC45F"
+	icon: {
+		id: "enderio:glider"
+	}
+	id: "66DFE90C20762840"
+	images: [ ]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "33027E736B862FBE"
+			rewards: [
+				{
+					count: 4
+					id: "7569E879A3E2BEF5"
+					item: {
+						count: 1
+						id: "waystones:warp_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "46C8BCD87412296B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "514653587C50EC8C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["33027E736B862FBE"]
+			id: "1D7FFDD66641091B"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "64E3481E98D90556"
+					item: {
+						count: 1
+						id: "kubejs:astronomers_breakfast"
+					}
+					type: "item"
+				}
+				{
+					id: "19B00CEEA2743834"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [
+				{
+					id: "1A79407EF0800460"
+					item: { count: 1, id: "botania:travel_belt" }
+					type: "item"
+				}
+				{
+					id: "2FA141DE4CA61D8D"
+					item: { count: 1, id: "botania:cloud_pendant" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["33027E736B862FBE"]
+			id: "76BC6CB60FE9B713"
+			optional: true
+			rewards: [
+				{
+					id: "486E37E0598CC0F9"
+					table_id: 3595973777067725823L
+					type: "random"
+				}
+				{
+					id: "3FCF07822E7EB1EC"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "2405BC0EA4CB2435"
+				item: { count: 1, id: "enderio:glider" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["33027E736B862FBE"]
+			id: "462759468E9DF6F4"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "2A6AE4C56B27C118"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "233D32581D5D9215"
+					type: "xp"
+					xp: 70
+				}
+			]
+			tasks: [{
+				id: "2908381085833A34"
+				item: { count: 1, id: "ars_nouveau:jump_ring" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["76BC6CB60FE9B713"]
+			id: "4DEE2C9C33C57824"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "71CB2C7C3C5C3493"
+					item: {
+						count: 1
+						id: "minecraft:coal_block"
+					}
+					type: "item"
+				}
+				{
+					id: "1AF1DDE48F64D46C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "3209201E5FA8F62D"
+				item: { count: 1, id: "oritech:jetpack" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["462759468E9DF6F4"]
+			id: "7EDF913BB330E494"
+			optional: true
+			rewards: [
+				{
+					id: "196E0EA800B3D636"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem_block"
+					}
+					type: "item"
+				}
+				{
+					id: "1E40E66A6C74F93F"
+					type: "xp"
+					xp: 110
+				}
+			]
+			tasks: [{
+				id: "2D55AAA7C116951D"
+				item: { count: 1, id: "ars_nouveau:ritual_flight" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1D7FFDD66641091B"]
+			id: "46F845D454512830"
+			optional: true
+			rewards: [
+				{
+					id: "431F513D41BE80AA"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "2B3B49CD9C720D94"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "1E3F75DD7AD33F44"
+				item: { count: 1, id: "botania:flight_tiara" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4DEE2C9C33C57824"]
+			id: "3C08301CE255A27B"
+			optional: true
+			rewards: [
+				{
+					id: "7542E917AA551588"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "17EA16EEC2D759A8"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "gear"
+			size: 1.2d
+			tasks: [
+				{
+					id: "31B18D37975F9BD7"
+					item: { count: 1, id: "pneumaticcraft:pneumatic_boots" }
+					type: "item"
+				}
+				{
+					id: "56F996FE18033929"
+					item: { count: 1, id: "pneumaticcraft:jet_boots_upgrade_1" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["46F845D454512830"]
+			id: "4E482F3369096BEB"
+			optional: true
+			rewards: [
+				{
+					id: "1E99AC194BDD9148"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "2BB238FF74321E9C"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "23852C8E1D3AC66E"
+				item: { count: 1, id: "actuallyadditions:wings_of_the_bats" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3C08301CE255A27B"]
+			id: "373CB02E214DA4DF"
+			optional: true
+			rewards: [
+				{
+					id: "2E73CA95A73B0BB6"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "1E28694AE46466D7"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			size: 1.2d
+			tasks: [{
+				id: "31C78E0989EAE9C9"
+				item: { count: 1, id: "oritech:exo_jetpack" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C08301CE255A27B"]
+			id: "3AB729D5F8F03A96"
+			optional: true
+			rewards: [
+				{
+					id: "4FE83C1796C78230"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "33C772BE188ED9D3"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "gear"
+			size: 1.2d
+			tasks: [
+				{
+					id: "68207C4F704612D8"
+					item: { count: 1, id: "justdirethings:eclipsealloy_chestplate" }
+					type: "item"
+				}
+				{
+					id: "3F02DAC375E081B6"
+					item: { count: 1, id: "justdirethings:upgrade_flight" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["33027E736B862FBE"]
+			icon: {
+				id: "supplementaries:slingshot"
+			}
+			id: "56C1DA1B5E1799FA"
+			rewards: [
+				{
+					count: 2
+					id: "53FBCA28A78A6B11"
+					item: {
+						count: 1
+						id: "waystones:return_scroll"
+					}
+					type: "item"
+				}
+				{
+					id: "1DE10D9E55CCF56D"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				count: 8L
+				id: "5575FA9D4FB9273C"
+				item: { count: 1, id: "supplementaries:rope" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["33027E736B862FBE"]
+			icon: {
+				id: "waystones:warp_plate"
+			}
+			id: "4F79FDC3DD1DF443"
+			rewards: [
+				{
+					count: 8
+					id: "11C71DCC938944B5"
+					item: {
+						count: 1
+						id: "waystones:warp_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "4D8BFF644C61EC2F"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 2L
+				id: "4DCE524F91470D75"
+				item: { count: 1, id: "waystones:warp_plate" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["76BC6CB60FE9B713"]
+			icon: {
+				id: "enderio:travel_anchor"
+			}
+			id: "64860914879B58AA"
+			rewards: [
+				{
+					count: 2
+					id: "76B5CBB0CBF01B74"
+					item: {
+						count: 1
+						id: "enderio:travel_anchor"
+					}
+					type: "item"
+				}
+				{
+					id: "75E2EDC59A8577FB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 2L
+				id: "153B975EFB18F09B"
+				item: { count: 1, id: "enderio:travel_anchor" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.8d
+		}
+		{
+			dependencies: ["4DEE2C9C33C57824"]
+			icon: {
+				id: "fluxnetworks:flux_controller"
+			}
+			id: "77B1DD7127A4E70E"
+			rewards: [
+				{
+					count: 4
+					id: "1D790A8E480EBAF2"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_core"
+					}
+					type: "item"
+				}
+				{
+					id: "503490C56DA2A6D7"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				id: "37A7BBF722D95221"
+				item: { count: 1, id: "fluxnetworks:flux_controller" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.5d
+		}
+	]
+}

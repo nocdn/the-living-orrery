@@ -1,0 +1,55 @@
+{
+	id: "3E24D56B85BE7982"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			count: 4
+			id: "289218F4D533B887"
+			item: {
+				count: 1
+				id: "modularrouters:blank_module"
+			}
+		}
+		{
+			count: 4
+			id: "15BCD2E3085C8CF1"
+			item: {
+				count: 1
+				id: "modularrouters:blank_upgrade"
+			}
+		}
+		{
+			count: 4
+			id: "34C2418E77C0006C"
+			item: {
+				count: 1
+				id: "laserio:card_item"
+			}
+		}
+		{
+			count: 24
+			id: "1856829958743000"
+			item: {
+				count: 1
+				id: "xnet:netcable_blue"
+			}
+		}
+		{
+			count: 24
+			id: "2326FF8BE67211B3"
+			item: {
+				count: 1
+				id: "sfm:cable"
+			}
+		}
+		{
+			count: 16
+			id: "5E305B06AA147913"
+			item: {
+				count: 1
+				id: "ae2:fluix_smart_cable"
+			}
+		}
+	]
+}

@@ -1,0 +1,15 @@
+{
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "empty": "kubejs:block/ctm/orrery_casing/empty",
+    "vertical": "kubejs:block/ctm/orrery_casing/vertical",
+    "horizontal": "kubejs:block/ctm/orrery_casing/horizontal",
+    "center": "kubejs:block/ctm/orrery_casing/center",
+    "particle": "kubejs:block/orrery_casing"
+  },
+  "variants": {
+    "": {
+      "model": "kubejs:block/orrery_casing"
+    }
+  }
+}

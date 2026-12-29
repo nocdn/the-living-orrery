@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:crimson_forest",
+    "minecraft:basalt_deltas",
+    {
+      "id": "gardens_of_the_dead:whistling_woods",
+      "required": false
+    }
+  ]
+}

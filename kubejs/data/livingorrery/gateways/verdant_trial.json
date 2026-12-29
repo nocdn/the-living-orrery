@@ -1,0 +1,109 @@
+{
+  "type": "gateways:normal",
+  "size": "small",
+  "color": "#55E68A",
+  "waves": [
+    {
+      "max_wave_time": 1200,
+      "setup_time": 80,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 4,
+          "entity": "minecraft:zombie"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 2,
+          "entity": "minecraft:bogged"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "id": "botania:black_lotus",
+            "count": 2
+          }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "id": "ars_nouveau:source_gem",
+            "count": 4
+          }
+        }
+      ]
+    },
+    {
+      "max_wave_time": 1400,
+      "setup_time": 100,
+      "entities": [
+        {
+          "type": "gateways:standard",
+          "count": 3,
+          "entity": "minecraft:skeleton"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 2,
+          "entity": "minecraft:slime"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 1,
+          "entity": "minecraft:witch"
+        },
+        {
+          "type": "gateways:standard",
+          "count": 2,
+          "entity": "ars_nouveau:wilden_hunter"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "id": "naturesaura:gold_leaf",
+            "count": 6
+          }
+        },
+        {
+          "type": "gateways:stack",
+          "stack": {
+            "id": "kubejs:orrery_shard",
+            "count": 2
+          }
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "kubejs:orrery_shard",
+        "count": 4
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "botania:manasteel_ingot",
+        "count": 6
+      }
+    },
+    {
+      "type": "gateways:stack",
+      "stack": {
+        "id": "theurgy:sal_ammoniac_crystal",
+        "count": 6
+      }
+    }
+  ],
+  "failures": [],
+  "rules": {
+    "spawn_range": 6,
+    "leash_range": 28
+  }
+}

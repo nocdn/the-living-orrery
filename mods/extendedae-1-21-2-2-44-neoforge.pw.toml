@@ -1,0 +1,8 @@
+name = "ExtendedAE-1.21-2.2.44-neoforge"
+filename = "ExtendedAE-1.21-2.2.44-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9884/657/ExtendedAE-1.21-2.2.44-neoforge.jar"
+hash-format = "sha512"
+hash = "a9f4d95832dd6f02a74632970c27ed5c8f8d9d0aa80bb5ec64e526af0c7354db7158c7de2e3de05c24019a608cb3177609f6b190793f624654cda0ede0715146"

@@ -1,0 +1,18 @@
+// Short notes fit the information category, with longer plans on W.
+RecipeViewerEvents.addInformation('item', event => {
+  const note = (id, lines) => event.add(id, lines)
+  note('kubejs:orrery_casing', ['Hold W for the three floors. Start with nine frames, then add the controller and four corner Mana Pylons.', 'Keep the inner shrine. Place Palis two blocks from the center at compass points.'])
+  note('kubejs:calibration_plate', ['Dominion Wand: right-click a charged Source Jar, then the controller. Commissioning uses 500 FE and 100 Source.'])
+  note('kubejs:calibrated_plate', ['Weather Department • add a Lightning Rod and four Amethyst Shards. Under open sky in thunder, 2,000 Source buys eight Fluxite. Keep both instruments.', 'Cloudshaping needs a Lapis Block for thunder.'])
+  note('kubejs:scientific_pebble', ['The control group requests four Cobblestone. Your Resonator returns four Glowstone Dust for 200 Source.', 'In the Orrery try two Shards and two Infused Iron. The Pebble survives both experiments.'])
+  note('kubejs:quantum_imprint', ['Keep the Crest safe. Stamp three Imprints at the Observatory or two at a crafting table.', 'Launch one Singularity first. Inject the Imprint at Sensor signal 10 on the W blueprint.'])
+  note('kubejs:seed_of_new_dawn', ['Before starting: fill all buffers and clear Pink Slime. Sustain 2,000 FE, 100 Source and 16 mB Ether every tick for 250 ticks.', 'Refill the jar during the run. Repair a stalled line in place. The Seed survives all six celebration crafts.'])
+  note('kubejs:titans_seal', ['Two trophies commission the Seal. Another pair goes into the Crest. Mix and match. Both late pearls return the Seal.', 'Holding the Crest already? Use the cheaper Trial recipe, even for your first attempt.'])
+  note('forbidden_arcanus:clibano_core', ['8 Polished Darkstone corners, 17 Polished Darkstone Bricks, 1 front Core. Leave the center hollow. Click the Core with Mundabitur Dust. Hold W for a layer view.'])
+  note('oritech:accelerator_controller', ['See W for the tested 17×17 loop. Start the inner Controller. Feed its partner at comparator 5 for Coils, 8 for Rings, 10 for the Quantum Ring. Empty both outputs between tests.'])
+  note('industrialforegoing:stasis_chamber', ['Power and contain first. With feet directly on the chamber, center a Purple Fluid Base five blocks higher for a Wither or a Blue Soul Base four higher for a Warden. Leave the gap empty.'])
+  note('naturesaura:offering_table', ['The garden has two rings and 36 small flowers. Plate a stack of Infused Iron. Drop a single Spirit of Calling next to the table. Check the roof for sky mail.'])
+  note('actuallyadditions:wings_of_the_bats', ['Carry in inventory. Double-jump to fly for up to 40 seconds. Land for 20 seconds to recharge fully. Spare pairs share a reserve. Try empowering Wilden Wings.'])
+  note('eccentrictome:tome', ['Combine with one manual per craft. Open to select, left-click the air to return. Sneak-drop a selected manual to separate both items. Detach before using a book as a crafting ingredient.'])
+  note('tiab:time_in_a_bottle', ['At the highest display the Bottle adds eight furnace ticks per tick. The Wand can add 32 for 30 seconds. Soul Surge supplies four automatically. Individual machines may use world time instead.'])
+})

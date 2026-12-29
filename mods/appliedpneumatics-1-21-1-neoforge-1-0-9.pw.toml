@@ -1,0 +1,8 @@
+name = "appliedpneumatics-1.21.1-neoforge-1.0.9"
+filename = "appliedpneumatics-1.21.1-neoforge-1.0.9.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8812/885/appliedpneumatics-1.21.1-neoforge-1.0.9.jar"
+hash-format = "sha512"
+hash = "9d103f19ea08bf0ab4a84b59cd239b06343a23b17a859c2d092dedc3a29a63a7bc334a30975de59d5cc3a34ef160e718e4503244024bc3f134bec6facf2cc3b1"

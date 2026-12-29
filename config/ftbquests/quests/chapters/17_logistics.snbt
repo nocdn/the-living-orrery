@@ -1,0 +1,780 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "17_logistics"
+	group: "16C85671A18E04F3"
+	icon: {
+		id: "sfm:manager"
+	}
+	id: "472E17312AAF11F9"
+	images: [ ]
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "modularrouters:modular_router"
+			}
+			id: "74C188373DB922B0"
+			rewards: [
+				{
+					id: "18F4353201433BD2"
+					table_id: 4477938587295185282L
+					type: "choice"
+				}
+				{
+					id: "2785248091F0243E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "34E655FBB57D3E1F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74C188373DB922B0"]
+			icon: {
+				id: "modularrouters:modular_router"
+			}
+			id: "1784AF7795492618"
+			rewards: [
+				{
+					count: 4
+					id: "139D9D1E2E6D0E8C"
+					item: {
+						count: 1
+						id: "modularrouters:blank_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "3D37117AF849738F"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "42928BF816F913C5"
+					item: { count: 1, id: "modularrouters:modular_router" }
+					type: "item"
+				}
+				{
+					id: "7F0FE55EB72FB191"
+					item: { count: 1, id: "modularrouters:puller_module_1" }
+					type: "item"
+				}
+				{
+					id: "5D8D7E505796F72E"
+					item: { count: 1, id: "modularrouters:sender_module_1" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["74C188373DB922B0"]
+			icon: {
+				id: "laserio:laser_node"
+			}
+			id: "3D8863DC1EBA94D1"
+			rewards: [
+				{
+					id: "238F3176F1BA8A81"
+					item: {
+						count: 1
+						id: "laserio:card_fluid"
+					}
+					type: "item"
+				}
+				{
+					id: "1313DC8B0E12EBD5"
+					item: {
+						count: 1
+						id: "laserio:card_energy"
+					}
+					type: "item"
+				}
+				{
+					id: "60A39737AF52001C"
+					type: "xp"
+					xp: 90
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "2A7950820E480C7A"
+					item: { count: 1, id: "laserio:laser_node" }
+					type: "item"
+				}
+				{
+					id: "3AE68D2372ED0ED1"
+					item: { count: 1, id: "laserio:card_item" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -0.8d
+		}
+		{
+			dependencies: ["74C188373DB922B0"]
+			icon: {
+				id: "xnet:controller"
+			}
+			id: "4F28BAC430A6D462"
+			rewards: [
+				{
+					count: 2
+					id: "3D0617B83F8AE152"
+					item: {
+						count: 1
+						id: "xnet:connector_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "62016CE2B877FCE3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "19F38FEDED5B2E86"
+					item: { count: 1, id: "xnet:controller" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "441EBDBE31BEB659"
+					item: { count: 1, id: "xnet:connector_blue" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "244F91F940D8C5AC"
+					item: { count: 1, id: "xnet:netcable_blue" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.8d
+		}
+		{
+			dependencies: ["74C188373DB922B0"]
+			icon: {
+				id: "sfm:manager"
+			}
+			id: "1FBFAA42F1C5F9EE"
+			rewards: [
+				{
+					count: 16
+					id: "4B15227768ECC4AF"
+					item: {
+						count: 1
+						id: "sfm:cable"
+					}
+					type: "item"
+				}
+				{
+					id: "1F22FCAAAC37F835"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "32CE06EFC2BA7413"
+					item: { count: 1, id: "sfm:manager" }
+					type: "item"
+				}
+				{
+					id: "5BF862AAED2B116C"
+					item: { count: 1, id: "sfm:disk" }
+					type: "item"
+				}
+				{
+					id: "3987266E8DC373C3"
+					item: { count: 1, id: "sfm:labelgun" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "49BEDEA4B3756D00"
+					item: { count: 1, id: "sfm:cable" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"4F28BAC430A6D462"
+				"1FBFAA42F1C5F9EE"
+			]
+			icon: {
+				id: "fluxnetworks:flux_core"
+			}
+			id: "20BD58718F4DA7A3"
+			optional: true
+			rewards: [
+				{
+					id: "543DDAA8F7DAF51C"
+					item: {
+						count: 1
+						id: "enderstorage:ender_chest"
+					}
+					type: "item"
+				}
+				{
+					id: "4BEEF4D5DF8CDA62"
+					type: "xp"
+					xp: 140
+				}
+			]
+			tasks: [
+				{
+					id: "7C858BB5F78A73B0"
+					item: { count: 1, id: "fluxnetworks:flux_plug" }
+					type: "item"
+				}
+				{
+					id: "67C3A4AC03DE3B38"
+					item: { count: 1, id: "fluxnetworks:flux_point" }
+					type: "item"
+				}
+				{
+					id: "24EC27A2881C1308"
+					item: { count: 1, id: "entangled:block" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74C188373DB922B0"]
+			icon: {
+				id: "tiab:time_in_a_bottle"
+			}
+			id: "380312C3CA0C940F"
+			rewards: [
+				{
+					id: "4D66D6A485A42FF9"
+					item: {
+						count: 1
+						id: "botania:hourglass"
+					}
+					type: "item"
+				}
+				{
+					id: "2C06B8172E6C8E4C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "1E1EA02C824E585D"
+				item: { count: 1, id: "tiab:time_in_a_bottle" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["1784AF7795492618"]
+			icon: {
+				id: "modularrouters:sender_module_2"
+			}
+			id: "347DA7F7591047E4"
+			rewards: [
+				{
+					count: 4
+					id: "1E21C24E1D56D356"
+					item: {
+						count: 1
+						id: "modularrouters:speed_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "650E588A7F964D14"
+					item: {
+						count: 1
+						id: "modularrouters:stack_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "5D290038D2863A2F"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [
+				{
+					id: "66C5E0E80C17AE02"
+					item: { count: 1, id: "modularrouters:modular_router" }
+					type: "item"
+				}
+				{
+					id: "24B33D97A67D59ED"
+					item: { count: 1, id: "modularrouters:puller_module_2" }
+					type: "item"
+				}
+				{
+					id: "2FEDDB8BDD91481F"
+					item: { count: 1, id: "modularrouters:sender_module_2" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -3.2d
+		}
+		{
+			dependencies: ["3D8863DC1EBA94D1"]
+			icon: {
+				id: "laserio:laser_wrench"
+			}
+			id: "58AB42B11F3121DA"
+			rewards: [
+				{
+					count: 2
+					id: "448E09216748AE7B"
+					item: {
+						count: 1
+						id: "laserio:card_fluid"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2CF416659E1AD596"
+					item: {
+						count: 1
+						id: "laserio:overclocker_card"
+					}
+					type: "item"
+				}
+				{
+					id: "21B4F0F0A937D780"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "474F4621C52E0AFA"
+					item: { count: 1, id: "laserio:laser_node" }
+					type: "item"
+				}
+				{
+					id: "4A8447364CBC43DA"
+					item: { count: 1, id: "laserio:laser_wrench" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4419282A5EC05DBD"
+					item: { count: 1, id: "laserio:card_item" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -1.6d
+		}
+		{
+			dependencies: ["4F28BAC430A6D462"]
+			icon: {
+				id: "xnet:controller"
+			}
+			id: "14965EFBD9490473"
+			rewards: [
+				{
+					count: 2
+					id: "6744840236AAEEDE"
+					item: {
+						count: 1
+						id: "xnet:advanced_connector_blue"
+					}
+					type: "item"
+				}
+				{
+					id: "1B4336EC455720EF"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [
+				{
+					id: "7EC9BC37468645F7"
+					item: { count: 1, id: "xnet:controller" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "39AB4BA203F54424"
+					item: { count: 1, id: "xnet:connector_blue" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "390B10D68314EF01"
+					item: { count: 1, id: "xnet:netcable_blue" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.6d
+		}
+		{
+			dependencies: ["1FBFAA42F1C5F9EE"]
+			icon: {
+				id: "sfm:labelgun"
+			}
+			id: "5D3DBCBB22A6EFAD"
+			rewards: [
+				{
+					count: 24
+					id: "279697868A6A1BC5"
+					item: {
+						count: 1
+						id: "sfm:cable"
+					}
+					type: "item"
+				}
+				{
+					id: "2371A62DF5D12111"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [
+				{
+					id: "1C605FA54BAE0068"
+					item: { count: 1, id: "sfm:manager" }
+					type: "item"
+				}
+				{
+					id: "2A081BA2C26D159D"
+					item: { count: 1, id: "sfm:disk" }
+					type: "item"
+				}
+				{
+					id: "1FF84F9342F938B8"
+					item: { count: 1, id: "sfm:labelgun" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["20BD58718F4DA7A3"]
+			icon: {
+				id: "fluxnetworks:flux_point"
+			}
+			id: "29E4FDDB2A0A7444"
+			rewards: [
+				{
+					count: 2
+					id: "42668B5E2BD909DA"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_point"
+					}
+					type: "item"
+				}
+				{
+					id: "2BCE019B839C6DE1"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [
+				{
+					id: "11F8D2516565395E"
+					item: { count: 1, id: "fluxnetworks:flux_plug" }
+					type: "item"
+				}
+				{
+					id: "46B5E705533454FA"
+					item: { count: 1, id: "fluxnetworks:flux_point" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["20BD58718F4DA7A3"]
+			icon: {
+				id: "entangled:block"
+			}
+			id: "5B4F951FADCADC1E"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "269BB5D5A60C50FF"
+					item: {
+						count: 1
+						id: "enderstorage:ender_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "6080707D69D82DC1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "6F3572A8A561E151"
+					item: { count: 1, id: "enderstorage:ender_chest" }
+					type: "item"
+				}
+				{
+					id: "115B7E0ECAD4CA99"
+					item: { count: 1, id: "entangled:block" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["20BD58718F4DA7A3"]
+			icon: {
+				id: "compactmachines:personal_shrinking_device"
+			}
+			id: "543FD934359E9C35"
+			optional: true
+			rewards: [{
+				id: "393000390B8A4C40"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "55B086F9042995E9"
+				item: { count: 1, id: "compactmachines:personal_shrinking_device" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["380312C3CA0C940F"]
+			icon: {
+				id: "justdirethings:time_wand"
+			}
+			id: "49FE01D03CD86B8D"
+			optional: true
+			rewards: [{
+				id: "7081E4D179221E10"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "243AE88D702BD7D2"
+				item: { count: 1, id: "tiab:time_in_a_bottle" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["74C188373DB922B0"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "40F6DE6FB99B5643"
+			rewards: [
+				{
+					id: "10FCBBDB89F0282E"
+					table_id: 4477938587295185282L
+					type: "random"
+				}
+				{
+					id: "78C571DAC9691D00"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "7F3112703D3677FB"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["347DA7F7591047E4"]
+			icon: {
+				id: "modularrouters:speed_upgrade"
+			}
+			id: "3B74D098709D5048"
+			rewards: [
+				{
+					count: 2
+					id: "4A29B58A6459265E"
+					item: {
+						count: 1
+						id: "modularrouters:camouflage_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "12EAD373A9511C69"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 2L
+					id: "16697D431A010BD8"
+					item: { count: 1, id: "modularrouters:speed_upgrade" }
+					type: "item"
+				}
+				{
+					id: "552C076249F96835"
+					item: { count: 1, id: "modularrouters:stack_upgrade" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -3.2d
+		}
+		{
+			dependencies: ["58AB42B11F3121DA"]
+			icon: {
+				id: "laserio:overclocker_card"
+			}
+			id: "10F940821AC60A46"
+			rewards: [
+				{
+					id: "122B85AFFB633BF5"
+					item: {
+						count: 1
+						id: "laserio:card_cloner"
+					}
+					type: "item"
+				}
+				{
+					id: "2596231F9E8B383C"
+					type: "xp"
+					xp: 65
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "19DB24B80E0C89F7"
+					item: { count: 1, id: "laserio:card_fluid" }
+					type: "item"
+				}
+				{
+					id: "1B010DD3BBFB73A5"
+					item: { count: 1, id: "laserio:card_energy" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "487403B7EF60CF01"
+					item: { count: 1, id: "laserio:overclocker_card" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["14965EFBD9490473"]
+			icon: {
+				id: "xnet:antenna_dish"
+			}
+			id: "74D581BBDB474772"
+			rewards: [
+				{
+					count: 2
+					id: "1900D3FDD1C6E4CF"
+					item: {
+						count: 1
+						id: "xnet:advanced_connector_blue"
+					}
+					type: "item"
+				}
+				{
+					id: "143002C2E2A69FCA"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "11DE7BC39BCAEAC4"
+					item: { count: 1, id: "xnet:antenna_base" }
+					type: "item"
+				}
+				{
+					id: "7E1211FDF9AFE70F"
+					item: { count: 1, id: "xnet:antenna" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5D3DBCBB22A6EFAD"]
+			icon: {
+				id: "sfm:disk"
+			}
+			id: "6FC06F9831183001"
+			rewards: [
+				{
+					count: 16
+					id: "58F2889C0111154C"
+					item: {
+						count: 1
+						id: "sfm:cable"
+					}
+					type: "item"
+				}
+				{
+					id: "36C31142CE2FC671"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				id: "1704B2FD998ACFB6"
+				item: { count: 1, id: "sfm:disk" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.5d
+		}
+	]
+}

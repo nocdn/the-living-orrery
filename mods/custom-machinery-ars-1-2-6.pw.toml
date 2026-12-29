@@ -1,0 +1,8 @@
+name = "custom_machinery_ars-1.2.6"
+filename = "custom_machinery_ars-1.2.6.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8967/45/custom_machinery_ars-1.2.6.jar"
+hash-format = "sha512"
+hash = "edc0d0e3a6c89ed8cc804ebafc47137f80e9ea0e4f72b4b22041e2038e6a793790d2fa46c9a04aacf0786ee124ccd0e4631ff99e8c750e025572ed7192c21806"

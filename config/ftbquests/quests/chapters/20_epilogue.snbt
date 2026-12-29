@@ -1,0 +1,291 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "20_epilogue"
+	group: "39DF5601AB5A7190"
+	icon: {
+		id: "botania:creative_pool"
+	}
+	id: "4D5C43B230E6977C"
+	images: [ ]
+	order_index: 5
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "kubejs:seed_of_new_dawn"
+			}
+			id: "4111201B5A486990"
+			rewards: [
+				{
+					count: 8
+					id: "2D55A073E8592A58"
+					item: {
+						count: 1
+						id: "kubejs:astronomers_breakfast"
+					}
+					type: "item"
+				}
+				{
+					id: "132956575D71F401"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "5F740485B8950EB3"
+				item: { count: 1, id: "kubejs:seed_of_new_dawn" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4111201B5A486990"]
+			icon: {
+				id: "botania:creative_pool"
+			}
+			id: "253F0F7E3B912712"
+			rewards: [
+				{
+					count: 2
+					id: "1D13567E7BE55D92"
+					item: {
+						count: 1
+						id: "botania:fabulous_pool"
+					}
+					type: "item"
+				}
+				{
+					id: "2D338232D3FB873F"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "241AC5042A266DEF"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "49DA06B8B39C7E91"
+				item: { count: 1, id: "botania:creative_pool" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4111201B5A486990"]
+			icon: {
+				id: "ars_nouveau:creative_source_jar"
+			}
+			id: "2A9EB0F864BCD920"
+			rewards: [
+				{
+					count: 8
+					id: "2B2CC27E5C19C3A3"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem_block"
+					}
+					type: "item"
+				}
+				{
+					id: "4D3B73E0D55ED878"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "2F1679716AD8F1CA"
+				item: { count: 1, id: "ars_nouveau:creative_source_jar" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["253F0F7E3B912712"]
+			icon: {
+				id: "ae2:creative_energy_cell"
+			}
+			id: "1B1E787029C524FA"
+			rewards: [
+				{
+					count: 4
+					id: "1B4F1158F8BB2BE0"
+					item: {
+						count: 1
+						id: "oritech:fluxite_block"
+					}
+					type: "item"
+				}
+				{
+					id: "706D96E42E9B91B2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "4E291850818E0149"
+				item: { count: 1, id: "ae2:creative_energy_cell" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2A9EB0F864BCD920"]
+			icon: {
+				id: "replication:creative_matter_tank"
+			}
+			id: "19CB3C70DE265D02"
+			rewards: [
+				{
+					count: 16
+					id: "282D0883B04F25B8"
+					item: {
+						count: 1
+						id: "replication:replica_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "76DB0476C41C0DBE"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "7DB804A8AF95B558"
+				item: { count: 1, id: "replication:creative_matter_tank" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4111201B5A486990"]
+			icon: {
+				id: "cookingforblockheads:cooking_table"
+			}
+			id: "77802ABD39280B90"
+			optional: true
+			rewards: [
+				{
+					id: "3F88B6F6D3350AB8"
+					table_id: 4490111506114668774L
+					type: "random"
+				}
+				{
+					id: "799D7255F471E6E0"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "690B44FE915656C4"
+					item: { count: 1, id: "cookingforblockheads:cooking_table" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "488097D60AE855B7"
+					item: { count: 1, id: "kubejs:astronomers_breakfast" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.2d
+		}
+		{
+			icon: {
+				id: "supplementaries:globe"
+			}
+			id: "20FF957FF88A73D6"
+			rewards: [
+				{
+					count: 16
+					id: "17F5F9E4469C7889"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7B1F77F1418E13A8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "179A40B109219310"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.2d
+		}
+		{
+			icon: {
+				id: "botania:creative_pool"
+			}
+			id: "49FCEBC98AEAF71C"
+			rewards: [
+				{
+					id: "360E77C5CFDCA14A"
+					table_id: 6972129284082936675L
+					type: "random"
+				}
+				{
+					id: "44D10EDADD28606E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "7A8021DAA59FC163"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: 3.2d
+		}
+		{
+			icon: {
+				id: "kubejs:seed_of_new_dawn"
+			}
+			id: "5DCAB0279FFD2930"
+			rewards: [
+				{
+					count: 8
+					id: "6D4108FC4F882380"
+					item: {
+						count: 1
+						id: "kubejs:astronomers_breakfast"
+					}
+					type: "item"
+				}
+				{
+					id: "441F2FED9A8B739C"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "57CEEC2A318F1B90"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,8 @@
+name = "AppliedFlux-1.21-2.2.1-neoforge"
+filename = "AppliedFlux-1.21-2.2.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10326/147/AppliedFlux-1.21-2.2.1-neoforge.jar"
+hash-format = "sha512"
+hash = "b510e4bcd649e491d1909658a394a575315e8fac87e854213898aa41a38c0da158f8ebf9c063a9cd48cc4f3d6db60ff2b3e6824b036fcc74e3f4f3e89474ecab"

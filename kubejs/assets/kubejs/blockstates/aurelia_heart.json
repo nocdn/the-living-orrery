@@ -1,0 +1,15 @@
+{
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "empty": "kubejs:block/ctm/aurelia_heart/empty",
+    "vertical": "kubejs:block/ctm/aurelia_heart/vertical",
+    "horizontal": "kubejs:block/ctm/aurelia_heart/horizontal",
+    "center": "kubejs:block/ctm/aurelia_heart/center",
+    "particle": "kubejs:block/aurelia_heart"
+  },
+  "variants": {
+    "": {
+      "model": "kubejs:block/aurelia_heart"
+    }
+  }
+}

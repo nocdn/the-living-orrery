@@ -1,0 +1,8 @@
+name = "kubejs-neoforge-2101.7.2-build.381"
+filename = "kubejs-neoforge-2101.7.2-build.381.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9396/59/kubejs-neoforge-2101.7.2-build.381.jar"
+hash-format = "sha512"
+hash = "a77488c2ead57b1195244a7176abbe982d6197ccce09996376c36c78560cd7795c1b09bad9053037d3931d47b921bb5de0d58149d0704207c39e21f024361b58"

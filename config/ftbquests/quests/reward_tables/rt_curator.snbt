@@ -1,0 +1,55 @@
+{
+	id: "60C1FAA4D9DCAB63"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 24
+			id: "3B714BB02CF3A9A5"
+			item: {
+				count: 1
+				id: "botania:livingrock"
+			}
+		}
+		{
+			count: 24
+			id: "28F3F202AA8A2D56"
+			item: {
+				count: 1
+				id: "occultism:otherstone"
+			}
+		}
+		{
+			count: 8
+			id: "135D637984946B8F"
+			item: {
+				count: 1
+				id: "theurgy:sal_ammoniac_crystal"
+			}
+		}
+		{
+			count: 12
+			id: "4EA6A449647FEDEE"
+			item: {
+				count: 1
+				id: "actuallyadditions:black_quartz"
+			}
+		}
+		{
+			count: 8
+			id: "44FC30FE0B907816"
+			item: {
+				count: 1
+				id: "forbidden_arcanus:arcane_crystal"
+			}
+		}
+		{
+			count: 2
+			id: "111BAF99DDEA07F9"
+			item: {
+				count: 1
+				id: "oritech:fluxite"
+			}
+		}
+	]
+}

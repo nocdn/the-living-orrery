@@ -1,0 +1,13 @@
+name = "ItemZoomer 2.4.0-1.21.1"
+filename = "itemzoomer-neoforge-2.4.0-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/OgBgQ2NP/versions/IdfDnTaM/itemzoomer-neoforge-2.4.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "b91348b28dc5bc71eb467791ddeef812944baf3d0499d4367e73fa52d449d885523aa73a124343f299c40cd269fd74d380e2b69a804047ffe4f0ae479c916a5d"
+
+[update]
+[update.modrinth]
+mod-id = "OgBgQ2NP"
+version = "IdfDnTaM"

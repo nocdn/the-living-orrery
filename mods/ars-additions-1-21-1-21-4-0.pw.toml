@@ -1,0 +1,8 @@
+name = "ars_additions-1.21.1-21.4.0"
+filename = "ars_additions-1.21.1-21.4.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10258/461/ars_additions-1.21.1-21.4.0.jar"
+hash-format = "sha512"
+hash = "bd2ba426237cfdbb04f16c72a63677765c85e1c1414415f62a07a407f3947e8fa3238ad75e79747d60da7cc473323a46aef38cd6d15c7047ce8ce736e2a8c4ee"

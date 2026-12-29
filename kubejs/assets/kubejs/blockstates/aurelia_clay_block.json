@@ -1,0 +1,15 @@
+{
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "empty": "kubejs:block/ctm/aurelia_clay_block/empty",
+    "vertical": "kubejs:block/ctm/aurelia_clay_block/vertical",
+    "horizontal": "kubejs:block/ctm/aurelia_clay_block/horizontal",
+    "center": "kubejs:block/ctm/aurelia_clay_block/center",
+    "particle": "kubejs:block/aurelia_clay_block"
+  },
+  "variants": {
+    "": {
+      "model": "kubejs:block/aurelia_clay_block"
+    }
+  }
+}

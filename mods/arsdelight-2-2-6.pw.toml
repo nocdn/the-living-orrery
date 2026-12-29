@@ -1,0 +1,8 @@
+name = "arsdelight-2.2.6"
+filename = "arsdelight-2.2.6.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10158/9/arsdelight-2.2.6.jar"
+hash-format = "sha512"
+hash = "ff3c5f0e53af2affa294f8eb628c21bd4f4be5437c44999ac990ff62a57de891390e9e66a2fd1cebf600efa6013bd2e8b32896a5e615382f7ab8dd1f1e99001a"

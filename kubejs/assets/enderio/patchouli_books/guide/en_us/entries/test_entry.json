@@ -1,0 +1,9 @@
+{
+  "name":"The capacitor trail","icon":"enderio:guardian_diode","category":"enderio:test_category",
+  "pages":[
+    {"type":"patchouli:text","title":"One small fire","text":"Light exposed bedrock with flint and steel. Let the fire expire, then gather the Grains of Infinity.$(br2)Look up the Void Chassis in EMI. Bring Ferricore, a Void Crystal and a Living Brass Frame. Fit a Basic Capacitor in the Alloy Smelter before checking the power cable."},
+    {"type":"patchouli:text","title":"Two shortcuts","text":"Try Manasteel, Redstone and Glowstone in the Alloy Smelter for two Energetic Alloy Ingots.$(br2)Infused Iron is a useful guest in the Dark Steel recipe. Press Dark Steel, Manasteel and Restonia in a PneumaticCraft chamber. The resulting plates return throughout your workshop."},
+    {"type":"patchouli:text","title":"Four circuits","text":"Fit the Slice ’n’ Splice with its tools. Check the Guardian Diode recipe and save one diode for the Dissolution Chamber.$(br2)Follow the four-circuit recipe with Pink Slime. Still building the farm? The smaller Latex recipe makes two."},
+    {"type":"patchouli:text","title":"Souls by post","text":"Bring a monster in a Soul Vial to the Soul Binder with a Forbidden and Arcanus Soul and two levels. Take two Enchanted Souls to the Forge.$(br2)After an Otherside expedition, try Soul Dust in the same machine. The laser network uses its own kind of soul."}
+  ]
+}

@@ -1,0 +1,8 @@
+name = "GeOre_Nouveau-1.21.1-0.5.9"
+filename = "GeOre_Nouveau-1.21.1-0.5.9.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7966/736/GeOre_Nouveau-1.21.1-0.5.9.jar"
+hash-format = "sha512"
+hash = "41862538539562484c2b444ac8e59ec4f54648f25ab31987e079aba7bcb4e1e0dcda2240d05686b53032475ecb328d52895bc93a6eeef466e437eea9e375b1aa"

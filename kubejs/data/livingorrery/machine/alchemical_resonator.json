@@ -1,0 +1,226 @@
+{
+  "name": {
+    "text": {
+      "translate": "livingorrery.machine.alchemical_resonator"
+    }
+  },
+  "appearance": {
+    "custommachinery:block": "livingorrery:block/alchemical_resonator",
+    "custommachinery:hardness": 3.5,
+    "custommachinery:resistance": 15.0,
+    "custommachinery:keep_inventory": true,
+    "custommachinery:light": 7,
+    "running": {
+      "custommachinery:ambient_sound": {
+        "sound": "minecraft:block.beacon.ambient",
+        "volume": 0.25,
+        "pitch": 0.9
+      },
+      "custommachinery:block": "livingorrery:block/alchemical_resonator_active",
+      "custommachinery:light": 14
+    },
+    "errored": {
+      "custommachinery:block": "livingorrery:block/alchemical_resonator_errored",
+      "custommachinery:light": 4
+    }
+  },
+  "components": [
+    {
+      "type": "custommachinery:energy",
+      "capacity": 250000,
+      "maxInput": 25000,
+      "maxOutput": 0
+    },
+    {
+      "type": "custommachinery:source",
+      "capacity": 20000,
+      "maxInput": 5000,
+      "maxOutput": 0
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "fluid_input",
+      "mode": "input",
+      "capacity": 8000
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input_1",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input_2",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input_3",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input_4",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output_1",
+      "mode": "output"
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 196,
+      "height": 182
+    },
+    {
+      "type": "custommachinery:text",
+      "text": "Alchemical Resonator",
+      "x": 54,
+      "y": 6
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 10,
+      "y": 24,
+      "width": 16,
+      "height": 54
+    },
+    {
+      "type": "custommachinery:source",
+      "x": 30,
+      "y": 24,
+      "width": 16,
+      "height": 54
+    },
+    {
+      "type": "custommachinery:dump",
+      "x": 50,
+      "y": 15,
+      "width": 16,
+      "height": 8,
+      "tanks": ["fluid_input"]
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "fluid_input",
+      "x": 50,
+      "y": 24,
+      "width": 16,
+      "height": 54
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input_1",
+      "x": 80,
+      "y": 24
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input_2",
+      "x": 102,
+      "y": 24
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input_3",
+      "x": 80,
+      "y": 46
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input_4",
+      "x": 102,
+      "y": 46
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 128,
+      "y": 36,
+      "direction": "right"
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output_1",
+      "x": 160,
+      "y": 35
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 163,
+      "y": 62
+    },
+    {
+      "type": "custommachinery:config",
+      "x": 142,
+      "y": 62
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "x": 17,
+      "y": 95
+    }
+  ],
+  "jei": [
+    {
+      "type": "custommachinery:energy",
+      "x": 6,
+      "y": 14,
+      "width": 16,
+      "height": 54
+    },
+    {
+      "type": "custommachinery:source",
+      "x": 26,
+      "y": 14,
+      "width": 16,
+      "height": 54
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "fluid_input",
+      "x": 46,
+      "y": 14,
+      "width": 16,
+      "height": 54
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input_1",
+      "x": 76,
+      "y": 16
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input_2",
+      "x": 98,
+      "y": 16
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input_3",
+      "x": 76,
+      "y": 38
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input_4",
+      "x": 98,
+      "y": 38
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 124,
+      "y": 28,
+      "direction": "right"
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output_1",
+      "x": 156,
+      "y": 27
+    }
+  ]
+}

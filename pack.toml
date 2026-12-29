@@ -1,0 +1,13 @@
+name = "The Living Orrery"
+author = "Bartosz Bak (nocdn)"
+version = "3.7.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "301be755887b2349d28ee38e4d7bdefc184aade3bb539b00850a8997f6eec119"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

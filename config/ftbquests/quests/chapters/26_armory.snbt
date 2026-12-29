@@ -1,0 +1,803 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "26_armory"
+	group: "39DF5601AB5A7190"
+	icon: {
+		id: "botania:terra_sword"
+	}
+	id: "78D8FAA3CF1D8C03"
+	images: [ ]
+	order_index: 4
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:smithing_table"
+			}
+			id: "2321624E75857379"
+			rewards: [
+				{
+					count: 8
+					id: "114D2A061EFEB6CC"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "319BA3858E47AFE2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.45d
+			tasks: [{
+				id: "1497E5DE61D4D9FA"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "botania:manasteel_chestplate"
+			}
+			id: "1563A5E2EB9C8B0A"
+			optional: true
+			rewards: [
+				{
+					id: "46C685AA18D9AF72"
+					item: {
+						count: 1
+						id: "botania:mana_tablet"
+					}
+					type: "item"
+				}
+				{
+					id: "347E921C58F21241"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "3E53C5812DCDE661"
+					item: { count: 1, id: "botania:manasteel_chestplate" }
+					type: "item"
+				}
+				{
+					id: "71AF5E7C6643206E"
+					item: { count: 1, id: "botania:manasteel_sword" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "naturesaura:infused_iron_chest"
+			}
+			id: "2BF57BDF35D8CA36"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6CCBB05BBEF41FA4"
+					item: {
+						count: 1
+						id: "naturesaura:infused_iron"
+					}
+					type: "item"
+				}
+				{
+					id: "1B5334A8C9184A12"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "3A237EE9100174D2"
+					item: { count: 1, id: "naturesaura:infused_iron_chest" }
+					type: "item"
+				}
+				{
+					id: "19C103DF46EF7AF6"
+					item: { count: 1, id: "naturesaura:infused_iron_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -0.8d
+		}
+		{
+			icon: {
+				id: "justdirethings:ferricore_pickaxe"
+			}
+			id: "307685D35BA3DC29"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "427A7451A5B80924"
+					item: {
+						count: 1
+						id: "justdirethings:ferricore_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "52700B8EEFFC5AC4"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "5615ABFBCDBEF7B0"
+					item: { count: 1, id: "justdirethings:ferricore_chestplate" }
+					type: "item"
+				}
+				{
+					id: "1EA02ED7D004EB03"
+					item: { count: 1, id: "justdirethings:ferricore_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.8d
+		}
+		{
+			icon: {
+				id: "ars_nouveau:apprentice_spell_book"
+			}
+			id: "59A4A883BD2D0D34"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "115F3A9EF431B45F"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "3988CA3EFD942DB9"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "133373140A1315CC"
+					item: { count: 1, id: "ars_nouveau:sorcerer_robes" }
+					type: "item"
+				}
+				{
+					id: "6B535C6EC7583BB8"
+					item: { count: 1, id: "ars_nouveau:apprentice_spell_book" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "botania:elementium_chestplate"
+			}
+			id: "10D8FCB08E2713BE"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5D9CE76F8E1D7CE2"
+					item: {
+						count: 1
+						id: "botania:elementium_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "75E86524BEF8B5F7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "3D5FCE21EC68EB3E"
+					item: { count: 1, id: "botania:elementium_chestplate" }
+					type: "item"
+				}
+				{
+					id: "6C6C4A9F1F4842A6"
+					item: { count: 1, id: "botania:elementium_sword" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "naturesaura:sky_chest"
+			}
+			id: "71198086907FF2F5"
+			optional: true
+			rewards: [
+				{
+					id: "7A990EB308CC3D09"
+					table_id: 3595973777067725823L
+					type: "random"
+				}
+				{
+					id: "6D5785CA7EACD53A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "6B0907F8B2ADC253"
+				item: { count: 1, id: "naturesaura:sky_chest" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -0.8d
+		}
+		{
+			icon: {
+				id: "justdirethings:blazegold_chestplate"
+			}
+			id: "7742C9440D4145AF"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2A8A402B4DDA6C57"
+					item: {
+						count: 1
+						id: "justdirethings:blazegold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5F5E1C677DF40792"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "6DA6C124109D619C"
+					item: { count: 1, id: "justdirethings:blazegold_chestplate" }
+					type: "item"
+				}
+				{
+					id: "3853F3FADE63357E"
+					item: { count: 1, id: "enderio:dark_steel_sword" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.8d
+		}
+		{
+			icon: {
+				id: "ars_nouveau:enchanters_sword"
+			}
+			id: "34887B75ADE6F682"
+			optional: true
+			rewards: [
+				{
+					id: "19CCA88D8626CAD8"
+					table_id: 6000363051333854818L
+					type: "choice"
+				}
+				{
+					id: "418C2BB188726C8F"
+					type: "xp"
+					xp: 110
+				}
+			]
+			tasks: [{
+				id: "77394542032C3157"
+				item: { count: 1, id: "pneumaticcraft:pneumatic_chestplate" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "botania:terra_sword"
+			}
+			id: "2127E6F558B5726D"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "173FBEABB77B31AA"
+					item: {
+						count: 1
+						id: "botania:black_lotus"
+					}
+					type: "item"
+				}
+				{
+					id: "26294822FC9F635F"
+					type: "xp"
+					xp: 180
+				}
+			]
+			shape: "diamond"
+			size: 1.15d
+			tasks: [
+				{
+					id: "262792ED0980AAF6"
+					item: { count: 1, id: "botania:terrasteel_chestplate" }
+					type: "item"
+				}
+				{
+					id: "4F5B94002C4997EC"
+					item: { count: 1, id: "botania:terra_sword" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "forbidden_arcanus:draco_arcanus_chestplate"
+			}
+			id: "1DEFCDB8043B84FB"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "4206B3E44AFBD084"
+					item: {
+						count: 1
+						id: "forbidden_arcanus:dragon_scale"
+					}
+					type: "item"
+				}
+				{
+					id: "2459B473679FD806"
+					type: "xp"
+					xp: 180
+				}
+			]
+			shape: "diamond"
+			size: 1.15d
+			tasks: [{
+				id: "475FF5305895A1B1"
+				item: { count: 1, id: "forbidden_arcanus:draco_arcanus_chestplate" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.8d
+		}
+		{
+			icon: {
+				id: "justdirethings:celestigem_paxel"
+			}
+			id: "6DBC4495A99D130F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "28293A7A384A5AD0"
+					item: {
+						count: 1
+						id: "justdirethings:celestigem"
+					}
+					type: "item"
+				}
+				{
+					id: "2173E90A037D90B5"
+					type: "xp"
+					xp: 180
+				}
+			]
+			shape: "diamond"
+			size: 1.15d
+			tasks: [
+				{
+					id: "2EDFC8E4FC50C363"
+					item: { count: 1, id: "justdirethings:celestigem_chestplate" }
+					type: "item"
+				}
+				{
+					id: "5C7B61EE3F3D75C1"
+					item: { count: 1, id: "justdirethings:celestigem_paxel" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.8d
+		}
+		{
+			icon: {
+				id: "oritech:promethium_pickaxe"
+			}
+			id: "5073655762D4C156"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "716EB21047FF5263"
+					item: {
+						count: 1
+						id: "oritech:fluxite"
+					}
+					type: "item"
+				}
+				{
+					id: "2A48D88096144369"
+					type: "xp"
+					xp: 180
+				}
+			]
+			shape: "diamond"
+			size: 1.15d
+			tasks: [
+				{
+					id: "32FDA3CB78561F58"
+					item: { count: 1, id: "oritech:exo_chestplate" }
+					type: "item"
+				}
+				{
+					id: "1744C444D980A50D"
+					item: { count: 1, id: "oritech:promethium_pickaxe" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "deeperdarker:warden_chestplate"
+			}
+			id: "4205ED0716C443E9"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "76E467ABF7860352"
+					item: {
+						count: 1
+						id: "deeperdarker:reinforced_echo_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "213263B654E30CBE"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			size: 1.15d
+			tasks: [
+				{
+					id: "10A4FB3AF399118D"
+					item: { count: 1, id: "deeperdarker:warden_chestplate" }
+					type: "item"
+				}
+				{
+					id: "239500E7CFBBDA99"
+					item: { count: 1, id: "deeperdarker:warden_sword" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.1d
+		}
+		{
+			icon: {
+				id: "botania:gaia_terra_sword"
+			}
+			id: "650B253403AE5C6C"
+			optional: true
+			rewards: [
+				{
+					id: "286384DFD8357AE2"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "181F4A641F0D7A38"
+					type: "xp"
+					xp: 280
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "7BC780F20B355122"
+				item: { count: 1, id: "botania:gaia_terra_sword" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "forbidden_arcanus:tyr_chestplate"
+			}
+			id: "1ECDA7B0C0EBF352"
+			optional: true
+			rewards: [
+				{
+					id: "1DAFE4C487C3CBD0"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "25C917586E114956"
+					type: "xp"
+					xp: 280
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "1A829E2AC1BE4CAE"
+				item: { count: 1, id: "forbidden_arcanus:tyr_chestplate" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -0.8d
+		}
+		{
+			icon: {
+				id: "justdirethings:eclipsealloy_chestplate"
+			}
+			id: "63F31C1708084C52"
+			optional: true
+			rewards: [
+				{
+					id: "7FA1CB4F53E3D2ED"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "6C2079993FE5AFF9"
+					type: "xp"
+					xp: 280
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5C0E9CACDC6E365A"
+					item: { count: 1, id: "justdirethings:eclipsealloy_chestplate" }
+					type: "item"
+				}
+				{
+					id: "7D81C41C7A18F619"
+					item: { count: 1, id: "justdirethings:eclipsealloy_paxel" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 0.8d
+		}
+		{
+			icon: {
+				id: "cataclysm:the_incinerator"
+			}
+			id: "16015354BF33ECE7"
+			optional: true
+			rewards: [
+				{
+					id: "474C8BA1543AC14E"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "4A35DBE181DBD172"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "371D70AEA1F5B99B"
+					item: { count: 1, id: "cataclysm:ignitium_chestplate" }
+					type: "item"
+				}
+				{
+					id: "170EA70BAE457F98"
+					item: { count: 1, id: "cataclysm:the_incinerator" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "cataclysm:soul_render"
+			}
+			id: "6C2A90C1BF47264C"
+			optional: true
+			rewards: [
+				{
+					id: "1FF720A49C9E186D"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "53B0DFA862186844"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "26F92E2579537275"
+				item: { count: 1, id: "cataclysm:cursium_chestplate" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.1d
+		}
+		{
+			icon: {
+				id: "advanced_ae:quantum_chestplate"
+			}
+			id: "53A1AFD1C036BB26"
+			optional: true
+			rewards: [
+				{
+					id: "48849E37A8EE6374"
+					table_id: 6972129284082936675L
+					type: "choice"
+				}
+				{
+					id: "254FF66C27052EC5"
+					type: "xp"
+					xp: 280
+				}
+			]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "2629AEF270FF984B"
+				item: { count: 1, id: "advanced_ae:quantum_chestplate" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 5.7d
+		}
+		{
+			dependencies: ["2321624E75857379"]
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "1B80C72002AD5345"
+			rewards: [
+				{
+					id: "7049C124C038ABD9"
+					item: {
+						count: 1
+						id: "minecraft:smithing_table"
+					}
+					type: "item"
+				}
+				{
+					id: "1A3F171B2DC5161C"
+					type: "xp"
+					xp: 35
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "735CE5C635A55432"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -2.2d
+		}
+		{
+			dependencies: ["2321624E75857379"]
+			icon: {
+				id: "artifacts:feral_claws"
+			}
+			id: "4805193EB96262DE"
+			rewards: [
+				{
+					id: "11E60E602F8D2AD9"
+					table_id: 3595973777067725823L
+					type: "random"
+				}
+				{
+					id: "57C46C645447CC72"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "77DF0DD76B8AF8C0"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 2.2d
+		}
+		{
+			dependencies: ["10D8FCB08E2713BE"]
+			icon: {
+				id: "apothic_enchanting:chestplate_tome"
+			}
+			id: "2B8862A2F0055DE7"
+			rewards: [
+				{
+					id: "5D5D9670BE4AB8B7"
+					item: {
+						count: 1
+						id: "apothic_enchanting:improved_scrap_tome"
+					}
+					type: "item"
+				}
+				{
+					id: "12EDE42B98DBC151"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "530F00DAC408BC8E"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -4.2d
+		}
+		{
+			dependencies: [
+				"650B253403AE5C6C"
+				"16015354BF33ECE7"
+			]
+			icon: {
+				id: "cataclysm:ignitium_chestplate"
+			}
+			id: "6DE3780D7597302A"
+			rewards: [
+				{
+					id: "1577F7F50E974770"
+					table_id: 6972129284082936675L
+					type: "random"
+				}
+				{
+					id: "6467825DBCE35938"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "118822FD4F57ECCB"
+				type: "checkmark"
+			}]
+			x: 11.5d
+			y: 0.0d
+		}
+	]
+}

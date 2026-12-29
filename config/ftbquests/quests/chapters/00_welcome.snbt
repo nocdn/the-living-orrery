@@ -1,0 +1,358 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "00_welcome"
+	group: "39DF5601AB5A7190"
+	icon: {
+		id: "kubejs:seed_of_new_dawn"
+	}
+	id: "3E51365F17EDE8E3"
+	images: [ ]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "kubejs:seed_of_new_dawn"
+			}
+			id: "12B0090C4D385AAD"
+			rewards: [
+				{
+					id: "5771416CAA49FB48"
+					item: {
+						count: 1
+						id: "botania:lexicon"
+					}
+					type: "item"
+				}
+				{
+					id: "5017F8BC97CF306B"
+					item: {
+						count: 1
+						id: "ars_nouveau:worn_notebook"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6CC965C97930783F"
+					item: {
+						count: 1
+						id: "kubejs:astronomers_breakfast"
+					}
+					type: "item"
+				}
+				{
+					id: "41697B6AE52FD794"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			tasks: [{
+				id: "2351B5726D1C0BC5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12B0090C4D385AAD"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "1DAB5BA6C1F8ED66"
+			rewards: [
+				{
+					id: "4390635CFC24A967"
+					item: {
+						count: 1
+						id: "naturescompass:naturescompass"
+					}
+					type: "item"
+				}
+				{
+					id: "20A05F1C308C2FD2"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "628D39AFB23999DC"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["12B0090C4D385AAD"]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "5FD05268DC44FE90"
+			rewards: [
+				{
+					id: "34704038E3684C54"
+					item: {
+						count: 1
+						id: "explorerscompass:explorerscompass"
+					}
+					type: "item"
+				}
+				{
+					id: "216DAC150C3030BC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "34E6D040D02E1A39"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["12B0090C4D385AAD"]
+			icon: {
+				id: "eccentrictome:tome"
+			}
+			id: "142DD1E90EE51051"
+			rewards: [
+				{
+					id: "5CCFF4E87A68004C"
+					item: {
+						count: 1
+						id: "eccentrictome:tome"
+					}
+					type: "item"
+				}
+				{
+					id: "644288B9CC333D25"
+					item: {
+						components: {
+							"patchouli:book": "naturesaura:book"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					type: "item"
+				}
+				{
+					id: "1DEA152A6A4A7CC5"
+					item: {
+						components: {
+							"patchouli:book": "productivemetalworks:guide"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					type: "item"
+				}
+				{
+					id: "3AA1EC51A6303793"
+					item: {
+						components: {
+							"modonomicon:book_id": "theurgy:the_hermetica"
+						}
+						count: 1
+						id: "modonomicon:modonomicon"
+					}
+					type: "item"
+				}
+				{
+					id: "756AD7A5ECE406A9"
+					item: {
+						components: {
+							"patchouli:book": "pneumaticcraft:book"
+						}
+						count: 1
+						id: "patchouli:guide_book"
+					}
+					type: "item"
+				}
+				{
+					id: "22825E55483046B3"
+					item: {
+						count: 1
+						id: "occultism:dictionary_of_spirits"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1B65B7DC66953C45"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["12B0090C4D385AAD"]
+			icon: {
+				id: "kubejs:astronomers_breakfast"
+			}
+			id: "41B263AE4F23E31A"
+			rewards: [
+				{
+					id: "59F0C0EF5EE2732A"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+				{
+					id: "48B2E63939B0077A"
+					table_id: 4490111506114668774L
+					type: "random"
+				}
+				{
+					id: "27BEC89C392B8B1A"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "2911AE1F4F96A173"
+					item: { count: 1, id: "farmersdelight:cooking_pot" }
+					type: "item"
+				}
+				{
+					id: "64912BF4B9A33A40"
+					item: { count: 1, id: "kubejs:astronomers_breakfast" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["12B0090C4D385AAD"]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "5451F38E270FC328"
+			rewards: [
+				{
+					id: "52B202B973AC8DF1"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+				{
+					id: "1C0E6BDA2ED0D7D5"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "13C1B71793CF8B28"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["12B0090C4D385AAD"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "6D9B20D33AF2F972"
+			rewards: [
+				{
+					count: 4
+					id: "4B8CBB0369BE30FC"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "46C054E1CCADC4BC"
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "223496DE2E77D21C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5FD05268DC44FE90"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "131E9F19E43EB79F"
+			rewards: [
+				{
+					count: 2
+					id: "784D17C7B5EFC6F3"
+					item: {
+						count: 1
+						id: "waystones:return_scroll"
+					}
+					type: "item"
+				}
+				{
+					id: "394E4737E0CF07FD"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "58084692DD65916F"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"142DD1E90EE51051"
+				"41B263AE4F23E31A"
+			]
+			icon: {
+				id: "minecraft:campfire"
+			}
+			id: "34DE74501FD51061"
+			rewards: [
+				{
+					count: 8
+					id: "5E388D526B57B7D1"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+				{
+					id: "1DA87BB26C3C0F89"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "4F81AFF8E7D4B593"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.2d
+		}
+	]
+}

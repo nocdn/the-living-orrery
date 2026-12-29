@@ -1,0 +1,8 @@
+name = "cookingforblockheads-neoforge-1.21.1-21.1.26"
+filename = "cookingforblockheads-neoforge-1.21.1-21.1.26.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10031/270/cookingforblockheads-neoforge-1.21.1-21.1.26.jar"
+hash-format = "sha512"
+hash = "34b224991436ce0e400a316992f13d14dc836af91884ada73ab317c719f2290da3372a7119781ecb91d1f3f2a06f1841262a25c1aaab1dc328066bc7740b8e1a"

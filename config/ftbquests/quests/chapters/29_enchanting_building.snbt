@@ -1,0 +1,599 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "29_enchanting_building"
+	group: "16C85671A18E04F3"
+	icon: {
+		id: "apothic_enchanting:ender_library"
+	}
+	id: "7CBEF17CD02D0065"
+	images: [ ]
+	order_index: 6
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "3ACCC2A015875837"
+			rewards: [
+				{
+					count: 12
+					id: "23D5B5FEBBAF4627"
+					item: {
+						count: 1
+						id: "minecraft:book"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "15CE599C6C7970D0"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+				{
+					id: "13B5E7F58AC1919A"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "109FA9825BA4D53E"
+				item: { count: 1, id: "minecraft:enchanting_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3ACCC2A015875837"]
+			icon: {
+				id: "apothic_enchanting:hellshelf"
+			}
+			id: "197C6BDC2F108301"
+			rewards: [
+				{
+					count: 4
+					id: "7E15689AE7977AF1"
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "20A00A49AC8AC9F2"
+					type: "xp"
+					xp: 55
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 4L
+				id: "198A626538BDC789"
+				item: { count: 1, id: "apothic_enchanting:hellshelf" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3ACCC2A015875837"]
+			icon: {
+				id: "apothic_enchanting:crystal_seashelf"
+			}
+			id: "60E967BC27D3C3C8"
+			rewards: [
+				{
+					count: 12
+					id: "1BFFBB3927607A26"
+					item: {
+						count: 1
+						id: "minecraft:prismarine_crystals"
+					}
+					type: "item"
+				}
+				{
+					id: "10FB539F1FCB5421"
+					type: "xp"
+					xp: 65
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 2L
+				id: "1B467BD15DF80CB3"
+				item: { count: 1, id: "apothic_enchanting:crystal_seashelf" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"197C6BDC2F108301"
+				"60E967BC27D3C3C8"
+			]
+			icon: {
+				id: "apothic_enchanting:deepshelf"
+			}
+			id: "45E3A5EC0DAF745F"
+			rewards: [
+				{
+					count: 2
+					id: "3241404608B331FB"
+					item: {
+						count: 1
+						id: "minecraft:echo_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "17FDD6CDA84FCDE5"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 2L
+				id: "10C274E275E13C0E"
+				item: { count: 1, id: "apothic_enchanting:deepshelf" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["45E3A5EC0DAF745F"]
+			icon: {
+				id: "apothic_enchanting:endshelf"
+			}
+			id: "17F76E30321A0C6A"
+			rewards: [
+				{
+					count: 4
+					id: "1144D8D7B439B611"
+					item: {
+						count: 1
+						id: "minecraft:dragon_breath"
+					}
+					type: "item"
+				}
+				{
+					id: "2DC8541C8D580BDD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				count: 2L
+				id: "13CDA98E8A79AEBB"
+				item: { count: 1, id: "apothic_enchanting:endshelf" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["60E967BC27D3C3C8"]
+			icon: {
+				id: "apothic_enchanting:improved_scrap_tome"
+			}
+			id: "65146971A4A7A958"
+			rewards: [
+				{
+					id: "4C7AA2F9152232ED"
+					item: {
+						count: 1
+						id: "apothic_enchanting:extraction_tome"
+					}
+					type: "item"
+				}
+				{
+					id: "5E58333D5565A50A"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5250E3FA4151B572"
+					item: { count: 1, id: "apothic_enchanting:improved_scrap_tome" }
+					type: "item"
+				}
+				{
+					id: "778251FE5BA7319A"
+					item: { count: 1, id: "apothic_enchanting:filtering_shelf" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"17F76E30321A0C6A"
+				"65146971A4A7A958"
+			]
+			icon: {
+				id: "apothic_enchanting:ender_library"
+			}
+			id: "1853B545B09264BC"
+			rewards: [
+				{
+					count: 32
+					id: "640CEF959BD7FD04"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "2917931CA585A50E"
+					type: "xp"
+					xp: 110
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "23575597D611DD18"
+				item: { count: 1, id: "apothic_enchanting:ender_library" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "chipped:mason_table"
+			}
+			id: "56419520ED9A2149"
+			rewards: [
+				{
+					id: "1361F94A8FA8D9CB"
+					item: {
+						count: 1
+						id: "chipped:tinkering_table"
+					}
+					type: "item"
+				}
+				{
+					id: "561ABECF39EAE138"
+					item: {
+						count: 1
+						id: "chipped:loom_table"
+					}
+					type: "item"
+				}
+				{
+					id: "6242BE8883B9D6C5"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "2D3D396BFC4F5B20"
+					item: { count: 1, id: "chipped:mason_table" }
+					type: "item"
+				}
+				{
+					id: "764470C63F6EF5E9"
+					item: { count: 1, id: "chipped:carpenters_table" }
+					type: "item"
+				}
+				{
+					id: "1827FB950BD63210"
+					item: { count: 1, id: "chipped:alchemy_bench" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["56419520ED9A2149"]
+			icon: {
+				id: "buildinggadgets2:gadget_building"
+			}
+			id: "1AAEE7E3FEEFD1EE"
+			rewards: [
+				{
+					count: 64
+					id: "55F5A645C0948847"
+					item: {
+						count: 1
+						id: "minecraft:stone_bricks"
+					}
+					type: "item"
+				}
+				{
+					id: "229F2E66612BD6E7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "1DF61FC645ADF2C9"
+				item: { count: 1, id: "buildinggadgets2:gadget_building" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1AAEE7E3FEEFD1EE"]
+			icon: {
+				id: "buildinggadgets2:gadget_exchanging"
+			}
+			id: "32EE3DAEFE1F1EB1"
+			rewards: [
+				{
+					id: "74EC1633736508DF"
+					item: {
+						count: 1
+						id: "buildinggadgets2:template_manager"
+					}
+					type: "item"
+				}
+				{
+					id: "22BD94CEE8845C8C"
+					type: "xp"
+					xp: 55
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "1E472976E5D91D96"
+				item: { count: 1, id: "buildinggadgets2:gadget_exchanging" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["32EE3DAEFE1F1EB1"]
+			icon: {
+				id: "buildinggadgets2:gadget_copy_paste"
+			}
+			id: "299627D098614F2F"
+			rewards: [
+				{
+					count: 4
+					id: "5CE3D7A518E85217"
+					item: {
+						count: 1
+						id: "buildinggadgets2:template"
+					}
+					type: "item"
+				}
+				{
+					id: "3635C9FF957BEC98"
+					type: "xp"
+					xp: 65
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "4C491FB069052AC4"
+					item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }
+					type: "item"
+				}
+				{
+					id: "1D9404B163A057CB"
+					item: { count: 1, id: "buildinggadgets2:gadget_destruction" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["56419520ED9A2149"]
+			icon: {
+				id: "supplementaries:globe"
+			}
+			id: "150B6CD967B75B26"
+			rewards: [
+				{
+					count: 2
+					id: "51EE83BE63BF0C1D"
+					item: {
+						count: 1
+						id: "supplementaries:faucet"
+					}
+					type: "item"
+				}
+				{
+					id: "1869FDF9485DFB8D"
+					item: {
+						count: 1
+						id: "supplementaries:notice_board"
+					}
+					type: "item"
+				}
+				{
+					id: "765440E2A6F98EEF"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "7504B6BD619E8996"
+					item: { count: 1, id: "supplementaries:globe" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6E838CB1CE53E1B7"
+					item: { count: 1, id: "supplementaries:jar" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "626B68F6056207CE"
+					item: { count: 1, id: "supplementaries:pedestal" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["150B6CD967B75B26"]
+			icon: {
+				id: "supplementaries:turn_table"
+			}
+			id: "298D1CAAFF8FD29A"
+			rewards: [
+				{
+					id: "2E4557550BF70E09"
+					item: {
+						count: 1
+						id: "supplementaries:wrench"
+					}
+					type: "item"
+				}
+				{
+					id: "57DAEF4DBFED6B53"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			tasks: [
+				{
+					id: "3CB93ECEF623C245"
+					item: { count: 1, id: "supplementaries:bellows" }
+					type: "item"
+				}
+				{
+					id: "71E318BAAF6FCE07"
+					item: { count: 1, id: "supplementaries:turn_table" }
+					type: "item"
+				}
+				{
+					id: "424D59F92B7A222D"
+					item: { count: 1, id: "supplementaries:hourglass" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "compactmachines:personal_shrinking_device"
+			}
+			id: "20CAEC9065BFC159"
+			rewards: [
+				{
+					count: 16
+					id: "685CCDB155F07C3F"
+					item: {
+						count: 1
+						id: "compactmachines:wall"
+					}
+					type: "item"
+				}
+				{
+					id: "1E7BF99895430895"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "7048B96C8F0D1F4E"
+					item: { count: 1, id: "compactmachines:personal_shrinking_device" }
+					type: "item"
+				}
+				{
+					id: "4E47A92FC203EFE6"
+					item: { count: 1, id: "compactmachines:new_machine" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.2d
+		}
+		{
+			dependencies: ["20CAEC9065BFC159"]
+			icon: {
+				id: "fluxnetworks:flux_point"
+			}
+			id: "36CDE509BC8D0434"
+			rewards: [
+				{
+					id: "7D23CD7D699BD9E4"
+					item: {
+						count: 1
+						id: "enderstorage:ender_chest"
+					}
+					type: "item"
+				}
+				{
+					id: "184FD75D8272EB46"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "55A13AAE4FCE13FF"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 1.2d
+		}
+		{
+			dependencies: [
+				"1853B545B09264BC"
+				"299627D098614F2F"
+				"36CDE509BC8D0434"
+			]
+			icon: {
+				id: "supplementaries:globe_sepia"
+			}
+			id: "269B2DE08CCC73C6"
+			rewards: [
+				{
+					id: "21648B9F6B0B4271"
+					table_id: 6972129284082936675L
+					type: "random"
+				}
+				{
+					id: "4CA7248CA0AA7698"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "5F68BCC4725FFE1F"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: -1.2d
+		}
+	]
+}

@@ -1,0 +1,21 @@
+# Never commit third-party mod JARs, resourcepack/shaderpack ZIPs, exports, saves, logs, or secrets
+*.jar
+*.zip
+*.mrpack
+saves/
+logs/
+crash-reports/
+local/
+.mixin.out/
+dynamic-data-pack-cache/
+playtest/
+.DS_Store
+._*
+*.bak
+*.log
+accounts.json
+usercache.json
+servers.dat
+config/mcpfabric.config.json
+kubejs/server_scripts/99_playtest_helper.js
+kubejs/server_scripts/99_tmp_*.js

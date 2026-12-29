@@ -1,0 +1,8 @@
+name = "sophisticatedstorage-1.21.1-1.6.28.2278"
+filename = "sophisticatedstorage-1.21.1-1.6.28.2278.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10220/528/sophisticatedstorage-1.21.1-1.6.28.2278.jar"
+hash-format = "sha512"
+hash = "d43f0bb2823ec35bdf89f38d8f1058a5c42e476ce401e6bd071f3d6f770369a0b774cac047cd20c11743d83908fc00faa8334c8186a8915b37c26b97f119029f"

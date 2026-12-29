@@ -1,0 +1,8 @@
+name = "AE2NetworkAnalyzer-1.21-2.1.6-neoforge"
+filename = "AE2NetworkAnalyzer-1.21-2.1.6-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9845/453/AE2NetworkAnalyzer-1.21-2.1.6-neoforge.jar"
+hash-format = "sha512"
+hash = "17b80b3c3e9a468b78157b1af043fe55281b1eb69fcc244faaa8201214ea2917ad297fedf9f459e401a7a2b2c124997afc2da55778fa540e48327eba775ae4fa"

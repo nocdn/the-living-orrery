@@ -1,0 +1,777 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "15_oritech"
+	group: "3A29DAC0B835EF23"
+	icon: {
+		id: "oritech:accelerator_controller"
+	}
+	id: "2BC0B5BF09034339"
+	images: [ ]
+	order_index: 6
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "oritech:foundry_block"
+			}
+			id: "4EC73D3102FE65BA"
+			rewards: [
+				{
+					count: 4
+					id: "2529EEA19F55389C"
+					item: {
+						count: 1
+						id: "oritech:machine_core_2"
+					}
+					type: "item"
+				}
+				{
+					id: "25C2E36CF2BDC9A4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "5E8B6C111BA633B3"
+					item: { count: 1, id: "oritech:pulverizer_block" }
+					type: "item"
+				}
+				{
+					id: "3E2438496019D61A"
+					item: { count: 1, id: "oritech:foundry_block" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "25CB44D12D4C4A5C"
+					item: { count: 1, id: "oritech:steel_ingot" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4EC73D3102FE65BA"]
+			icon: {
+				id: "oritech:assembler_block"
+			}
+			id: "4414A421C74626E5"
+			rewards: [
+				{
+					count: 4
+					id: "23216A72B4CF6A37"
+					item: {
+						count: 1
+						id: "oritech:motor"
+					}
+					type: "item"
+				}
+				{
+					id: "4993F2363F7D645F"
+					type: "xp"
+					xp: 130
+				}
+			]
+			tasks: [
+				{
+					id: "4992FEB52FF12457"
+					item: { count: 1, id: "oritech:assembler_block" }
+					type: "item"
+				}
+				{
+					id: "584BDCCD8F1E5397"
+					item: { count: 1, id: "oritech:centrifuge_block" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "19C2F08F9AC2095B"
+					item: { count: 1, id: "oritech:processing_unit" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4414A421C74626E5"]
+			icon: {
+				id: "oritech:atomic_forge_block"
+			}
+			id: "36F9AC5090E0DF88"
+			rewards: [
+				{
+					count: 8
+					id: "283C0C81D70F3F58"
+					item: {
+						count: 1
+						id: "oritech:enderic_compound"
+					}
+					type: "item"
+				}
+				{
+					id: "36385EF23AA8FE49"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					id: "590FAC172FF74F3E"
+					item: { count: 1, id: "oritech:laser_arm_block" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6245D54183AA3989"
+					item: { count: 1, id: "oritech:fluxite" }
+					type: "item"
+				}
+				{
+					id: "2FE9BC5D856E2BFB"
+					item: { count: 1, id: "oritech:atomic_forge_block" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["36F9AC5090E0DF88"]
+			icon: {
+				id: "oritech:accelerator_controller"
+			}
+			id: "7C0D31D60978188F"
+			rewards: [
+				{
+					count: 2
+					id: "2FD0B7B673BA9356"
+					item: {
+						count: 1
+						id: "oritech:accelerator_sensor"
+					}
+					type: "item"
+				}
+				{
+					count: 11
+					id: "205DA1ED30BEE1A7"
+					item: {
+						count: 1
+						id: "oritech:accelerator_ring"
+					}
+					type: "item"
+				}
+				{
+					id: "27B6B298CBC2733F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "5E58F78131BD1271"
+					item: { count: 1, id: "oritech:accelerator_controller" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3B373C6F936BA299"
+					item: { count: 1, id: "oritech:accelerator_ring" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "12D70C4248472054"
+					item: { count: 1, id: "oritech:accelerator_motor" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C0D31D60978188F"]
+			icon: {
+				id: "kubejs:quantum_ring"
+			}
+			id: "10F86CB3BE2FE354"
+			rewards: [
+				{
+					count: 2
+					id: "2BD9EC8DCEF83528"
+					item: {
+						count: 1
+						id: "oritech:fluxite_block"
+					}
+					type: "item"
+				}
+				{
+					id: "3240E766D6745CBE"
+					type: "xp"
+					xp: 320
+				}
+			]
+			shape: "octagon"
+			size: 1.4d
+			tasks: [
+				{
+					id: "10E92AFF240E22F3"
+					item: { count: 1, id: "kubejs:quantum_imprint" }
+					type: "item"
+				}
+				{
+					id: "52A256F034B50B18"
+					item: { count: 1, id: "kubejs:quantum_ring" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4EC73D3102FE65BA"]
+			icon: {
+				id: "oritech:machine_speed_addon"
+			}
+			id: "50D5A1A0CAD7B516"
+			optional: true
+			rewards: [
+				{
+					id: "2E217D6F797CBAF1"
+					item: {
+						count: 1
+						id: "oritech:machine_efficiency_addon"
+					}
+					type: "item"
+				}
+				{
+					id: "4F29E513036650DB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "300BA481AC59B259"
+				item: { count: 1, id: "oritech:machine_speed_addon" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4414A421C74626E5"]
+			icon: {
+				id: "oritech:deep_drill_block"
+			}
+			id: "1DF6FEBE79DAAD02"
+			optional: true
+			rewards: [
+				{
+					id: "707E798192E42AAE"
+					item: {
+						count: 1
+						id: "oritech:drone_port_block"
+					}
+					type: "item"
+				}
+				{
+					id: "6B0B403F8DCBDDD7"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "512B92EFA4D64E20"
+				item: { count: 1, id: "oritech:deep_drill_block" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.2d
+		}
+		{
+			dependencies: ["7C0D31D60978188F"]
+			icon: {
+				id: "oritech:magnetic_coil"
+			}
+			id: "468E31F7B6FFD532"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "25DCA9C1A1F72D2D"
+					item: {
+						count: 1
+						id: "oritech:accelerator_ring"
+					}
+					type: "item"
+				}
+				{
+					id: "2223EB88B10A4586"
+					type: "xp"
+					xp: 140
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "2698BF5A8951D870"
+				item: { count: 1, id: "oritech:magnetic_coil" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7C0D31D60978188F"]
+			icon: {
+				id: "compactmachines:personal_shrinking_device"
+			}
+			id: "387F179EC9D165A6"
+			optional: true
+			rewards: [
+				{
+					id: "652EA923824A862D"
+					table_id: 4477938587295185282L
+					type: "choice"
+				}
+				{
+					id: "1CF2EA036F8AB457"
+					type: "xp"
+					xp: 140
+				}
+			]
+			tasks: [{
+				id: "3F9A368734481712"
+				item: { count: 1, id: "compactmachines:personal_shrinking_device" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "oritech:machine_core_2"
+			}
+			id: "12B178DAF5591DB7"
+			rewards: [
+				{
+					count: 4
+					id: "74906D87EC0B7952"
+					item: {
+						count: 1
+						id: "oritech:machine_core_2"
+					}
+					type: "item"
+				}
+				{
+					id: "41FD242131328F80"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6523735D29772036"
+					item: { count: 1, id: "oritech:machine_core_2" }
+					type: "item"
+				}
+				{
+					id: "756F0079AEF2E5AA"
+					item: { count: 1, id: "oritech:pulverizer_block" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4EC73D3102FE65BA"]
+			icon: {
+				id: "oritech:foundry_block"
+			}
+			id: "3AE875E3CC492F4E"
+			rewards: [
+				{
+					count: 8
+					id: "12679481C1EC3BC1"
+					item: {
+						count: 1
+						id: "oritech:biosteel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "20A47895E7B34367"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [
+				{
+					id: "4242D80359D177E6"
+					item: { count: 1, id: "oritech:foundry_block" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4C3FDE8F024C1AD2"
+					item: { count: 1, id: "oritech:biosteel_ingot" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4EC73D3102FE65BA"]
+			icon: {
+				id: "oritech:assembler_block"
+			}
+			id: "2D0225F28BE64D2C"
+			rewards: [
+				{
+					id: "6E537878E9E222CC"
+					item: {
+						count: 1
+						id: "oritech:machine_efficiency_addon"
+					}
+					type: "item"
+				}
+				{
+					id: "16D2BC8C39087A52"
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [
+				{
+					id: "11719BAEF0210141"
+					item: { count: 1, id: "oritech:assembler_block" }
+					type: "item"
+				}
+				{
+					id: "4858416A05729D5D"
+					item: { count: 1, id: "oritech:machine_speed_addon" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4414A421C74626E5"]
+			icon: {
+				id: "oritech:centrifuge_block"
+			}
+			id: "21AD80AE7C7F9694"
+			rewards: [
+				{
+					id: "4FCB6A6D882D1CE0"
+					item: {
+						count: 1
+						id: "oritech:machine_capacitor_addon"
+					}
+					type: "item"
+				}
+				{
+					id: "612658E3C104D9AA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "47EFA90231AF81E5"
+					item: { count: 1, id: "oritech:centrifuge_block" }
+					type: "item"
+				}
+				{
+					id: "2A05B16FF336EF52"
+					item: { count: 1, id: "oritech:machine_fluid_addon" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["36F9AC5090E0DF88"]
+			icon: {
+				id: "oritech:atomic_forge_block"
+			}
+			id: "73A9B0F7839C5656"
+			rewards: [
+				{
+					count: 4
+					id: "732970197BFE9D2E"
+					item: {
+						count: 1
+						id: "oritech:fluxite"
+					}
+					type: "item"
+				}
+				{
+					id: "12564BFF9C891BA3"
+					type: "xp"
+					xp: 55
+				}
+			]
+			tasks: [
+				{
+					id: "1BE56A88DEF898BA"
+					item: { count: 1, id: "oritech:laser_arm_block" }
+					type: "item"
+				}
+				{
+					id: "2E396FFAB41D2552"
+					item: { count: 1, id: "oritech:atomic_forge_block" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["36F9AC5090E0DF88"]
+			icon: {
+				id: "oritech:accelerator_motor"
+			}
+			id: "780595B1EBF461F7"
+			rewards: [
+				{
+					id: "1661152F74FFD839"
+					item: {
+						count: 1
+						id: "oritech:accelerator_sensor"
+					}
+					type: "item"
+				}
+				{
+					id: "1A2228DCF68F4086"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "21A124D591F4B624"
+					item: { count: 1, id: "oritech:accelerator_motor" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "26F0997E4A58B996"
+					item: { count: 1, id: "oritech:accelerator_controller" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["36F9AC5090E0DF88"]
+			icon: {
+				id: "oritech:reactor_controller"
+			}
+			id: "1C985F25BD7F5BA2"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "4631DEF35F5FD4E8"
+					item: {
+						count: 1
+						id: "oritech:reactor_wall"
+					}
+					type: "item"
+				}
+				{
+					id: "1C128009BDDD4BB4"
+					type: "xp"
+					xp: 65
+				}
+			]
+			tasks: [
+				{
+					id: "211D3CD8D36687D2"
+					item: { count: 1, id: "oritech:reactor_controller" }
+					type: "item"
+				}
+				{
+					id: "2C0DF1761759944C"
+					item: { count: 1, id: "oritech:reactor_rod" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["12B178DAF5591DB7"]
+			icon: {
+				id: "oritech:fragment_forge_block"
+			}
+			id: "5F6576B367252CF6"
+			rewards: [
+				{
+					count: 8
+					id: "19C0E06B852CBD57"
+					item: {
+						count: 1
+						id: "oritech:raw_nickel"
+					}
+					type: "item"
+				}
+				{
+					id: "1CCD5329F82B8A00"
+					type: "xp"
+					xp: 65
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3FD40706904746D5"
+					item: { count: 1, id: "oritech:pulverizer_block" }
+					type: "item"
+				}
+				{
+					id: "3B8061B0C8CC4BF5"
+					item: { count: 1, id: "oritech:fragment_forge_block" }
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["50D5A1A0CAD7B516"]
+			icon: {
+				id: "oritech:machine_extender"
+			}
+			id: "24D5420B978B5DCD"
+			rewards: [
+				{
+					count: 2
+					id: "7E9A7384C65ECF7C"
+					item: {
+						count: 1
+						id: "oritech:machine_speed_addon"
+					}
+					type: "item"
+				}
+				{
+					id: "204A83D17626F5D3"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				count: 2L
+				id: "1B667DE7985617AB"
+				item: { count: 1, id: "oritech:machine_extender" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1DF6FEBE79DAAD02"]
+			icon: {
+				id: "oritech:drone_port_block"
+			}
+			id: "14003F2A65A30C93"
+			rewards: [
+				{
+					id: "443F31AA16F360CF"
+					item: {
+						count: 1
+						id: "oritech:target_designator"
+					}
+					type: "item"
+				}
+				{
+					id: "27AEA633BC089745"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				count: 2L
+				id: "577A4E464294B072"
+				item: { count: 1, id: "oritech:drone_port_block" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.8d
+		}
+		{
+			dependencies: ["73A9B0F7839C5656"]
+			icon: {
+				id: "oritech:particle_collector_block"
+			}
+			id: "4DA22C1813F9DDEF"
+			rewards: [
+				{
+					count: 4
+					id: "1F89A2AFF90DC51D"
+					item: {
+						count: 1
+						id: "oritech:fluxite"
+					}
+					type: "item"
+				}
+				{
+					id: "70726B7BD08C8EFC"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "14EC2F19C5B24F99"
+				item: { count: 1, id: "oritech:particle_collector_block" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["10F86CB3BE2FE354"]
+			icon: {
+				id: "oritech:black_hole_block"
+			}
+			id: "1E3F07DD5E449679"
+			rewards: [
+				{
+					id: "162437D3FA7E0FE2"
+					table_id: 6972129284082936675L
+					type: "random"
+				}
+				{
+					id: "43A8D28C10A31029"
+					type: "xp"
+					xp: 110
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "67C77C8CCBFDD14E"
+				item: { count: 1, id: "oritech:black_hole_block" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+	]
+}

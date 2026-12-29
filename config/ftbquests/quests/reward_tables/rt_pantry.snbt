@@ -1,0 +1,57 @@
+{
+	id: "3E5014A00BDBE8E6"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 2
+			id: "46F07BEA2D6289CB"
+			item: {
+				count: 1
+				id: "kubejs:astronomers_breakfast"
+			}
+			weight: 1.2f
+		}
+		{
+			count: 2
+			id: "1F1C073C6DF6780C"
+			item: {
+				count: 1
+				id: "farmersdelight:roast_chicken"
+			}
+		}
+		{
+			count: 2
+			id: "37DB4CA7C0D1B566"
+			item: {
+				count: 1
+				id: "farmersdelight:shepherds_pie"
+			}
+		}
+		{
+			count: 3
+			id: "17FA1545CAC01AFB"
+			item: {
+				count: 1
+				id: "farmersdelight:apple_pie"
+			}
+		}
+		{
+			count: 3
+			id: "768FCF3DE59B9784"
+			item: {
+				count: 1
+				id: "farmersdelight:sweet_berry_cheesecake"
+			}
+		}
+		{
+			count: 8
+			id: "10AB8C4FC7E31F12"
+			item: {
+				count: 1
+				id: "farmersdelight:rich_soil"
+			}
+			weight: 0.9f
+		}
+	]
+}

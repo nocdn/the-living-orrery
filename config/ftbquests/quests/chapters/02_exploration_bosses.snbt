@@ -1,0 +1,625 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "02_exploration_bosses"
+	group: "39DF5601AB5A7190"
+	icon: {
+		id: "cataclysm:flame_eye"
+	}
+	id: "2174E043DEC09CF1"
+	images: [ ]
+	order_index: 3
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "waystones:waystone"
+			}
+			id: "51635474D4216127"
+			rewards: [
+				{
+					id: "391B1272BE420D0B"
+					table_id: 3595973777067725823L
+					type: "random"
+				}
+				{
+					id: "269570220ADA10AF"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				id: "2D4B569955B98740"
+				item: { count: 1, id: "waystones:waystone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["51635474D4216127"]
+			icon: {
+				id: "kubejs:orrery_shard"
+			}
+			id: "5DC8D4022B60157C"
+			rewards: [
+				{
+					id: "7FEC4590ECAFF68F"
+					table_id: 3595973777067725823L
+					type: "random"
+				}
+				{
+					id: "60E73FEBF546CFE6"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "754BFD4B3F4590B0"
+				item: { count: 1, id: "kubejs:orrery_shard" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["51635474D4216127"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "717DCF842B64A705"
+			rewards: [
+				{
+					count: 16
+					id: "44B5B8F05FFA4D99"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+				{
+					id: "1DAEC5F2D965B079"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "162919ADC27B4648"
+				item: { count: 1, id: "minecraft:enchanting_table" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5DC8D4022B60157C"]
+			icon: {
+				id: "gateways:gate_pearl"
+			}
+			id: "6A41547391D58F08"
+			optional: true
+			rewards: [
+				{
+					id: "725A81879996CE59"
+					table_id: 4490111506114668774L
+					type: "random"
+				}
+				{
+					id: "230F509D74871619"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				id: "525F80A3407E5469"
+				item: { components: { "gateways:gateway": "livingorrery:verdant_trial" }, count: 1, id: "gateways:gate_pearl" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.2d
+		}
+		{
+			dependencies: ["717DCF842B64A705"]
+			icon: {
+				id: "ars_nouveau:wilden_tribute"
+			}
+			id: "279CB739E7DC5E24"
+			rewards: [
+				{
+					count: 2
+					id: "76F3096FBD33D74E"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem_block"
+					}
+					type: "item"
+				}
+				{
+					id: "187B0B7C172DA66D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			size: 1.3d
+			tasks: [
+				{
+					entity: "ars_nouveau:wilden_boss"
+					id: "5DBB2F361235BA32"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "11A8D67BDA3E051A"
+					item: { count: 1, id: "ars_nouveau:wilden_tribute" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6A41547391D58F08"]
+			icon: {
+				id: "pneumaticcraft:pcb_blueprint"
+			}
+			id: "77B27498FB8F806A"
+			optional: true
+			rewards: [
+				{
+					id: "44F6AC1D39209C20"
+					table_id: 4477938587295185282L
+					type: "choice"
+				}
+				{
+					id: "29882E3B819DC68B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [{
+				id: "743C247FBCDC3B46"
+				item: { count: 1, id: "pneumaticcraft:pcb_blueprint" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.2d
+		}
+		{
+			dependencies: ["279CB739E7DC5E24"]
+			icon: {
+				id: "botania:life_essence"
+			}
+			id: "31A556B83E340634"
+			rewards: [
+				{
+					count: 2
+					id: "532EEECCD0A7457E"
+					item: {
+						count: 1
+						id: "botania:black_lotus"
+					}
+					type: "item"
+				}
+				{
+					id: "3082BFF01E4D755B"
+					type: "xp"
+					xp: 220
+				}
+			]
+			shape: "diamond"
+			size: 1.3d
+			tasks: [
+				{
+					entity: "botania:doppleganger"
+					id: "367F66F2E72B29BD"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 6L
+					id: "773A07D6CAA017BF"
+					item: { count: 1, id: "botania:life_essence" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["31A556B83E340634"]
+			icon: {
+				id: "botania:dice"
+			}
+			id: "7AF83F9CC0089018"
+			rewards: [
+				{
+					id: "36BAF28DA76EDA1C"
+					table_id: 3595973777067725823L
+					type: "random"
+				}
+				{
+					id: "5125E834B7827564"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			size: 1.3d
+			tasks: [
+				{
+					id: "12898899643ED6DF"
+					item: { count: 1, id: "botania:gaia_ingot" }
+					type: "item"
+				}
+				{
+					id: "76DC1ADC2860396B"
+					item: { count: 1, id: "botania:dice" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["31A556B83E340634"]
+			icon: {
+				id: "cataclysm:flame_eye"
+			}
+			id: "769D0AFD449BA528"
+			rewards: [
+				{
+					id: "540BBC1220FA1E4D"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "44909C2EC2C08823"
+					item: {
+						count: 1
+						id: "kubejs:astronomers_breakfast"
+					}
+					type: "item"
+				}
+				{
+					id: "4C4EE80A6033ECF6"
+					type: "xp"
+					xp: 140
+				}
+			]
+			tasks: [{
+				id: "195A0ACA52F913DE"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: -0.8d
+		}
+		{
+			dependencies: ["769D0AFD449BA528"]
+			icon: {
+				id: "kubejs:titans_seal"
+			}
+			id: "17FE2161FA27AFA1"
+			rewards: [
+				{
+					count: 2
+					id: "5BB1382FBE5C4EB9"
+					item: {
+						count: 1
+						id: "cataclysm:burning_ashes"
+					}
+					type: "item"
+				}
+				{
+					id: "47101715E44029A7"
+					type: "xp"
+					xp: 350
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "112E44182C5CA5C7"
+				item: { count: 1, id: "kubejs:titans_seal" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -0.8d
+		}
+		{
+			dependencies: [
+				"17FE2161FA27AFA1"
+				"7AF83F9CC0089018"
+			]
+			icon: {
+				id: "kubejs:astral_heart"
+			}
+			id: "24FF5A4D27ABC2C0"
+			rewards: [
+				{
+					count: 2
+					id: "255D2A62D4157A16"
+					item: {
+						count: 1
+						id: "botania:gaia_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "63447C9F59ADC91A"
+					type: "xp"
+					xp: 450
+				}
+			]
+			shape: "octagon"
+			size: 1.4d
+			tasks: [{
+				id: "4396B09487E8404F"
+				item: { count: 1, id: "kubejs:astral_heart" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["51635474D4216127"]
+			icon: {
+				id: "waystones:warp_stone"
+			}
+			id: "61BF1ADCC2FC5E07"
+			rewards: [
+				{
+					id: "5518CBDA53E5B27F"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+				{
+					id: "136E6611B4536DE6"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "21FF29C453F5AA78"
+				item: { count: 1, id: "waystones:warp_stone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.2d
+		}
+		{
+			dependencies: ["5DC8D4022B60157C"]
+			icon: {
+				components: {
+					"relics:data": {
+						abilities: {
+							abilities: {
+								teleport: {
+									extender: {
+										cooldown: 0
+										cooldownCap: 0
+										ticking: 0b
+									}
+									lock: {
+										breaks: 5
+									}
+									points: 0
+									research: {
+										links: { }
+										researched: 0b
+									}
+									stats: {
+										cooldown: {
+											initialValue: 109.42459d
+										}
+										distance: {
+											initialValue: 540.36861d
+										}
+									}
+								}
+							}
+						}
+						leveling: {
+							experience: 0
+							level: 0
+							luck: 0
+							points: 0
+						}
+					}
+				}
+				id: "relics:magic_mirror"
+			}
+			id: "4AC08D5B93EFB5FD"
+			rewards: [
+				{
+					count: 12
+					id: "33C5EEEABADABB4C"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "6E2AE1AE3B319F9B"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "6C1408E6C9646D44"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5DC8D4022B60157C"]
+			icon: {
+				id: "artifacts:cloud_in_a_bottle"
+			}
+			id: "1460F50148BAD14C"
+			rewards: [
+				{
+					id: "177E545EF5F6A572"
+					table_id: 3595973777067725823L
+					type: "random"
+				}
+				{
+					id: "10C6733A9E6EAF57"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "3789BC82850062A1"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -3.8d
+		}
+		{
+			dependencies: ["51635474D4216127"]
+			icon: {
+				id: "minecraft:breeze_rod"
+			}
+			id: "13F9B089D4A0E697"
+			rewards: [
+				{
+					count: 16
+					id: "2F208714EE112D23"
+					item: {
+						count: 1
+						id: "minecraft:wind_charge"
+					}
+					type: "item"
+				}
+				{
+					id: "7F5EA36BAC3F9BD0"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				count: 2L
+				id: "379E83AC6C21C3E4"
+				item: { count: 1, id: "minecraft:breeze_rod" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"717DCF842B64A705"
+				"279CB739E7DC5E24"
+			]
+			icon: {
+				id: "botania:brewery"
+			}
+			id: "1F7B5FF52EB18873"
+			rewards: [
+				{
+					count: 2
+					id: "72950BDEFADD55D3"
+					item: {
+						count: 1
+						id: "botania:flask"
+					}
+					type: "item"
+				}
+				{
+					id: "4E375C66E4A44C3E"
+					type: "xp"
+					xp: 65
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "7D46D1849C625F09"
+				item: { count: 1, id: "botania:brewery" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["31A556B83E340634"]
+			icon: {
+				id: "cataclysm:flame_eye"
+			}
+			id: "4C814ECC95A4D358"
+			rewards: [
+				{
+					count: 4
+					id: "5B48D4445692EED1"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "447E70984A3F8452"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "713B87DA5EE78E10"
+				item: { count: 1, id: "cataclysm:flame_eye" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["17FE2161FA27AFA1"]
+			icon: {
+				id: "supplementaries:pedestal"
+			}
+			id: "637F9A26483E1BD0"
+			rewards: [
+				{
+					count: 4
+					id: "70A0EC44D7808716"
+					item: {
+						count: 1
+						id: "supplementaries:pedestal"
+					}
+					type: "item"
+				}
+				{
+					id: "2E9F95E939D30541"
+					type: "xp"
+					xp: 85
+				}
+			]
+			shape: "circle"
+			tasks: [{
+				id: "7EDD4361EE015BAE"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: -2.6d
+		}
+	]
+}

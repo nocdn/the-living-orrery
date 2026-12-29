@@ -1,0 +1,8 @@
+name = "justdirefuels-1.1.0"
+filename = "justdirefuels-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8506/851/justdirefuels-1.1.0.jar"
+hash-format = "sha512"
+hash = "8fde26b036db3837c9482b2c29a1ac079579970f5c171f84f849c6840dddf897365b573374fdca9fd947588c97952c81ff0a35fb18c60507e5e9d54413d980b1"

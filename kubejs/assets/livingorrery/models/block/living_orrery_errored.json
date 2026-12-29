@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "livingorrery:block/living_orrery_top",
+    "front": "livingorrery:block/living_orrery_front_errored",
+    "side": "livingorrery:block/living_orrery_side"
+  }
+}
