@@ -1,8 +1,8 @@
 {
-  "version": "3.8.0",
+  "version": "3.8.1",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
-  "count": 219,
+  "count": 217,
   "files": [
     {
       "folder": "mods",
@@ -1147,13 +1147,6 @@
     },
     {
       "folder": "mods",
-      "filename": "shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/IuqNIoAi/shulkerboxtooltip-neoforge-5.1.9%2B1.21.1.jar",
-      "sha512": "805e4566c63d240d9ec01fa0b785e1b6d5be323db9476a041b96cb026e19496f00d5a14d3a94ce999884e44bc5cd7e725ece6f13f7d5952acc274ffb1fc183ab"
-    },
-    {
-      "folder": "mods",
       "filename": "SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/PuyPazRT/versions/O5EpeqI3/SmartBrainLib-neoforge-1.21.1-1.16.11.jar",
@@ -1333,13 +1326,6 @@
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/WQAMoIMC/toms_storage-1.21-2.4.2.jar",
       "sha512": "53db61b4486616b3a78dfff83b58f9424dd9bf525ea3db4e444ff0403fb70aa9ab7fc097dff2f49665e480bce936b32be76b3051a5aff217898b2b94d846d30b"
-    },
-    {
-      "folder": "mods",
-      "filename": "tooltipoverhaul-neoforge-1.21.1-2.2.0.jar",
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/vRFcG5n6/versions/e3819NV7/tooltipoverhaul-neoforge-1.21.1-2.2.0.jar",
-      "sha512": "c7f88e90aa7179d38f3d9ae4b34f33222ec5936afed3bc2538b8d42b681bc069a17389b5bcb4cf9c22e0c2b30373b1510fb544e5a271f364d4bac67633772bf8"
     },
     {
       "folder": "mods",

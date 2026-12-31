@@ -65,6 +65,10 @@ file = "config/appflux-common.toml"
 hash = "4698fdc44f620d377a4ffac3fdcd3ee731a10ac7cc8003777a8ada3f270040ec"
 
 [[files]]
+file = "config/appleskin-client.toml"
+hash = "c9e194f5840ac4517977af31ca7a9c9e12042766ecb240eb9aff6904d94da330"
+
+[[files]]
 file = "config/appliedpneumatics-common.toml"
 hash = "843e35459eef7268696f18891e30b894872b3a3f048fb14e04c78b57d608fdfe"
 
@@ -1258,7 +1262,7 @@ hash = "0bcee4575cff43b491af21a0a9f9ae0c5c1147dedc5d32023cad8a0f58c9b7d4"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "7905c60b32535a0e20bae9d9ff071163f11b0be559e1e7a5f5cf0b3e948d5e47"
+hash = "85d4d11d0c342e5d4bee26d2ce107c77718905b53c98b91e74af1c1b9ca754db"
 
 [[files]]
 file = "config/relics.yaml"
@@ -1383,10 +1387,6 @@ hash = "b54cd94393754928944a5705e3c3c783144efa6541231895482eb3e031834605"
 [[files]]
 file = "config/toms_storage-server.toml"
 hash = "651be2527df4e2cfb49c9a93789b7aa2730e146745808bc1931b37db15a6d22f"
-
-[[files]]
-file = "config/tooltipoverhaul/tooltipoverhaul.toml"
-hash = "db730f2c5d1bc71fe1713a3a413b4a8b944fe4fccbb92786452b119cadcf0863"
 
 [[files]]
 file = "config/trashcans-common.toml"
@@ -2980,11 +2980,6 @@ hash = "17255952c583ae47b9f497e83530d0cf220d0409a5d3ed5a4225484d3f918294"
 metafile = true
 
 [[files]]
-file = "mods/shulkerboxtooltip-neoforge-5-1-9-1-21-1.pw.toml"
-hash = "9c575526ac926b93fb285e2baaa51cb787430c82823d323ebae2184a5a4784ca"
-metafile = true
-
-[[files]]
 file = "mods/smartbrainlib-neoforge-1-21-1-1-16-11.pw.toml"
 hash = "4415959c94cdcc6b5491296cdcb15380ed0437bd5e0b6b3eae8c22dd44d17378"
 metafile = true
@@ -3112,11 +3107,6 @@ metafile = true
 [[files]]
 file = "mods/toms-storage-1-21-2-4-2.pw.toml"
 hash = "48189fd0b687efdec569cb31817b5c90dd866d1b2e0b198477666c8b1996f82d"
-metafile = true
-
-[[files]]
-file = "mods/tooltipoverhaul-neoforge-1-21-1-2-2-0.pw.toml"
-hash = "54b9d2c6d64b311b27d8e65dc36f4cbaa2a6294a48b8b0b3f73d9efa88e050f0"
 metafile = true
 
 [[files]]

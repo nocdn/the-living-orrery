@@ -1,4 +1,4 @@
-# The Living Orrery v3.8.0 — Installed Modlist (1.21.1 / NeoForge 21.1.268)
+# The Living Orrery v3.8.1 — Installed Modlist (1.21.1 / NeoForge 21.1.268)
 
 **Total Mod Jars:** 215 (includes all libraries, compat bridges, Four Realms worldgen & cuisine, balanced Quark + Zeta, Rechiseled + Rechiseled: Chipped + Fusion, Carry On, Sound Physics Remastered, BetterF3, Cut Through, More Overlays Updated, FindMe, EMI Enchanting, Visual Workbench, Pick Up Notifier, Dynamic FPS, Client Sort, Keybind Atlas, Eccentric Tome, Item Zoomer, standalone Ponder + PonderJS, Euphoria Patches client shader addon, QoL & performance mods incl. Sodium Leaf Culling, ScalableLux & Particle Core; **0 Create mods, 0 Pipez**)
 **Shaderpack Included:** `ComplementaryReimagined_r5.10.1.zip` + auto-patched `ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8` (pre-tuned via `ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt`)
@@ -167,7 +167,6 @@
 | Rhino | 2101.2.8-build.91 | `rhino-2101.2.8-build.91.jar` |
 | ScalableLux | 0.3.0-alpha.0.8+1.21.1 | `ScalableLux-neoforge-0.3.0-alpha.0.8-all.jar` |
 | Searchables | 1.0.2 | `Searchables-neoforge-1.21.1-1.0.2.jar` |
-| ShulkerBoxTooltip | 5.1.9+1.21.1 | `shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar` |
 | SmartBrainLib | 1.16.11 | `SmartBrainLib-neoforge-1.21.1-1.16.11.jar` |
 | Sodium | 0.8.15+mc1.21.1 | `sodium-neoforge-0.8.15-mc1.21.1.jar` |
 | Sodium Extra | 0.9.7+mc1.21.1 | `sodium-extra-neoforge-0.9.7+mc1.21.1.jar` |
@@ -194,7 +193,6 @@
 | Titanium | 4.0.56 | `titanium-1.21-4.0.56.jar` |
 | Toast Control | 9.0.1 | `ToastControl-1.21.1-9.0.1.jar` |
 | Tom's Simple Storage Mod | 2.4.2 | `toms_storage-1.21-2.4.2.jar` |
-| Tooltip overhaul | 2.2.0 | `tooltipoverhaul-neoforge-1.21.1-2.2.0.jar` |
 | Trash Cans | 1.1.2 | `trashcans-1.1.2-neoforge-mc1.21.jar` |
 | TrashSlot | 21.1.11 | `trashslot-neoforge-1.21.1-21.1.11.jar` |
 | Utilitarian | 1.21.1-0.20.0 | `utilitarian-1.21.1-0.20.0.jar` |

@@ -1,4 +1,4 @@
-# ✦ The Living Orrery ✦ (v3.8.0 — Guided Masterclass, Ponder, Quark, Rechiseled & Four Realms Edition)
+# ✦ The Living Orrery ✦ (v3.8.1 — Guided Masterclass, Ponder, Quark, Rechiseled & Four Realms Edition)
 
 A compact, deeply interwoven **Minecraft 1.21.1 / NeoForge `21.1.268`** magitech convergence modpack (~45–60 hours), independently audited and live-verified across four max-effort passes (GPT 6.3 Astra v1 → Claude Opus 5.6 v2.1 → Fresh GPT 6.3 Astra v3.1 → Full v3.3.0 Runtime Audit with 68/68 automated live assertions passing)!
 
@@ -35,7 +35,7 @@ A compact, deeply interwoven **Minecraft 1.21.1 / NeoForge `21.1.268`** magitech
 
 1. Open **Prism Launcher**
 2. Click **Add Instance** → **Import**
-3. Select **`The-Living-Orrery-v3.8.0-Prism.zip`** (or import the `packwiz` `.mrpack`)
+3. Select **`The-Living-Orrery-v3.8.1-Prism.zip`** (or import the `packwiz` `.mrpack`)
 4. Click **OK** → **Launch**! *(Start a fresh world so all Four Realms worldgen and closer Cataclysm boss distances take full effect. If updating an existing instance, keep your own `options.txt`!)*
 
 ---
