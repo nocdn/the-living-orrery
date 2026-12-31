@@ -1353,6 +1353,10 @@ file = "config/toms_storage-server.toml"
 hash = "651be2527df4e2cfb49c9a93789b7aa2730e146745808bc1931b37db15a6d22f"
 
 [[files]]
+file = "config/tooltipoverhaul/tooltipoverhaul.toml"
+hash = "db730f2c5d1bc71fe1713a3a413b4a8b944fe4fccbb92786452b119cadcf0863"
+
+[[files]]
 file = "config/trashcans-common.toml"
 hash = "03b79dc660c077c387a54efe57b7e49cf2416019b320d8cab0bb81ae83490da9"
 
