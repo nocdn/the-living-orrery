@@ -1265,6 +1265,10 @@ file = "config/sodium-options.json"
 hash = "8460e4ebee4584dd5ab9a3da49fb2ab032ee5a6aecefde3b1d0a7a703ba2bc90"
 
 [[files]]
+file = "config/sodium_leaf_culling.json"
+hash = "5288069d8246a48369ff0b51cdceb7d37d53949525d04e77456390fe901e4518"
+
+[[files]]
 file = "config/solcarrot-server.toml"
 hash = "fb5810c18135da89f3e3fccbc81937115544eab374208640ef23ef729ff7fcbf"
 
@@ -3126,7 +3130,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "0b6adae6b0d24de31f12e9a20a105c0f0dab8caf83363552a98c9cae1bd4b583"
+hash = "8502c848ec65f28eda25f2222979416f8fcc82b809c5a18fa23a9da4584fbed9"
 
 [[files]]
 file = "resourcepacks/cataclysm-reimagined-v1-3-5.pw.toml"

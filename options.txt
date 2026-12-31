@@ -9,7 +9,7 @@ entityShadows:false
 particles:0
 graphicsMode:1
 ao:true
-mipmapLevels:4
+mipmapLevels:0
 biomeBlendRadius:2
 tutorialStep:none
 skipMultiplayerWarning:true
