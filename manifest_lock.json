@@ -1,8 +1,8 @@
 {
-  "version": "3.7.1",
+  "version": "3.7.2",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
-  "count": 204,
+  "count": 205,
   "files": [
     {
       "folder": "mods",
@@ -346,6 +346,13 @@
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/ZsrrjDbP/versions/erk04BGa/DungeonsAriseSevenSeas-1.21.x-1.0.4-neoforge.jar",
       "sha512": "14c9a833f85e343561547a5efb44a7f275b4e3fa97294ca36628c54b990a3634fb0df1223a127a02b5bdc5b113dfbfca46d76906b0efa3e797f0622cc14d3b50"
+    },
+    {
+      "folder": "mods",
+      "filename": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+      "sha512": "8eb18a280b265e598569c1e292c6aa0699c3c685eca824124f674d03aaebc55bda5c879864061809dfdbc89fd2203c166f719edcb811a6b3cf71a9480647b589"
     },
     {
       "folder": "mods",

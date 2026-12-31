@@ -1,0 +1,21 @@
+{
+  "idle": {
+    "timeout": 180,
+    "condition": "none"
+  },
+  "states": {
+    "hovered": {
+      "frame_rate_target": 10
+    },
+    "unfocused": {
+      "frame_rate_target": 1
+    },
+    "invisible": {
+      "frame_rate_target": 0
+    },
+    "abandoned": {
+      "frame_rate_target": 5,
+      "show_toasts": true
+    }
+  }
+}

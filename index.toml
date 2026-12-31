@@ -805,6 +805,10 @@ file = "config/deeperdarker-common.toml"
 hash = "6fc0146c17f0e2c53509f79dd77a6d1d8e6a50a122ceee0bd0cd24befc4e2e26"
 
 [[files]]
+file = "config/dynamic_fps.json"
+hash = "f4b96df39cee6fa40b73d2703f3d745725816fe807cf7d9fcdf8da9781fc0b00"
+
+[[files]]
 file = "config/eccentrictome-common.toml"
 hash = "4a8fc03a62d9cc3290bf5a4be57e7a78d44855105d0e2441e1f1355b2a634abf"
 
@@ -1901,6 +1905,10 @@ file = "kubejs/client_scripts/04_workbench.js"
 hash = "74ded8e92cb304179c028682b8adf585e15f6245f31ad85438a234b554631567"
 
 [[files]]
+file = "kubejs/client_scripts/05_pause_fps_cap.js"
+hash = "52b3ff7012ec692ea627e604d24c56a38eeced23288e5e50719c06046e574934"
+
+[[files]]
 file = "kubejs/config/common.json"
 hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 
@@ -2371,6 +2379,11 @@ metafile = true
 [[files]]
 file = "mods/dungeonsarisesevenseas-1-21-x-1-0-4-neoforge.pw.toml"
 hash = "80e5cb630a1ee5e955ad920faf7876a3f9bebc306fc6f48f37ddfacb0c156512"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps-3-11-4-minecraft-1-21-0-neoforge.pw.toml"
+hash = "333e69aef6965147cccdbe88988a414bf6eb4249cb75102ad33dcf95babfb9b1"
 metafile = true
 
 [[files]]

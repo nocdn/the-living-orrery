@@ -1,6 +1,6 @@
-# The Living Orrery v3.7.1 — Installed Modlist (1.21.1 / NeoForge 21.1.268)
+# The Living Orrery v3.7.2 — Installed Modlist (1.21.1 / NeoForge 21.1.268)
 
-**Total Mod Jars:** 200 (includes all libraries, compat bridges, Four Realms worldgen & cuisine, Client Sort, Keybind Atlas, Eccentric Tome, Item Zoomer, standalone Ponder + PonderJS, Euphoria Patches client shader addon, QoL & performance mods incl. Sodium Leaf Culling, ScalableLux & Particle Core; **0 Create mods, 0 Pipez**)
+**Total Mod Jars:** 201 (includes all libraries, compat bridges, Four Realms worldgen & cuisine, Dynamic FPS, Client Sort, Keybind Atlas, Eccentric Tome, Item Zoomer, standalone Ponder + PonderJS, Euphoria Patches client shader addon, QoL & performance mods incl. Sodium Leaf Culling, ScalableLux & Particle Core; **0 Create mods, 0 Pipez**)
 **Shaderpack Included:** `ComplementaryReimagined_r5.10.1.zip` + auto-patched `ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8` (pre-tuned via `ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt`)
 **Resource Packs Included & Pre-Enabled:** `(Bee's) Fancy Crops v1.3` (`Fancy_Crops_v1.3.zip`), `Fresh Waystones Texture v3.4` (`Fresh_Waystones_v3.4.zip`), repaired `L_Ender's Cataclysm Reimagined v1.3.5` (`Cataclysm_Reimagined_v1.3.5.zip`)
 
@@ -53,6 +53,7 @@
 | Custom Machinery | 0.10.80 | `CustomMachinery-neoforge-1.21.1-0.10.80.jar` |
 | Custom Machinery ArsNouveau | 1.2.6 | `custom_machinery_ars-1.2.6.jar` |
 | Deeper and Darker | 1.4.1 | `deeperdarker-neoforge-1.21.1-1.4.1.jar` |
+| Dynamic FPS | 3.11.4 | `dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar` |
 | Eccentric Tome | 2.0.0 | `eccentrictome-1.21.1-NeoForge-2.0.0.jar` |
 | EMI | 1.1.24+1.21.1+neoforge | `emi-1.1.24+1.21.1+neoforge.jar` |
 | EMI Loot | 0.7.10+1.21+neoforge | `emi_loot-0.7.10+1.21+neoforge.jar` |
