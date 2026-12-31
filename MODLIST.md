@@ -1,6 +1,6 @@
-# The Living Orrery v3.7.2 — Installed Modlist (1.21.1 / NeoForge 21.1.268)
+# The Living Orrery v3.8.0 — Installed Modlist (1.21.1 / NeoForge 21.1.268)
 
-**Total Mod Jars:** 201 (includes all libraries, compat bridges, Four Realms worldgen & cuisine, Dynamic FPS, Client Sort, Keybind Atlas, Eccentric Tome, Item Zoomer, standalone Ponder + PonderJS, Euphoria Patches client shader addon, QoL & performance mods incl. Sodium Leaf Culling, ScalableLux & Particle Core; **0 Create mods, 0 Pipez**)
+**Total Mod Jars:** 215 (includes all libraries, compat bridges, Four Realms worldgen & cuisine, balanced Quark + Zeta, Rechiseled + Rechiseled: Chipped + Fusion, Carry On, Sound Physics Remastered, BetterF3, Cut Through, More Overlays Updated, FindMe, EMI Enchanting, Visual Workbench, Pick Up Notifier, Dynamic FPS, Client Sort, Keybind Atlas, Eccentric Tome, Item Zoomer, standalone Ponder + PonderJS, Euphoria Patches client shader addon, QoL & performance mods incl. Sodium Leaf Culling, ScalableLux & Particle Core; **0 Create mods, 0 Pipez**)
 **Shaderpack Included:** `ComplementaryReimagined_r5.10.1.zip` + auto-patched `ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8` (pre-tuned via `ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt`)
 **Resource Packs Included & Pre-Enabled:** `(Bee's) Fancy Crops v1.3` (`Fancy_Crops_v1.3.zip`), `Fresh Waystones Texture v3.4` (`Fresh_Waystones_v3.4.zip`), repaired `L_Ender's Cataclysm Reimagined v1.3.5` (`Cataclysm_Reimagined_v1.3.5.zip`)
 
@@ -34,9 +34,11 @@
 | Athena | 4.0.6 | `athena-neoforge-1.21.1-4.0.6.jar` |
 | BadOptimizations | 3.0.1 | `BadOptimizations-3.0.1-1.20.6-1.21.8.jar` |
 | Balm | 21.0.68 | `balm-neoforge-1.21.1-21.0.68.jar` |
+| BetterF3 | 11.0.3 | `BetterF3-11.0.3-NeoForge-1.21.1.jar` |
 | Botania Revived | 3.0.10 | `Botania.Revived-1.21.1-3.0.10-NeoForge.jar` |
 | Building Gadgets 2 | 21.1.1 | `buildinggadgets2-21.1.1.jar` |
 | Cable Facades | 2.1.4 | `cable_facades-1.21.1-NeoForge-2.1.4.jar` |
+| Carry On | 2.2.8 | `carryon-neoforge-1.21.1-2.2.8.jar` |
 | Chipped | 4.0.2 | `chipped-neoforge-1.21.1-4.0.2.jar` |
 | Client Sort | 3.89.2+1.21.1 | `clientsort-neoforge-3.89.2+1.21.1.jar` |
 | Cloth Config v15 API | 15.0.166 | `cloth-config-15.0.166-neoforge.jar` |
@@ -52,10 +54,12 @@
 | Curios API | 9.6.1+1.21.1 | `curios-neoforge-9.6.1-1.21.1.jar` |
 | Custom Machinery | 0.10.80 | `CustomMachinery-neoforge-1.21.1-0.10.80.jar` |
 | Custom Machinery ArsNouveau | 1.2.6 | `custom_machinery_ars-1.2.6.jar` |
+| Cut Through | v21.1.0-1.21.1-NeoForge | `CutThrough-v21.1.0-1.21.1-NeoForge.jar` |
 | Deeper and Darker | 1.4.1 | `deeperdarker-neoforge-1.21.1-1.4.1.jar` |
 | Dynamic FPS | 3.11.4 | `dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar` |
 | Eccentric Tome | 2.0.0 | `eccentrictome-1.21.1-NeoForge-2.0.0.jar` |
 | EMI | 1.1.24+1.21.1+neoforge | `emi-1.1.24+1.21.1+neoforge.jar` |
+| EMI Enchanting | 0.1.2+1.21+neoforge | `emi_enchanting-0.1.2+1.21+neoforge.jar` |
 | EMI Loot | 0.7.10+1.21+neoforge | `emi_loot-0.7.10+1.21+neoforge.jar` |
 | EMIffect | 2.1.6+mc1.21.1 | `emiffect-neoforge-2.1.6+mc1.21.1.jar` |
 | End's Delight | 2.6.1+neoforge.1.21.1 | `ends_delight-2.6.1+neoforge.1.21.1.jar` |
@@ -72,6 +76,7 @@
 | Farmer's Delight | 1.3.4 | `FarmersDelight-1.21.1-1.3.4.jar` |
 | farmers | 1.21.1-2.1-neoforge | `farmers-cutting-oh-the-biomes-weve-gone-1.21.1-2.1-neoforge.jar` |
 | Ferrite Core | 7.0.3 | `ferritecore-7.0.3-neoforge.jar` |
+| FindMe | 1.21-3.3.5 | `findme-3.3.5-neoforge.jar` |
 | Flux Networks | 8.0.0 | `FluxNetworks-1.21.1-8.0.0.jar` |
 | Forbidden Arcanus | 2.6.2 | `forbidden_arcanus-1.21.1-2.6.2.jar` |
 | FramedBlocks | 10.6.3 | `FramedBlocks-10.6.3.jar` |
@@ -84,6 +89,7 @@
 | FTB Ultimine | 2101.1.16 | `ftb-ultimine-neoforge-2101.1.16.jar` |
 | FTB XMod Compat | 21.1.15 | `ftb-xmod-compat-neoforge-21.1.15.jar` |
 | Functional Storage | 1.21.1-1.5.8 | `functionalstorage-1.21.1-1.5.8.jar` |
+| Fusion (Connected Textures) | 1.3.20-neoforge-mc1.21.1 | `fusion-1.3.20-neoforge-mc1.21.1.jar` |
 | Fzzy Config | 0.7.7+fix1+1.21+neoforge | `fzzy_config-0.7.7+fix1+1.21+neoforge.jar` |
 | Gardens of the Dead | 5.0.2 | `gardens-of-the-dead-neoforge-5.0.2.jar` |
 | Gateways To Eternity | 5.1.0 | `GatewaysToEternity-1.21.1-5.1.0.jar` |
@@ -123,6 +129,7 @@
 | Modonomicon | 1.123.3 | `modonomicon-1.21.1-neoforge-1.123.3.jar` |
 | Modular Routers | 13.2.7 | `modular-routers-13.2.7+mc1.21.1.jar` |
 | Moonlight Lib | 1.21.1-3.9.6 | `moonlight-1.21.1-3.9.6-neoforge.jar` |
+| More Overlays Updated | 1.24.2-mc1.21.1-neoforge | `moreoverlays-1.24.2-mc1.21.1-neoforge.jar` |
 | MoreJS | 1.21.1-0.16.0 | `morejs-neoforge-1.21.1-0.16.0.jar` |
 | Mouse Tweaks | 2.26.1 | `MouseTweaks-neoforge-mc1.21-2.26.1.jar` |
 | My Nether's Delight | 1.10.4.1 | `MyNethersDelight-1.21.1-1.10.4.1.jar` |
@@ -138,6 +145,7 @@
 | Oritech Things | 0.0.48 | `oritechthings-0.0.48.jar` |
 | Particle Core | 0.3.3+1.21+neoforge | `particle_core-0.3.3+1.21+neoforge.jar` |
 | Patchouli | 1.21.1-93-NEOFORGE | `Patchouli-1.21.1-93-NEOFORGE.jar` |
+| Pick Up Notifier | v21.1.1-1.21.1-NeoForge | `PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar` |
 | Placebo | 9.9.4 | `Placebo-1.21.1-9.9.4.jar` |
 | PneumaticCraft: Repressurized | 8.2.24 | `pneumaticcraft-repressurized-8.2.24-mc1.21.1.jar` |
 | Polymorph | 1.2.0+1.21.1 | `polymorph-neoforge-1.2.0+1.21.1.jar` |
@@ -145,6 +153,9 @@
 | PonderJS | 1.21.1-2.4.0 | `ponderjs-neoforge-1.21.1-2.4.0.jar` |
 | Productive Metalworks | 1.21.1-1.15.1 | `productivemetalworks-1.21.1-1.15.1.jar` |
 | Puzzles Lib | 21.1.66 | `puzzleslib-v21.1.66-mc1.21.1+neoforge.jar` |
+| Quark | 4.1-492 | `Quark-4.1-492.jar` |
+| Rechiseled | 1.3.0-neoforge-mc1.21 | `rechiseled-1.3.0-neoforge-mc1.21.jar` |
+| Rechiseled: Chipped | 2.0 | `rechiseled_chipped-2.0-1.21.1.jar` |
 | Reese's Sodium Options | 2.2.9+mc1.21.1 | `reeses-sodium-options-neoforge-2.2.9+mc1.21.1.jar` |
 | Relics | 0.10.7.6 | `relics-1.21.1-0.10.7.6.jar` |
 | Reliquified Ars Nouveau | 0.6.1 | `reliquified_ars_nouveau-1.21.1-0.6.1.jar` |
@@ -165,6 +176,7 @@
 | Sophisticated Core | 1.5.49 | `sophisticatedcore-1.21.1-1.5.49.2524.jar` |
 | Sophisticated Storage | 1.6.28 | `sophisticatedstorage-1.21.1-1.6.28.2278.jar` |
 | Soulplied Energistics | 1.0.3 | `soulplied_energistics-1.0.3.jar` |
+| Sound Physics Remastered | neoforge-1.21.1-1.5.5 | `sound-physics-remastered-neoforge-1.21.1-1.5.5.jar` |
 | spark | 1.10.124 | `spark-1.10.124-neoforge.jar` |
 | Spice of Life: Carrot Edition | 1.16.6 | `solcarrot-1.21.1-1.16.6.jar` |
 | Starbunclemania | 1.5.9 | `starbunclemania-1.21.1-1.5.9.jar` |
@@ -187,6 +199,7 @@
 | TrashSlot | 21.1.11 | `trashslot-neoforge-1.21.1-21.1.11.jar` |
 | Utilitarian | 1.21.1-0.20.0 | `utilitarian-1.21.1-0.20.0.jar` |
 | Valhelsia Core | 1.1.6 | `valhelsia_core-neoforge-1.21.1-1.1.6.jar` |
+| Visual Workbench | 21.1.2 | `VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar` |
 | Waystones | 21.1.48 | `waystones-neoforge-1.21.1-21.1.48.jar` |
 | When Dungeons Arise | 2.1.68 | `DungeonsArise-1.21.1-2.1.68-release.jar` |
 | When Dungeons Arise: Seven Seas | 1.0.4 | `DungeonsAriseSevenSeas-1.21.x-1.0.4-neoforge.jar` |
@@ -207,3 +220,4 @@
 | YUNG's Better Strongholds | 1.21.1-NeoForge-5.1.3 | `YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar` |
 | YUNG's Better Witch Huts | 1.21.1-NeoForge-4.1.1 | `YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar` |
 | YUNG's Bridges | 1.21.1-NeoForge-5.1.1 | `YungsBridges-1.21.1-NeoForge-5.1.1.jar` |
+| Zeta | 1.1-41 | `Zeta-1.1-41.jar` |

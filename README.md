@@ -1,8 +1,8 @@
-# ✦ The Living Orrery ✦ (v3.7.2 — Guided Masterclass, Ponder, Euphoria & Four Realms Edition)
+# ✦ The Living Orrery ✦ (v3.8.0 — Guided Masterclass, Ponder, Quark, Rechiseled & Four Realms Edition)
 
 A compact, deeply interwoven **Minecraft 1.21.1 / NeoForge `21.1.268`** magitech convergence modpack (~45–60 hours), independently audited and live-verified across four max-effort passes (GPT 6.3 Astra v1 → Claude Opus 5.6 v2.1 → Fresh GPT 6.3 Astra v3.1 → Full v3.3.0 Runtime Audit with 68/68 automated live assertions passing)!
 
-- **201 curated mods** *(including **Dynamic FPS** + 5 FPS pause cap, **Client Sort** middle-click sorting, **Keybind Atlas** visual keybind map on `F10`, **Eccentric Tome**, **Item Zoomer**, standalone **Ponder + PonderJS**, and **Euphoria Patches `1.11.8`** — zero Create!)* — **ZERO Create**, **ZERO Pipez**, **ZERO Mystical Agriculture / Bee spreadsheet grind**
+- **215 curated mods** *(including balanced **Quark**, **Rechiseled + Rechiseled: Chipped + Fusion**, **Carry On**, **Sound Physics Remastered**, **BetterF3**, **Cut Through**, **More Overlays**, **FindMe**, **EMI Enchanting**, **Visual Workbench**, **Pick Up Notifier**, **Dynamic FPS** + 5 FPS pause cap, **Client Sort**, **Keybind Atlas** on `F10`, **Eccentric Tome**, **Item Zoomer**, standalone **Ponder + PonderJS**, and **Euphoria Patches `1.11.8`** — zero Create!)* — **ZERO Create**, **ZERO Pipez**, **ZERO Mystical Agriculture / Bee spreadsheet grind**
 - **Interactive 3D Ponder Guides (Zero Create!):** Hold **`W`** over supported blocks/items in your inventory or EMI (or browse the **Ponder Index**) to watch animated step-by-step 3D blueprints! Ships **16 custom Living Orrery 3D Ponder scenes** (19 storyboard IDs across 50 item links, including a live-verified 17×17 Oritech Particle Accelerator track, corrected 36-flower Offering Table, exact Wither H+5 / Warden H+4 Stasis Laser rigs, and an original **Clibano** multiblock lesson!) **plus** unlocked native 3D Ponders for **Botania Revived (`92` storyboards)**, **Forbidden & Arcanus (`2` Hephaestus Forge scenes)**, and **Productive Metalworks (`4` Foundry scenes)**.
 - **EMI Craft Trees, 14 Workshop Info Pages & Repaired Chipped Integration:** Click the tree icon on any recipe to view the full multi-mod chain, press `A` to bookmark, inspect **14 custom EMI Information (`i`) pages** for our pack mechanics, and browse all **277 Chipped workbench groups** cleanly inside EMI with zero errors.
 - **Botania (Revived)** as a first-class pillar with custom KubeJS Runes (`Rune of Living Alchemy`, `Rune of Convergence`), 11 custom Botania machine recipes, restored Gaia damage cap (`28`), balanced Orechid costs, and pre-victory creative recipes cleanly moved to the Epilogue!
@@ -35,7 +35,7 @@ A compact, deeply interwoven **Minecraft 1.21.1 / NeoForge `21.1.268`** magitech
 
 1. Open **Prism Launcher**
 2. Click **Add Instance** → **Import**
-3. Select **`The-Living-Orrery-v3.7.2-Prism.zip`** (or import the `packwiz` `.mrpack`)
+3. Select **`The-Living-Orrery-v3.8.0-Prism.zip`** (or import the `packwiz` `.mrpack`)
 4. Click **OK** → **Launch**! *(Start a fresh world so all Four Realms worldgen and closer Cataclysm boss distances take full effect. If updating an existing instance, keep your own `options.txt`!)*
 
 ---

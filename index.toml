@@ -673,6 +673,10 @@ file = "config/betterdungeons-neoforge-1_21.toml"
 hash = "3bedf4e1c213bf204faf5f56bdd22f2fa7b045cbcb3da2d6285a4bdb116aeb37"
 
 [[files]]
+file = "config/betterf3.toml"
+hash = "e3ed54b8adf7143866abcdac9684573fbbf09435309f31098102b356f9d76020"
+
+[[files]]
 file = "config/betterfortresses-neoforge-1_21.toml"
 hash = "c1098301da844f6e167c81fb6d2134a567215caf92ea02912dcd8494804f245c"
 
@@ -759,6 +763,10 @@ hash = "15fafb7fc5c19f7c59c7a3d56d70091195a10053454b3c7f54271df97b7e16d9"
 [[files]]
 file = "config/cable_facades-common.toml"
 hash = "2769299fdeb4f5bf45a687bacf41704899b58ba83f66430b7135b08dcf78ec4d"
+
+[[files]]
+file = "config/carryon-common.toml"
+hash = "da3532c5d17a88a5f4baa45a5525cb41dc6ac32edd8f1c0a32df4f7d34833b2b"
 
 [[files]]
 file = "config/cataclysm-common.toml"
@@ -859,6 +867,10 @@ hash = "1eecc5b541b94652f11619de138f2f958a71034e3466a7d7096f1b739060dce6"
 [[files]]
 file = "config/ferritecore-mixin.toml"
 hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
+
+[[files]]
+file = "config/findme.json"
+hash = "e7a9838b9c548d34a33ea1467e16c364bebc3810a81f28bd2db474d6a51d8032"
 
 [[files]]
 file = "config/fluxnetworks-common.toml"
@@ -1161,6 +1173,10 @@ file = "config/moonlight-common.toml"
 hash = "ce17e22174f8d796e792c87dbe7c2cff8360686edfb59080adf905e26df144ea"
 
 [[files]]
+file = "config/moreoverlays.toml"
+hash = "a8ba47981cee4aa78fcd1ad97bd067d6747382b2ce70dcd116c5ab36c01e3591"
+
+[[files]]
 file = "config/mynethersdelight-common.toml"
 hash = "b14b41c59a13a72079bcb505ab560dd43dfe19247c165867d7fd5dc9f515dafe"
 
@@ -1205,6 +1221,10 @@ file = "config/phantasm.json"
 hash = "2f0dda29aa5bc4948a7a5ae4db2a45c78357ebe0fb14b2e1402e2121e1b63172"
 
 [[files]]
+file = "config/pickupnotifier/pickupnotifier-client.toml"
+hash = "199af1823a7c55c6c7a7c374fada4637db05af8ecfa3046f161d6df79176b2bf"
+
+[[files]]
 file = "config/placebo.cfg"
 hash = "6bbc71c6dc18b1ba4952e1bc54ed2b98c3a90f04cec4257ec3f7566cdf0c0e2a"
 
@@ -1235,6 +1255,10 @@ hash = "8bddb5b165a483b32ae500bf42501474fd0084115664221c5fb578540b1155ae"
 [[files]]
 file = "config/productivemetalworks-common.toml"
 hash = "0bcee4575cff43b491af21a0a9f9ae0c5c1147dedc5d32023cad8a0f58c9b7d4"
+
+[[files]]
+file = "config/quark-common.toml"
+hash = "7905c60b32535a0e20bae9d9ff071163f11b0be559e1e7a5f5cf0b3e948d5e47"
 
 [[files]]
 file = "config/relics.yaml"
@@ -2117,6 +2141,10 @@ file = "kubejs/server_scripts/16_night_shift.js"
 hash = "37dc26791e2f436ba4141091ef2d57e5bed7eba9ef1f7c31c4c569af0f598890"
 
 [[files]]
+file = "kubejs/server_scripts/96_anvil_balance.js"
+hash = "29257461c3e1af725b4cf60eab6c94586ed8dfe67852cc35ee11d4d2cff67e0c"
+
+[[files]]
 file = "kubejs/startup_scripts/01_orrery_items.js"
 hash = "6e2c6f1a3540c6f75ada8e62b017689a9377906a6cf20852d18fdf12583fc4db"
 
@@ -2277,6 +2305,11 @@ hash = "d4d21fffaa5eaf05311e84a516f3721087436e352bc1d264590e9aab28304b52"
 metafile = true
 
 [[files]]
+file = "mods/betterf3-11-0-3-neoforge-1-21-1.pw.toml"
+hash = "c9aca350959a8936b054c7164fb55d789ab1e0d38cff2af48b78f70af2bc0c6d"
+metafile = true
+
+[[files]]
 file = "mods/botania-revived-1-21-1-3-0-10-neoforge.pw.toml"
 hash = "dca04482c2340dd07c6161a86d65e1792a93cd2b14a097cffc00443dd9df5c6e"
 metafile = true
@@ -2289,6 +2322,11 @@ metafile = true
 [[files]]
 file = "mods/cable-facades-1-21-1-neoforge-2-1-4.pw.toml"
 hash = "0dd14b3fd6288473b6d433694e5e9af9c724eb7457ecc5b80d6491329cd8a27d"
+metafile = true
+
+[[files]]
+file = "mods/carryon-neoforge-1-21-1-2-2-8.pw.toml"
+hash = "047e87498c7b59186788d70211ab2e9951d0bf15231f7929715db3d646850f2b"
 metafile = true
 
 [[files]]
@@ -2367,6 +2405,11 @@ hash = "db5689ff83b6a12765fe87fc1d710a736ea3c14e57ae9a582e146698f96c4313"
 metafile = true
 
 [[files]]
+file = "mods/cutthrough-v21-1-0-1-21-1-neoforge.pw.toml"
+hash = "b2abfcd26485e785f6836f6b0d3844a5ba00a97f8c0689aa44c44d3a072ca43a"
+metafile = true
+
+[[files]]
 file = "mods/deeperdarker-neoforge-1-21-1-1-4-1.pw.toml"
 hash = "426bdf491556b00eb736f3c5124daf7b4dc724af54a5a3457075fff67eb4022d"
 metafile = true
@@ -2394,6 +2437,11 @@ metafile = true
 [[files]]
 file = "mods/emi-1-1-24-1-21-1-neoforge.pw.toml"
 hash = "30ac619bdfef15d9b8e95e08464bdd490ea0dba63b5c2796b5563b1e892f4f59"
+metafile = true
+
+[[files]]
+file = "mods/emi-enchanting-0-1-2-1-21-neoforge.pw.toml"
+hash = "ff029ee6fc50f2696e96cdbcc696f42e75b483c9d7b83f2b1447dcf5c865e664"
 metafile = true
 
 [[files]]
@@ -2472,6 +2520,11 @@ hash = "7d92efa1c6cc55bab650bc48af7fc2af75fa7f0b1f329ec8ba01bff22dc3d5b4"
 metafile = true
 
 [[files]]
+file = "mods/findme-3-3-5-neoforge.pw.toml"
+hash = "a76d253546694977795f9e0e092018699f8d8eaf00dd05be958767f4f6456395"
+metafile = true
+
+[[files]]
 file = "mods/fluxnetworks-1-21-1-8-0-0.pw.toml"
 hash = "af90c9e5bbf5d7461c7ddb3fd3d38ef75eaf094fd3ddc1209f5a048a4398525c"
 metafile = true
@@ -2529,6 +2582,11 @@ metafile = true
 [[files]]
 file = "mods/functionalstorage-1-21-1-1-5-8.pw.toml"
 hash = "58cf9074e578c4387bfbe3d54ebd6236b492fbf30fa6a5491fbcf2420e0d04fd"
+metafile = true
+
+[[files]]
+file = "mods/fusion-1-3-20-neoforge-mc1-21-1.pw.toml"
+hash = "b10ee8581376f3ca0cd8f9f9504af763b2a1bd63e863446c757c04a584f079fd"
 metafile = true
 
 [[files]]
@@ -2732,6 +2790,11 @@ hash = "c1ba120eb173c5256b1ece03bfda609d15870368b50b617a43f47c145085ca48"
 metafile = true
 
 [[files]]
+file = "mods/moreoverlays-1-24-2-mc1-21-1-neoforge.pw.toml"
+hash = "a9b5d9fb791c757bcc59b20d0cf3b1fc42f026feb7514c7ce59ee43726f3366d"
+metafile = true
+
+[[files]]
 file = "mods/mousetweaks-neoforge-mc1-21-2-26-1.pw.toml"
 hash = "9b37e39b6fe20416997b67de9662962ad252a30177685597d8f8a96b98594a95"
 metafile = true
@@ -2807,6 +2870,11 @@ hash = "e95f97f7de74b654a15b225e6163bb71456cabde4395abbdc16a745588637b5d"
 metafile = true
 
 [[files]]
+file = "mods/pickupnotifier-v21-1-1-1-21-1-neoforge.pw.toml"
+hash = "a1b19740a94f43405c4a9d303e9313911b3d12e48958699bfeaed3dafc57a24f"
+metafile = true
+
+[[files]]
 file = "mods/placebo-1-21-1-9-9-4.pw.toml"
 hash = "82a4afaa2e11eed477013c051b33b5dc21a85494edbffd9fde8d4287e4269d16"
 metafile = true
@@ -2839,6 +2907,21 @@ metafile = true
 [[files]]
 file = "mods/puzzleslib-v21-1-66-mc1-21-1-neoforge.pw.toml"
 hash = "757daa4a03dde61d270823589c9d692d9b9f6bde63b074ac182b00d3a249d9f5"
+metafile = true
+
+[[files]]
+file = "mods/quark-4-1-492.pw.toml"
+hash = "04d0324d14cf86460fe90d51037434396e2c9dd9625cf1b8385e91cc358c5db8"
+metafile = true
+
+[[files]]
+file = "mods/rechiseled-1-3-0-neoforge-mc1-21.pw.toml"
+hash = "440c4c5250aff45a46601eaedf2a45d6f96f1ccdbce6c535d39248b4fa749697"
+metafile = true
+
+[[files]]
+file = "mods/rechiseled-chipped-2-0-1-21-1.pw.toml"
+hash = "e960df6664514910fa5190229c448bffbcddb29d822bb7c07566bf31fd65772f"
 metafile = true
 
 [[files]]
@@ -2947,6 +3030,11 @@ hash = "18ea5ae2136514442c11ba7849929fe23a9de00c8d1d43b6461099dc99f5edf4"
 metafile = true
 
 [[files]]
+file = "mods/sound-physics-remastered-neoforge-1-21-1-1-5-5.pw.toml"
+hash = "63eeeb6266ee35ddc518c48ff10e46918e9f947ff484c73c40b529aeb0e985ee"
+metafile = true
+
+[[files]]
 file = "mods/spark-1-10-124-neoforge.pw.toml"
 hash = "ed9d6469310269e59928c31ba6cb19343f6254e20706a0fc0c96508b3ae8edbe"
 metafile = true
@@ -3052,6 +3140,11 @@ hash = "2d5135cf3a9b9685e8360507fd8313cedcf650f550f558f8a6c48a074f592923"
 metafile = true
 
 [[files]]
+file = "mods/visualworkbench-v21-1-2-1-21-1-neoforge.pw.toml"
+hash = "2684f71394862cff4c20d0f4d8491c0f86f12e66879381295e9088e0eded025d"
+metafile = true
+
+[[files]]
 file = "mods/waystones-neoforge-1-21-1-21-1-48.pw.toml"
 hash = "7c92dfbe43b786e7045543482742fb939dd8637cc78674374a106abe88986d89"
 metafile = true
@@ -3142,8 +3235,13 @@ hash = "ceb4c453ee9f525382fbd14841fc255504229617ae1098ab106f85c0f5a51853"
 metafile = true
 
 [[files]]
+file = "mods/zeta-1-1-41.pw.toml"
+hash = "4a7817ccda08202a8eeb61e696b4be8e6e9c5ea144c535940f78bade1032bb55"
+metafile = true
+
+[[files]]
 file = "options.txt"
-hash = "8502c848ec65f28eda25f2222979416f8fcc82b809c5a18fa23a9da4584fbed9"
+hash = "d7469a5341a0e712e82eb4f04907753e3cd74e0b3e61df762ecc71e562f7a0b4"
 
 [[files]]
 file = "resourcepacks/cataclysm-reimagined-v1-3-5.pw.toml"

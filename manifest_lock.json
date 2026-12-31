@@ -1,8 +1,8 @@
 {
-  "version": "3.7.2",
+  "version": "3.8.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
-  "count": 205,
+  "count": 219,
   "files": [
     {
       "folder": "mods",
@@ -202,6 +202,13 @@
     },
     {
       "folder": "mods",
+      "filename": "BetterF3-11.0.3-NeoForge-1.21.1.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/8shC1gFX/versions/maXNB1dn/BetterF3-11.0.3-NeoForge-1.21.1.jar",
+      "sha512": "59c36a882669399dce2110db42df05e8fe935a2e1194c4bac49abffc3129b2e19373dfe3c4a3d2f8b22f21b1d66ad8cbd653944ce0a71ae05d3d65528d1b7514"
+    },
+    {
+      "folder": "mods",
       "filename": "Botania.Revived-1.21.1-3.0.10-NeoForge.jar",
       "source": "direct",
       "url": "https://github.com/Velron-Devs/Botania-Revived/releases/download/v3.0.10-build.50/Botania.Revived-1.21.1-3.0.10-NeoForge.jar",
@@ -220,6 +227,13 @@
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/twipgzWx/versions/XWCAtdzJ/cable_facades-1.21.1-NeoForge-2.1.4.jar",
       "sha512": "c7753e7eeeb76b55dee2b66fb6b311d358688dbd20f2b42977cd9366bb9a8be690635ffc5243d470321364d6b1f041673f2a021e43b37794f42c6fcc45671f86"
+    },
+    {
+      "folder": "mods",
+      "filename": "carryon-neoforge-1.21.1-2.2.8.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/2Zp8DMwR/carryon-neoforge-1.21.1-2.2.8.jar",
+      "sha512": "c1a5915bdf3f15ebfd51bbf501fc76a5c95508d72557f7ae0cb85af2a63cf35f1b8f7844a705f02c29d86a1b2682b5ef3aae1f32e59194edcae52ea40ed402fe"
     },
     {
       "folder": "mods",
@@ -328,6 +342,13 @@
     },
     {
       "folder": "mods",
+      "filename": "CutThrough-v21.1.0-1.21.1-NeoForge.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/Dk6su9JN/versions/5P5tLHSh/CutThrough-v21.1.0-1.21.1-NeoForge.jar",
+      "sha512": "e6313fe2c2fb8b5131b39bf8ae105e5120630b78d713db5a573c6830a476868beee3f38aa4da7c29779214b7690af83ca0ce9036d1f757a54c2352e0748cd256"
+    },
+    {
+      "folder": "mods",
       "filename": "deeperdarker-neoforge-1.21.1-1.4.1.jar",
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/fnAffV0n/versions/TuD0Zvi3/deeperdarker-neoforge-1.21.1-1.4.1.jar",
@@ -367,6 +388,13 @@
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar",
       "sha512": "f4c45ed686fe617311d6debadcb6ace5963e66f8cfe0cfed398231f081f87407070efc7a73c8b695d158f1d87a97180737b9107a46771e77df2bc9a7dc715ebd"
+    },
+    {
+      "folder": "mods",
+      "filename": "emi_enchanting-0.1.2+1.21+neoforge.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/wbWoo11W/versions/ZyJ6TKvh/emi_enchanting-0.1.2%2B1.21%2Bneoforge.jar",
+      "sha512": "90944c8ff897fa98d0323fe94e4053fb89f43cbaf4fd28d6ad58134cea1469c9398e0c0edd4328a5530e1578ad2286ec5822292bf9c587182e5606dbfff218be"
     },
     {
       "folder": "mods",
@@ -475,6 +503,13 @@
     },
     {
       "folder": "mods",
+      "filename": "findme-3.3.5-neoforge.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/rEuzehyH/versions/wDtgcjdW/findme-3.3.5-neoforge.jar",
+      "sha512": "ff89ef86766eb17cedb14bb636028f1681f3afea190e593defce023e1178b3bb5c3d26b2701ad8edaeaf4d10ceb84c037d84372f60d73e7564380c07275ff092"
+    },
+    {
+      "folder": "mods",
       "filename": "FluxNetworks-1.21.1-8.0.0.jar",
       "source": "direct",
       "url": "https://edge.forgecdn.net/files/6089/446/FluxNetworks-1.21.1-8.0.0.jar",
@@ -556,6 +591,13 @@
       "source": "direct",
       "url": "https://edge.forgecdn.net/files/8459/97/functionalstorage-1.21.1-1.5.8.jar",
       "sha512": "fdb1485803ac5b33e5267fe12a6387ec1095fae87ae8aec328c2166aa0a46357558129d4b9d100eb9ac1d74119a974631f672fb05d257fca86050b235bff64d5"
+    },
+    {
+      "folder": "mods",
+      "filename": "fusion-1.3.20-neoforge-mc1.21.1.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/YshEcCxT/fusion-1.3.20-neoforge-mc1.21.1.jar",
+      "sha512": "3790399197d7f679724054cc7044b77ed2de0e7bb60ca75817e3aad5b78a4a94effece3321ad24509cd2349ec6be270c13fa7590b2f9c79154f46f621178d872"
     },
     {
       "folder": "mods",
@@ -839,6 +881,13 @@
     },
     {
       "folder": "mods",
+      "filename": "moreoverlays-1.24.2-mc1.21.1-neoforge.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/Thy5Pqut/versions/Kq8xaqKi/moreoverlays-1.24.2-mc1.21.1-neoforge.jar",
+      "sha512": "6e590a05107b2c49579fa619de93029b3c858079c4baedd52ebbe0f8b18edf82c70c2ea841040610178b764848690e8806d11a532bfa12c28d9a9452b8254cea"
+    },
+    {
+      "folder": "mods",
       "filename": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
@@ -944,6 +993,13 @@
     },
     {
       "folder": "mods",
+      "filename": "PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/ZX66K16c/versions/5NZounJc/PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar",
+      "sha512": "9754f44f3bf084f45b47c88c3830dc37ffc68b4b5d6cf03ca5015177611068e8c1725670d20c0ed4674fb619227b18ccbff39cfc687a46f5258caf91c96db6db"
+    },
+    {
+      "folder": "mods",
       "filename": "Placebo-1.21.1-9.9.4.jar",
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/B5zbSVlT/Placebo-1.21.1-9.9.4.jar",
@@ -990,6 +1046,27 @@
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
       "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484"
+    },
+    {
+      "folder": "mods",
+      "filename": "Quark-4.1-492.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/qnQsVE2z/versions/net2Kw9Y/Quark-4.1-492.jar",
+      "sha512": "f7b56aa2279bf27a4d421355babff9d195fff5244b965b988c2d0c3cc751f32012e6885288eb7380b6578be718625ce47ab476bd8d53f63f9216749c3f88c03b"
+    },
+    {
+      "folder": "mods",
+      "filename": "rechiseled-1.3.0-neoforge-mc1.21.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/B0g2vT6l/versions/khGc65S0/rechiseled-1.3.0-neoforge-mc1.21.jar",
+      "sha512": "1d5e2c6e45641f6f9fb8277bc1454a3d119433dc203939cafe9a2fc30560847d2fc7e548395b17cb4c81e7179271466354fe8d907664aadd03518040246290e2"
+    },
+    {
+      "folder": "mods",
+      "filename": "rechiseled_chipped-2.0-1.21.1.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/ryYcxeeA/versions/UEdISMbk/rechiseled_chipped-2.0-1.21.1.jar",
+      "sha512": "4cd04802d016f1751e5388f878954ad278a3f453e54b09354efc306ded7bbd99002f3db88fcf470d57c5e918e1486426a9014e7c9ed99ff4187276567615d4d0"
     },
     {
       "folder": "mods",
@@ -1140,6 +1217,13 @@
     },
     {
       "folder": "mods",
+      "filename": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "sha512": "970410d5b9eeaf2f821c5656a7ccd546c3bc8f84b914e8f502e7e71d4ee1ab4f527c12e13398508b75cdd78cf4ce457ff751651330c330e344d74c947bdf9567"
+    },
+    {
+      "folder": "mods",
       "filename": "spark-1.10.124-neoforge.jar",
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar",
@@ -1287,6 +1371,13 @@
     },
     {
       "folder": "mods",
+      "filename": "VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/kfqD1JRw/versions/3646RfLS/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
+      "sha512": "3737a436143acc1c6f80d0633371dafb4e24026d585bf5afa80421e1d1d6bbd2243d040c43a70d6796377227c0762d058c27c2b16a3fb20d0c2602bd04ae2038"
+    },
+    {
+      "folder": "mods",
       "filename": "waystones-neoforge-1.21.1-21.1.48.jar",
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar",
@@ -1410,6 +1501,13 @@
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/Ht4BfYp6/versions/urkCzBf6/YungsBridges-1.21.1-NeoForge-5.1.1.jar",
       "sha512": "20b07ae4c08974980f976bcae32f18ccb885745d6cd50d4a5d0156eb5c51c29e49f8b2bf7dc2ae160d39b62f2332513bd9850efc5cba13697e36a2ac2848bc3b"
+    },
+    {
+      "folder": "mods",
+      "filename": "Zeta-1.1-41.jar",
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/MVARlG2f/versions/K1ud4eOu/Zeta-1.1-41.jar",
+      "sha512": "a2953ae352d94a62a5d1f0a68cf858611eed2434ce66225aa85ad7720deda2264955a9152bd71a3fb78fda9063cf61cfe842c2068969d082bc70d39c6ab9af5b"
     },
     {
       "folder": "resourcepacks",

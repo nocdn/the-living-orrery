@@ -26,3 +26,4 @@ key_key.kubejs.kubedex:key.keyboard.f7
 key_key.craftingtweaks.compress_stack:key.keyboard.f8
 key_key.keybindatlas.open_keyboard:key.keyboard.f10
 key_key.clientsort.op.sort:key.mouse.middle
+key_quark.keybind.lock_rotation:key.keyboard.backslash
