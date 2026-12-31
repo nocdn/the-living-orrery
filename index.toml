@@ -765,6 +765,14 @@ file = "config/cataclysm-common.toml"
 hash = "31dc938bcb1455ad20589f3083ed03dc74b0df260d1fa61d451407c9ff97dce6"
 
 [[files]]
+file = "config/clientsort-server.json"
+hash = "3eef965bc497e9c7f38252e38a7d4934582ad8365242cda5ec3eaffccd2154fa"
+
+[[files]]
+file = "config/clientsort.json"
+hash = "45fa25d856a96cad6acc528b760c0281ac5d25f7f7bd51096f2e4d02cc2dfc56"
+
+[[files]]
 file = "config/constructionstick-startup.toml"
 hash = "1d5b09c0378ea5f412b1ca7f43d6c415c8dc1aeadd2a49cb3bd175e1600e7343"
 
@@ -2273,6 +2281,11 @@ hash = "e2cc7cd20d64852648deda0ed5e83da604bfce208ac71400d77692f041b71265"
 metafile = true
 
 [[files]]
+file = "mods/clientsort-neoforge-3-89-2-1-21-1.pw.toml"
+hash = "9d4a0d3120da0bdc8d24f81ad276cccd52d6d6b6a10c6719e2b118517a8016e1"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config-15-0-166-neoforge.pw.toml"
 hash = "be33e1359b7d2cd771e75c4ab70e89e6a743fab07eff2c274c3da1a6635b84d8"
 metafile = true
@@ -3109,7 +3122,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "93003c05ff8b8daf91486a647260e25862388c15cce2d28baf2b7d505b1e8919"
+hash = "0b6adae6b0d24de31f12e9a20a105c0f0dab8caf83363552a98c9cae1bd4b583"
 
 [[files]]
 file = "resourcepacks/cataclysm-reimagined-v1-3-5.pw.toml"

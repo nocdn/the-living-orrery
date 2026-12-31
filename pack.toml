@@ -1,12 +1,12 @@
 name = "The Living Orrery"
 author = "Bartosz Bak (nocdn)"
-version = "3.7.0"
+version = "3.7.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "301be755887b2349d28ee38e4d7bdefc184aade3bb539b00850a8997f6eec119"
+hash = "98d72da1532308745c3a97bb7b577d0e48555699513cc31c7851bc0debfc236d"
 
 [versions]
 minecraft = "1.21.1"

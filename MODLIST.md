@@ -1,6 +1,6 @@
-# The Living Orrery v3.7.0 — Installed Modlist (1.21.1 / NeoForge 21.1.268)
+# The Living Orrery v3.7.1 — Installed Modlist (1.21.1 / NeoForge 21.1.268)
 
-**Total Mod Jars:** 198 (includes all libraries, compat bridges, Four Realms worldgen & cuisine, Eccentric Tome, Item Zoomer, standalone Ponder + PonderJS, Euphoria Patches client shader addon, QoL & performance mods incl. Sodium Leaf Culling, ScalableLux & Particle Core; **0 Create mods, 0 Pipez**)
+**Total Mod Jars:** 200 (includes all libraries, compat bridges, Four Realms worldgen & cuisine, Client Sort, Keybind Atlas, Eccentric Tome, Item Zoomer, standalone Ponder + PonderJS, Euphoria Patches client shader addon, QoL & performance mods incl. Sodium Leaf Culling, ScalableLux & Particle Core; **0 Create mods, 0 Pipez**)
 **Shaderpack Included:** `ComplementaryReimagined_r5.10.1.zip` + auto-patched `ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8` (pre-tuned via `ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt`)
 **Resource Packs Included & Pre-Enabled:** `(Bee's) Fancy Crops v1.3` (`Fancy_Crops_v1.3.zip`), `Fresh Waystones Texture v3.4` (`Fresh_Waystones_v3.4.zip`), repaired `L_Ender's Cataclysm Reimagined v1.3.5` (`Cataclysm_Reimagined_v1.3.5.zip`)
 
@@ -38,6 +38,7 @@
 | Building Gadgets 2 | 21.1.1 | `buildinggadgets2-21.1.1.jar` |
 | Cable Facades | 2.1.4 | `cable_facades-1.21.1-NeoForge-2.1.4.jar` |
 | Chipped | 4.0.2 | `chipped-neoforge-1.21.1-4.0.2.jar` |
+| Client Sort | 3.89.2+1.21.1 | `clientsort-neoforge-3.89.2+1.21.1.jar` |
 | Cloth Config v15 API | 15.0.166 | `cloth-config-15.0.166-neoforge.jar` |
 | Clumps | 19.0.0.1 | `Clumps-neoforge-1.21.1-19.0.0.1.jar` |
 | CodeChicken Lib | 4.6.1.529 | `CodeChickenLib-1.21.1-4.6.1.529.jar` |
@@ -103,6 +104,7 @@
 | Just Dire Fuels | 1.1.0 | `justdirefuels-1.1.0.jar` |
 | Just Dire Things | 1.5.7 | `justdirethings-1.5.7.jar` |
 | Just Enough Items | 19.76.1.484 | `jei-1.21.1-neoforge-19.76.1.484.jar` |
+| Keybind Atlas | 3.0.0 | `KeybindAtlas-v3.0.0-mc1.21.1-neoforge.jar` |
 | kotlinforforge | 5.13.0-all | `kotlinforforge-5.13.0-all.jar` |
 | KubeJS | 2101.7.2-build.381 | `kubejs-neoforge-2101.7.2-build.381.jar` |
 | KubeJS Actually Additions | 1.21.1-0.4.0 | `kubejs_actuallyadditions-neoforge-1.21.1-0.4.0.jar` |
