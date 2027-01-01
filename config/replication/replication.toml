@@ -47,7 +47,7 @@
 		ENCLOSURE_POWER_MULTIPLIER = 1.1
 
 	[ReplicationConfig.Client]
-		SHOW_PRESS_SHIFT_TEXT = true
+		SHOW_PRESS_SHIFT_TEXT = false
 		SHOW_MATTER_TOOLTIP_VALUES_OUTSIDE_TERMINAL = true
 
 	[ReplicationConfig.RecipeCalculation]

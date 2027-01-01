@@ -1274,7 +1274,7 @@ hash = "933e4e69635a55a6356c1c4abd777848f4a1913b07b341e8ac2d8f71a593772e"
 
 [[files]]
 file = "config/replication/replication.toml"
-hash = "b05da9839e8262a9d57c2bd04d7a6758741666d82410d4cf8b1c4a7e17cdb999"
+hash = "a86d9e86290edc849c5a2ba328e05d166dc2fa3248633c8fbf2f061692b9ede3"
 
 [[files]]
 file = "config/rftoolsbase-server.toml"
