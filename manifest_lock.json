@@ -1,6 +1,6 @@
 {
-  "version": "3.9.0",
-  "count": 222,
+  "version": "3.9.1",
+  "count": 223,
   "entries": [
     {
       "path": "mods/accelerated-decay-neoforge-21.1.1.jar",
@@ -1555,6 +1555,13 @@
       "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
       "hash_format": "sha512",
       "hash": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e"
+    },
+    {
+      "path": "shaderpacks/Mellow v3.5.1.zip",
+      "name": "Mellow",
+      "url": "https://cdn.modrinth.com/data/BUxf36AP/versions/PBhzx8fG/Mellow%20v3.5.1.zip",
+      "hash_format": "sha512",
+      "hash": "62a1892563f27fc1ae66e047d52f2b9979c7a67c5dab3ad14089aac721f840d3f663e5b7903de0b21fe3c1798eb5eb698b867483cc32f405153803ee05e898c6"
     }
   ]
 }

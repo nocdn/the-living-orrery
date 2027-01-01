@@ -1,4 +1,4 @@
-# The Living Orrery v3.9.0 — Installed Modlist (1.21.1 / NeoForge 21.1.268)
+# The Living Orrery v3.9.1 — Installed Modlist (1.21.1 / NeoForge 21.1.268)
 
 **Total Mod Jars:** 215 (includes all libraries, compat bridges, Four Realms worldgen & cuisine, balanced Quark + Zeta, Rechiseled + Rechiseled: Chipped + Fusion, Carry On, Sound Physics Remastered, BetterF3, Cut Through, More Overlays Updated, FindMe, EMI Enchanting, Visual Workbench, Pick Up Notifier, Dynamic FPS, Client Sort, Keybind Atlas, Eccentric Tome, Item Zoomer, standalone Ponder + PonderJS, Euphoria Patches client shader addon, QoL & performance mods incl. Sodium Leaf Culling, ScalableLux & Particle Core; **0 Create mods, 0 Pipez**)
 **Shaderpack Included:** `ComplementaryReimagined_r5.10.1.zip` + auto-patched `ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8` (pre-tuned via `ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt`)

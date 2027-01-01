@@ -1114,7 +1114,7 @@ hash = "d063761b583b9a2c089ee5bb9ea8144ec864efe79111d40cfc657ad64534ceb3"
 
 [[files]]
 file = "config/iris.properties"
-hash = "088617d2ec6819c25aed47aaca3f9c8e97f39984328936d8a6b47d67cbbf5c5c"
+hash = "6a80e34fda44263a6fa170a39093b97466fb3f3c63c8466c2fc05f86019de172"
 
 [[files]]
 file = "config/iska_lib-common.toml"
@@ -3278,7 +3278,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/BSL_v10.1.10.zip.txt"
-hash = "49c8189c54e8ded83b964c3fb25d57cf60d24b335e9da831c179ac748a7810d8"
+hash = "c27ddad4ed1beb360b417aeb8c01477e297af9bb3e42cc2fb1e61095b71c0e85"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt"
@@ -3289,6 +3289,10 @@ file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"
 hash = "e4c7a77c62dc445c08dc209821ecdc877e0ede334105aea0b76877474c56f1b1"
 
 [[files]]
+file = "shaderpacks/Mellow v3.5.1.zip.txt"
+hash = "3204b0a338ec963f361d948b66ed9cdf10c073b9b60adc4897095ce0f65de900"
+
+[[files]]
 file = "shaderpacks/bsl-shaders.pw.toml"
 hash = "5f41496957343eb8fe9926c4d17959f9eb3f81521ad165182fda69dee2090607"
 metafile = true
@@ -3296,4 +3300,9 @@ metafile = true
 [[files]]
 file = "shaderpacks/complementaryreimagined-r5-10-1.pw.toml"
 hash = "52dfed1a2eaf2f62c4637dcec4a101bcd14b9c6f837ab416735babb8664cec6d"
+metafile = true
+
+[[files]]
+file = "shaderpacks/mellow.pw.toml"
+hash = "61d64fa9d3d8ff6e03630a4e5358c1517afc66c074e868d7d9ab1e2c8c7dd7c8"
 metafile = true
