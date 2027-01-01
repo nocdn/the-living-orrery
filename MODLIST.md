@@ -1,4 +1,4 @@
-# The Living Orrery v3.8.1 — Installed Modlist (1.21.1 / NeoForge 21.1.268)
+# The Living Orrery v3.9.0 — Installed Modlist (1.21.1 / NeoForge 21.1.268)
 
 **Total Mod Jars:** 215 (includes all libraries, compat bridges, Four Realms worldgen & cuisine, balanced Quark + Zeta, Rechiseled + Rechiseled: Chipped + Fusion, Carry On, Sound Physics Remastered, BetterF3, Cut Through, More Overlays Updated, FindMe, EMI Enchanting, Visual Workbench, Pick Up Notifier, Dynamic FPS, Client Sort, Keybind Atlas, Eccentric Tome, Item Zoomer, standalone Ponder + PonderJS, Euphoria Patches client shader addon, QoL & performance mods incl. Sodium Leaf Culling, ScalableLux & Particle Core; **0 Create mods, 0 Pipez**)
 **Shaderpack Included:** `ComplementaryReimagined_r5.10.1.zip` + auto-patched `ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8` (pre-tuned via `ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt`)
@@ -32,7 +32,7 @@
 | Ars Énergistique | 2.1.1-beta | `arseng-2.1.1-beta.jar` |
 | Artifacts | 13.2.5 | `artifacts-neoforge-13.2.5.jar` |
 | Athena | 4.0.6 | `athena-neoforge-1.21.1-4.0.6.jar` |
-| BadOptimizations | 3.0.1 | `BadOptimizations-3.0.1-1.20.6-1.21.8.jar` |
+| BadOptimizations | 3.0.1 | `BadOptimizations-3.0.3-1.20.6-1.21.8.jar` |
 | Balm | 21.0.68 | `balm-neoforge-1.21.1-21.0.68.jar` |
 | BetterF3 | 11.0.3 | `BetterF3-11.0.3-NeoForge-1.21.1.jar` |
 | Botania Revived | 3.0.10 | `Botania.Revived-1.21.1-3.0.10-NeoForge.jar` |
@@ -100,7 +100,7 @@
 | GuideME | 21.1.22 | `guideme-21.1.22.jar` |
 | Hearths | 1.0.5 | `Hearths v1.0.5.mod.jar` |
 | Hostile Neural Networks | 6.6.0 | `HostileNeuralNetworks-1.21.1-6.6.0.jar` |
-| ImmediatelyFast | 1.6.15+1.21.1 | `ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar` |
+| ImmediatelyFast | 1.6.15+1.21.1 | `ImmediatelyFast-NeoForge-1.6.16+1.21.1.jar` |
 | Industrial Foregoing | 1.21-3.6.40 | `industrialforegoing-1.21-3.6.40.jar` |
 | Industrial Foregoing Souls | 1.10.7 | `industrial-foregoing-souls-1.21.1-1.10.7.jar` |
 | Iris | 1.8.14-beta.1+mc1.21.1 | `iris-neoforge-1.8.14-beta.1+mc1.21.1.jar` |
@@ -125,7 +125,7 @@
 | Lootr | 1.21.1-1.11.38.128 | `lootr-neoforge-1.21.1-1.11.38.128.jar` |
 | McJtyLib | 1.21-9.0.23 | `mcjtylib-1.21-9.0.23.jar` |
 | mezz | 0.7.4 | `mezz_config-1.21.1-neoforge-0.7.4-standalone.jar` |
-| ModernFix | 5.28.0+mc1.21.1 | `modernfix-neoforge-5.28.0-mc1.21.1.jar` |
+| ModernFix | 5.28.0+mc1.21.1 | `modernfix-neoforge-5.29.2+mc1.21.1.jar` |
 | Modonomicon | 1.123.3 | `modonomicon-1.21.1-neoforge-1.123.3.jar` |
 | Modular Routers | 13.2.7 | `modular-routers-13.2.7+mc1.21.1.jar` |
 | Moonlight Lib | 1.21.1-3.9.6 | `moonlight-1.21.1-3.9.6-neoforge.jar` |
@@ -219,3 +219,7 @@
 | YUNG's Better Witch Huts | 1.21.1-NeoForge-4.1.1 | `YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar` |
 | YUNG's Bridges | 1.21.1-NeoForge-5.1.1 | `YungsBridges-1.21.1-NeoForge-5.1.1.jar` |
 | Zeta | 1.1-41 | `Zeta-1.1-41.jar` |
+| MoreCulling | `moreculling-neoforge-1.21.1-1.0.11.jar` | Performance |
+| Noisiumed | `noisiumed-3.0.7-neoforge-1.21.1.jar` | Performance |
+| Concurrent Chunk Management Engine (NeoForge) | `c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar` | Performance |
+| Alternate Current | `alternate_current-mc1.21-1.9.0.jar` | Performance |
